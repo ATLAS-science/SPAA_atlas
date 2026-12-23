@@ -1,0 +1,53 @@
+# SPAA 2002
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2002/program-2002.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 36 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Keynote address (Entropia) | Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+@session Session 1 | 
+Worst-case traffic for oblivious routing functions | Brian Towles {Brian Towles Dblpfixccee}; William J. Dally {William J. Dally Dblpdxwjdally}
+Locality-preserving randomized oblivious routing on torus networks | Arjun Singh {Arjun Singh Dblpbhxbedh}; William J. Dally {William J. Dally Dblpdxwjdally}; Brian Towles {Brian Towles Dblpfixccee}; Amit K. Gupta {Amit K. Gupta Dblpggxcicc}
+Õ(congestion + dilation) hot-potato routing on leveled networks | Costas Busch {Costas Busch Dblpdixbcgi}
+@session Session 2 | 
+Distributed caching independent of the network size | Matthias Westermann {Matthias Westermann Dblpwxmatthiaswestermann}
+Distributed object location in a dynamic network | Kirsten Hildrum {Kirsten Hildrum Dblphxkirstenhildrum}; John Kubiatowicz {John Kubiatowicz Dblpkxjohnkubiatowicz}; Satish Rao {Satish Rao Dblprxsrao}; Ben Y. Zhao {Ben Y. Zhao Dblpzxbenyzhao}
+Compact, adaptive placement schemes for non-uniform requirements | André Brinkmann {André Brinkmann Dblpiexcfae}; Kay Salzwedel {Kay Salzwedel Dblphjxdgai}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+@session Session 3 | 
+Distributed streams algorithms for sliding windows | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Srikanta Tirthapura {Srikanta Tirthapura Dblpeaxdhba}
+High performance dynamic lock-free hash tables and list-based sets | Maged M. Michael {Maged M. Michael Dblpmxmmmichael}
+Scalability and resource usage of an OLAP benchmark on clusters of PCs | Michela Taufer {Michela Taufer Dblpfcxeade}; Thomas Stricker {Thomas Stricker Dblphcxcifj}; Roger Weber {Roger Weber Dblpggxedji}
+@session Session 4 | 
+Two techniques for reconciling algorithm parallelism with memory constraints | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+A general compiler framework for speculative multithreading | Anasua Bhowmik {Anasua Bhowmik Dblpcexdeii}; Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}
+Optimal organizations for pipelined hierarchical memories | Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}; Kattamuri Ekanadham {Kattamuri Ekanadham Dblpjhxgdf}; Pratap Pattnaik {Pratap Pattnaik Dblpehxgcfi}
+@session Session 5 | 
+Scheduling reductions on realistic machines | Gautam Gupta {Gautam Gupta Dblpffxebhg}; Sanjay V. Rajopadhye {Sanjay V. Rajopadhye Dblprxsanjayvrajopadhye}; Patrice Quinton {Patrice Quinton Dblpeexeagj}
+Two processor scheduling with real release times and deadlines | Hui Wu {Hui Wu Dblpbhxjjfyb}; Joxan Jaffar {Joxan Jaffar Dblpjxjoxanjaffar}
+Extra processors versus future information in optimal deadline scheduling | Chiu-Yuen Koo {Chiu-Yuen Koo Dblphdxfaad}; Tak Wah Lam {Tak Wah Lam Dblplxtakwahlam}; Tsuen-Wan Ngan {Tsuen-Wan Ngan Dblpagxefbh}; Kar-Keung To {Isaac Kar-Keung To Dblptxisaackkto}
+@session SPAA Revue | 
+The lazy adversary conjecture fails | Enoch Peserico {Enoch Peserico Dblpaexfice}
+AT2L2 appr. equal N2/2 for fast fourier transform in multilayer VLSI | Chi-Hsiang Yeh {Chi-Hsiang Yeh Dblpbhxeei}
+Rapid prototyping methodology for multi-DSP TI C6X platforms applied to an Mpeg-2 coding application | Jean-François Nezan {Jean-François Nezan Dblpjjxdgbd}; Olivier Déforges {Olivier Déforges Dblpgcxedfe}; Mickaël Raulet {Mickaël Raulet Dblpeaxbidj}
+Energy estimation of nested loop programs | Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Sequential consistency as lazy linearizability | Michel Raynal {Michel Raynal Dblprxmichelraynal}
+Verifying sequential consistency using vector clocks | Harold W. Cain {Harold W. Cain Dblpaexbjcb}; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}
+@session Session 6 | 
+Exploiting flexibly assignable work to improve load balance | Ali Pinar {Ali Pinar Dblpeaxdehi}; Bruce Hendrickson {Bruce Hendrickson Dblphxbrucehendrickson}
+Work dealing | Danny Hendler {Danny Hendler Dblphbxbeid}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Optimal tiling for the RNA base pairing problem | Francisco Almeida {Francisco Almeida Dblpaaxcghb}; Rumen Andonov {Rumen Andonov Dblpfixgag}; Daniel González {Daniel González Dblpehxdfdg}; Luz Marina Moreno {Luz Marina Moreno Dblpfhxefdh}; Vincent Poirriez {Vincent Poirriez Dblpifxgidj}; Casiano Rodríguez {Casiano Rodríguez Dblpfbxfcgb}
+@session Session 7 | 
+Universal stability of undirected graphs in the adversarial queueing model | Carme Àlvarez {Carme Àlvarez Dblpjaxbjca}; Maria J. Blesa {Maria J. Blesa Dblpbxmariajblesa}; Maria J. Serna {Maria J. Serna Dblpsxmariajserna}
+New stability results for adversarial queuing | Zvi Lotker {Zvi Lotker Dblphexdhae}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}; Adi Rosén {Adi Rosén Dblprxadirosen}
+@session Session 8 | 
+Capture of an intruder by mobile agents | Lali Barrière {Lali Barrière Dblpbxlalibarriere}; Paola Flocchini {Paola Flocchini Dblpjgxhhi}; Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}; Nicola Santoro {Nicola Santoro Dblpsxnicolasantoro}
+Tracking immediate predecessors in distributed computations | Emmanuelle Anceaume {Emmanuelle Anceaume Dblpaxemmanuelleanceaume}; Jean-Michel Hélary {Jean-Michel Hélary Dblpeixceeb}; Michel Raynal {Michel Raynal Dblprxmichelraynal}
+Gossiping to reach consensus | Bogdan S. Chlebus {Bogdan S. Chlebus Dblpahxfcab}; Dariusz R. Kowalski {Dariusz R. Kowalski Dblpedxgbaj}
+@session Session 9 | 
+Energy, congestion and dilation in radio networks | Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Christian Schindelhauer {Christian Schindelhauer Dblpsxchristianschindelhauer}; Klaus Volbert {Klaus Volbert Dblpaaxegac}; Matthias Grünewald {Matthias Grünewald Dblpfcxbfge}
+Parallel scheduling problems in next generation wireless networks | Luca Becchetti {Luca Becchetti Dblpbxlucabecchetti}; Suhas N. Diggavi {Suhas N. Diggavi Dblpdxsndiggavi}; Stefano Leonardi {Stefano Leonardi Dblplxstefanoleonardi}; Alberto Marchetti-Spaccamela {Alberto Marchetti-Spaccamela Dblpmxalbertomarchettispaccamela}; S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}; Thyagarajan Nandagopal {Thyagarajan Nandagopal Dblpnxthyaganandagopal}; Andrea Vitaletti {Andrea Vitaletti Dblpvxandreavitaletti}
+A lightweight idempotent messaging protocol for faulty networks | Jeremy Brown {Jeremy Brown Dblpcjxjjb}; J. P. Grossman {J. P. Grossman Dblpfbxccig}; Tom Knight {Tom Knight Dblpifxbfdd}
+@session Session 10 | 
+Nearest common ancestors: a survey and a new distributed algorithm | Stephen Alstrup {Stephen Alstrup Dblpejxecgj}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}; Haim Kaplan {Haim Kaplan Dblpeixdjfa}; Theis Rauhe {Theis Rauhe Dblpgbxdgh}
+Algorithms for fault-tolerant routing in circuit switched networks | Amitabha Bagchi {Amitabha Bagchi Dblphhxfade}; Amitabh Chaudhary {Amitabh Chaudhary Dblpjcxdgaa}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Petr Kolman {Petr Kolman Dblpfixebff}
+Parallel dynamic programming for solving the string editing problem on a CGM/BSP | Carlos E. R. Alves {Carlos E. R. Alves Dblpaxcarloseralves}; Edson Cáceres {Edson Cáceres Dblpcxedsoncaceres}; Frank K. H. A. Dehne {Frank K. H. A. Dehne Dblpdxfkhadehne}
+Heuristics for semi-external depth first search on directed graphs | Jop F. Sibeyn {Jop F. Sibeyn Dblpsxjopfsibeyn}; James Abello {James Abello Dblpaxjamesabello}; Ulrich Meyer {Ulrich Meyer Dblpmxulrichmeyeryb}

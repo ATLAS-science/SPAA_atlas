@@ -1,0 +1,23 @@
+# Settings of the Parallel and Concurrent Data Structures atlas. It has no repository of its own: it lives in the folder datastr/ of the SPAA atlas,
+# and its page is docs/datastr/ (build: ATLAS_SUB=datastr).
+id: datastr
+short: "Parallel and Concurrent Data Structures"
+name: "Workshop on Recent Advances in Parallel and Concurrent Data Structures"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SPAA_atlas
+site: https://atlas-science.github.io/SPAA_atlas/datastr/
+intro: >-
+  Every circle is a person who took part in Parallel and Concurrent Data Structures, the Workshop on Recent Advances in Parallel and Concurrent Data Structures:
+  a workshop on data structures (lists, trees, tables) that many processors can read and change at the same time without spoiling them.
+  It met with SPAA 2024.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sites.gatech.edu/spaa24datastr/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

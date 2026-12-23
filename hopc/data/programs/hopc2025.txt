@@ -1,0 +1,21 @@
+# HOPC 2025 (3rd HOPC), held with SPAA 2025
+# source: https://sites.gatech.edu/hopc25/accepted-papers/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Yan Gu {Yan Gu Dblpgbxcacjyb} [organizer]; Helen Xu {Helen Xu Dblpgaxifchyb} [organizer]
+@session Programme | 
+Lock-Free Augmented Trees | Panagiota Fatourou {Panagiota Fatourou Dblpeexgb}; Eric Ruppert {Eric Ruppert Dblpfcxeggf}
+A Family of Post-Exascale Networks | Laura Monroe {Laura Monroe Dblpbexiic}; Kartik Lakhotia {Kartik Lakhotia Dblpbhixaaib}; Kelly Isham {Kelly Isham Dblpdcaxcfjd}; Fabrizio Petrini {Fabrizio Petrini Dblpibxfbcd}
+Parallel kd-tree with Batch Updates | Ziyang Men {Ziyang Men Dblpdecxgcjj}; Zheqi Shen {Zheqi Shen Dblpdafxbbgc}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Parallel k-Core Decomposition: Theory and Practice | Youzhe Liu {Youzhe Liu Dblpdfaxfecf}; Xiaojun Dong {Xiaojun Dong Dblpcfaxeaefyb}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Towards Scalable and Practical Batch-Dynamic Connectivity | Quinten De Man {Quinten De Man Dblpdjdxajae}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Adam Karczmarz {Adam Karczmarz Dblpbgexfifc}; Jakub Łącki {Jakub Łącki Dblpgdxjfbd}; Julian Shun {Julian Shun Dblpicxjihg}; Zhongqi Wang {Zhongqi Wang Dblpchdxhiajyb}
+Cases When Communicating More is Faster | Souvadra Hati {Souvadra Hati Dblpdjcxibei}; Richard Vuduc {Richard Vuduc Dblpvxrvuduc}
+Parallel Contraction Hierarchies Can Be Efficient and Scalable | Zijin Wan {Zijin Wan Dblpdcbxahaj}; Xiaojun Dong {Xiaojun Dong Dblpcfaxeaefyb}; Letong Wang {Letong Wang Dblpcebxfcdg}; Enzuo Zhu {Enzuo Zhu Dblpdhdxegfd}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Dynamic Mesh Processing on the GPU | Ahmed Mahmoud {Ahmed Mahmoud Dblpbddxaecj}; Serban Porumbescu {Serban Porumbescu Dblpehxbfdc}; John Owens {John D. Owens Dblpjhxbdgh}
+Parallel Cluster-BFS and Applications to Shortest Paths | Letong Wang {Letong Wang Dblpcebxfcdg}; Guy Blelloch {Guy Blelloch Dblpbxgeblelloch}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+@poster H4H: Hybrid Convolution-Transformer Architecture Search for NPU-CIM Heterogeneous Systems for AR/VR Applications | Yiwei Zhao {Yiwei Zhao Dblpcahxccadyb}; Jinhui Chen {Jinhui Chen Dblpdbxgdghyc}; Sai Qian Zhang {Sai Qian Zhang Dblpbgexhjef}; Syed Shakib Sarwar {Syed Shakib Sarwar Dblpbeixfbae}; Kleber Hugo Stangherlin {Kleber Hugo Stangherlin Dblpibxbacdg}; Jorge Tomas Gomez {Jorge Tomas Gomez Dblpbgexiiahyb}; Jae-Sun Seo {Jae-Sun Seo Dblpgaxcdcb}; Barbara De Salvo {Barbara De Salvo Dblpbbjxidea}; Chiao Liu {Chiao Liu Dblpcbfxddfg}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Ziyun Li {Ziyun Li Dblpbgexebjfyb}
+@poster Buffered Persistence in B+ Trees | Mingzhe Du {Mingzhe Du Dblpcbgxfedf}; Michael Scott {Michael Scott Dblpsxmichaellscott}
+@poster On Interplanetary and Relativistic Distributed Computing | Siddhartha Jayanti {Siddhartha Jayanti Dblpbidxjefh}
+@poster MemSnap: A Fast Adaptive Snapshot Algorithm for RMWable Shared-Memory | Prasad Jayanti {Prasad Jayanti Dblpjxprasadjayanti}; Siddhartha Jayanti {Siddhartha Jayanti Dblpbidxjefh}; Sucharita Jayanti {Sucharita Jayanti Dblpcfjxeihi}
+@poster GPU External Algorithm for Biconnected Components | Abhijit Sahu {Abhijit Sahu Dblpecfxhjca}; Andaluri S P V M Aditya {Andaluri S P V M Aditya Dblpebexgigf}; Gadhamsetty Ramakrishna {Gadhamsetty Ramakrishna Dblpbbjxeidf}
+@poster Distributed kNN Graph Construction for Sparse & Dense Datasets on Heterogeneous Machines | William Ruys {William Ruys Dblpchexbjfa}; Ali Ghafouri {Ali Ghafouri Dblpcabxghhb}; Chao Chen {Chao Chen Dblpggxdabjyi}; George Biros {George Biros Dblpghxfibg}

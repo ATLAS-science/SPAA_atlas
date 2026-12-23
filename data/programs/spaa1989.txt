@@ -1,0 +1,48 @@
+# SPAA 1989
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Framework for Adaptive Routing in Multicomputer Networks | John Y. Ngai {John Y. Ngai Dblpbhixfhbg}; Charles L. Seitz {Charles L. Seitz Dblpeexdjbc}
+On Communication Latency in PRAM Computations | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Marc Snir {Marc Snir Dblpeaxdaeh}
+The Communication Complexity of Several Problems in Matrix Computation | Jeff I. Chu {Jeff I. Chu Dblpcdxiah}; Georg Schnitger {Georg Schnitger Dblpadxdfie}
+Cost-Bandwidth Tradeoffs for Communication Networks | Clyde P. Kruskal {Clyde P. Kruskal Dblpkxclydepkruskal}; Marc Snir {Marc Snir Dblpeaxdaeh}
+Processor Networks and Interconnection Networks Without Long Wires | C. P. Beigel {C. P. Beigel Dblpbdxefac}; Clyde P. Kruskal {Clyde P. Kruskal Dblpkxclydepkruskal}
+Embedding of d-Dimensional Grids into Optimal Hypercubes | M. Y. Chan {M. Y. Chan Dblpaexcbfi}
+A Lower Bound on the Size of Shellsort Networks | Robert Cypher {Robert Cypher Dblpccxeebj}
+Load Balancing, Selection Sorting on the Hypercube | C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}
+Towards Understanding Exclusive Read | Faith E. Fich {Faith Ellen Dblpfxfefich}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+Parallel RAMs with Bounded Memory Wordsize | Stephen J. Bellantoni {Stephen J. Bellantoni Dblpedxbfee}
+The Power of Parallel Pointer Manipulation | Tak Wah Lam {Tak Wah Lam Dblplxtakwahlam}; Walter L. Ruzzo {Walter L. Ruzzo Dblprxwalterlruzzo}
+Deterministic P-RAM Simulation with Constant Redundancy | Scot W. Hornick {Scot W. Hornick Dblpgbxbfhe}; Franco P. Preparata {Franco P. Preparata Dblppxfppreparata}
+On the Parallel Complexity of Integer Programming | Xiaotie Deng {Xiaotie Deng Dblpdxxiaotiedeng}
+Fast Parallel Algorithms for the Unit Cost Editing Distance Between Trees | Dennis E. Shasha {Dennis E. Shasha Dblpsxdennisshasha}; Kaizhong Zhang {Kaizhong Zhang Dblpijxecgj}
+Intersecting Line Segments in Parallel With an Output-Sensitive Number of Processors | Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}
+Square Meshes Are Not Always Optimal | Amotz Bar-Noy {Amotz Bar-Noy Dblpbxamotzbarnoy}; Danny Peleg {David Peleg Dblppxdavidpeleg}
+Parallel Graph Contraction | C. A. Philips {C. A. Philips Dblpbjxjfg}
+A More practical PRAM Model | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+The APRAM: Incorporating Asynchrony into the PRAM Model | Richard Cole {Richard Cole Dblpjgxffbg}; Ofer Zajicek {Ofer Zajicek Dblpgjxddgh}
+Fault Tolerance in Hypercube-Derivative Networks | Fred S. Annexstein {Fred S. Annexstein Dblpaxfredsannexstein}
+Locating Faults in a Constant Number of Parallel Testing Rounds | Richard Beigel {Richard Beigel Dblpbxrichardbeigel}; S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}; Gregory F. Sullivan {Gregory F. Sullivan Dblpchxfbgh}
+The Virtual Time Machine | Richard Fujimoto {Richard Fujimoto Dblpfxrichardmfujimoto}
+A Lazy Cache Algorithm | Yehuda Afek {Yehuda Afek Dblpaxyafek}; Geoffrey M. Brown {Geoffrey M. Brown Dblpcdxdffj}; Michael Merritt {Michael Merritt Dblphjxeecb}
+Dynamic Tree Embeddings in Butterflies and Hypercubes | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Mark Newman {Mark Newman Dblpbdxbide}; Abhiram G. Ranade {Abhiram G. Ranade Dblprxabhiramgranade}; Eric J. Schwabe {Eric J. Schwabe Dblpbaxdecg}
+Optimal On-Line Load Balancing | Gregory E. Shannon {Gregory E. Shannon Dblpgbxcehf}
+Matching Partition a Linked List and Its Optimization | Yijie Han {Yijie Han Dblpacxb}
+Lower Bounds and Efficient Algorithms for Multiprocessor Scheduling of Dags with Communication Delays | Hermann Jung {Hermann Jung Dblpjhxehjjyb}; Lefteris M. Kirousis {Lefteris M. Kirousis Dblpbhxdajd}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+Optimal VLSI Architectures for Multidimensional DFT | Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}; Scot W. Hornick {Scot W. Hornick Dblpgbxbfhe}; Majid Sarrafzadeh {Majid Sarrafzadeh Dblpsxmajidsarrafzadeh}
+Advances in Homotopic Layout Compaction | Shaodi Gao {Shaodi Gao Dblpcexfigg}; Michael Kaufmann {Michael Kaufmann Dblpkxmichaelkaufmannb}; F. Miller Maley {F. Miller Maley Dblpgcxfgjh}
+Systolic Implementations of a Move-to-Front Text Compressor | Clark D. Thomborson {Clark D. Thomborson Dblptxcdthomborson}; Belle W. Y. Wei {Belle W. Y. Wei Dblpbcxbhfa}
+Four Vector-Matrix Primitives | Ajit Agrawal {Ajit Agrawal Dblpbexhjb}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Robert L. Krawitz {Robert L. Krawitz Dblphgxfcjh}; C. A. Phillips {C. A. Phillips Dblpjfxggda}
+Run-Time Parallelization and Scheduling of Loops | Doug Baxter {Doug Baxter Dblpgcxif}; Ravi Mirchandaney {Ravi Mirchandaney Dblpeaxbddd}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+Conflict-Free Access of Arrays in a Parallel Processor | De-Lei Lee {De-Lei Lee Dblpigxecaf}; Y. H. Wang {Y. H. Wang Dblpefxgahh}
+On the Number of Rounds Necessary to Disseminate Information | Shimon Even {Shimon Even Dblpexshimoneven}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}
+A 2n-2 Step Algorithm for Routing in an nxn Array with Constant Size Queues | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Fillia Makedon {Fillia Makedon Dblpmxfilliamakedon}; Ioannis G. Tollis {Ioannis G. Tollis Dblpffxfeii}
+Multi-Packet-Routing on Mesh Connected Arrays | Manfred Kunde {Manfred Kunde Dblpkxmanfredkunde}; Thomas Tensi {Thomas Tensi Dblpbgxdfaf}
+Robust Algorithms for Packet Routing in a Mesh | Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}
+Technologies for Low Latency Interconnection Switches | Thomas F. Knight Jr. {Thomas F. Knight Jr. Dblpffxbbhj}
+An Optimal Parallel Dictionary | Martin Dietzfelbinger {Martin Dietzfelbinger Dblpdxmartindietzfelbinger}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+Efficient Parallel Algorithms for Path Problems in Directed Graphs | Joan M. Lucas {Joan M. Lucas Dblpjaxbih}; Marian Gunsher Sackrowitz {Marian Gunsher Sackrowitz Dblpgcxdfii}
+An Efficient Parallel Algorithm for Computing a Large Independent Set in a Plan Graph | Marek Chrobak {Marek Chrobak Dblpcxmchrobak}; Joseph Naor {Joseph Naor Dblpnxjosephnaor}
+Optimal Parallel Suffix-Prefix Matching Algorithm and Applications | Zvi M. Kedem {Zvi M. Kedem Dblpkxzvimkedem}; Gad M. Landau {Gad M. Landau Dblplxgadmlandau}; Krishna V. Palem {Krishna V. Palem Dblpebxeeei}
+Optimal Parallel Algorithms for Transitive Closure and Point Location in Planar Structures | Roberto Tamassia {Roberto Tamassia Dblptxrobertotamassia}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+On Parallel Evaluation of Game Trees | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Yanjun Zhang {Yanjun Zhang Dblpcexgfeh}
+Constructing Trees in Parallel | Mikhail J. Atallah {Mikhail J. Atallah Dblpaxmikhailjatallah}; S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}; Lawrence L. Larmore {Lawrence L. Larmore Dblplxlllarmore}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Shang-Hua Teng {Shang-Hua Teng Dblptxshanghuateng}

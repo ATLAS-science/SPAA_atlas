@@ -1,0 +1,34 @@
+# SPAA 1995
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Provably Efficient Scheduling for Languages with Fine-Grained Parallelism | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Yossi Matias {Yossi Matias Dblpmxyossimatias}
+Parallel Algorithms for the Circuit Value Update Problem | Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Keith H. Randall {Keith H. Randall Dblpiaxcdjd}
+An Optimal Randomized Planar Convex Hull Algorithm With Good Empirical Performance | Martin E. Dyer {Martin E. Dyer Dblpicxghji}; Jonathan M. Nash {Jonathan M. Nash Dblpiaxficd}; Peter M. Dew {Peter M. Dew Dblpfexfgfh}
+A Randomized Parallel 3D Convex Hull Algorithm for Coarse Grained Multicomputers | Frank K. H. A. Dehne {Frank K. H. A. Dehne Dblpdxfkhadehne}; Xiaotie Deng {Xiaotie Deng Dblpdxxiaotiedeng}; Patrick W. Dymond {Patrick W. Dymond Dblpigxhabh}; Andreas Fabri {Andreas Fabri Dblpcexddfb}; Ashfaq A. Khokhar {Ashfaq A. Khokhar Dblpkxashfaqakhokhar}
+An Executable Specification, Analyzer and Verifier for RMO (Relaxed Memory Order) | Seungjoon Park {Seungjoon Park Dblpgixdjea}; David L. Dill {David L. Dill Dblpdxdavidldill}
+Remote Queues: Exposing Message Queues for Optimization and Atomicity | Eric A. Brewer {Eric A. Brewer Dblpbxericabrewer}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}; Lok T. Liu {Lok T. Liu Dblpghxdeej}; Shamik D. Sharma {Shamik D. Sharma Dblpdhxdjha}; John Kubiatowicz {John Kubiatowicz Dblpkxjohnkubiatowicz}
+Elimination Trees and the Construction of Pools and Stacks (Preliminary Version) | Nir Shavit {Nir Shavit Dblpsxnirshavit}; Dan Touitou {Dan Touitou Dblpfcxebbd}
+Efficient Message Passing Interface (MPI) for Parallel Computing on Clusters of Workstations | Jehoshua Bruck {Jehoshua Bruck Dblpbxjehoshuabruck}; Danny Dolev {Danny Dolev Dblpdxdannydolev}; Ching-Tien Ho {Ching-Tien Ho Dblphxchingtienho}; Marcel-Catalin Rosu {Marcel-Catalin Rosu Dblprxmarcelcatalinrosu}; H. Raymond Strong {H. Raymond Strong Dblpaixfigd}
+Modeling the Benefits of Mixed Data and Task Parallelism | Soumen Chakrabarti {Soumen Chakrabarti Dblpcxschakrabarti}; James Demmel {James Demmel Dblpdxjdemmel}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+Accounting for Memory Bank Contention and Delay in High-Bandwidth Multiprocessors | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Yossi Matias {Yossi Matias Dblpmxyossimatias}; Marco Zagha {Marco Zagha Dblpzxmarcozagha}
+LogGP: Incorporating Long Messages into the LogP Model - One Step Closer Towards a Realistic Model for Parallel Computation | Albert D. Alexandrov {Albert D. Alexandrov Dblpccxgihc}; Mihai F. Ionescu {Mihai F. Ionescu Dblpajxfiba}; Klaus E. Schauser {Klaus E. Schauser Dblpsxklauseschauser}; Chris J. Scheiman {Chris J. Scheiman Dblpgaxeaej}
+On Probabilistic Networks for Selection, Merging, and Sorting | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Yuan Ma {Yuan Ma Dblpgcxgjej}; Torsten Suel {Torsten Suel Dblpsxtorstensuel}
+Optimal Trade-Offs Between Size and Slowdown for Universal Parallel Networks | Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Martin Storch {Martin Storch Dblpfhxfbgg}; Rolf Wanka {Rolf Wanka Dblpwxrolfwanka}
+Parallel Sorting with Limited Bandwidth | Micah Adler {Micah Adler Dblpaxmicahadler}; John W. Byers {John W. Byers Dblpbxjohnwbyers}; Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}
+Space-Efficient Routing in Vertex-Symmetric Networks (Extended Abstract) | Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+The Communication Requirements of Mutual Exclusion | Robert Cypher {Robert Cypher Dblpccxeebj}
+Efficient Techniques for Fast Nested Barrier Synchronization | Vara Ramakrishnan {Vara Ramakrishnan Dblpadxciga}; Isaac D. Scherson {Isaac D. Scherson Dblpsxisaacdscherson}; Raghu Subramanian {Raghu Subramanian Dblpbcxijj}
+Universal Congestion Control for Meshes | Jerry Stamatopoulos {Jerry Stamatopoulos Dblpcfxdfjc}; Jon A. Solworth {Jon A. Solworth Dblpsxjonasolworth}
+A Universal Proof Technique for Deadlock-Free Routing in Interconnection Networks | Loren Schwiebert {Loren Schwiebert Dblphaxdgfd}; Doddaballapur Narasimha-Murthy Jayasimha {Doddaballapur Narasimha-Murthy Jayasimha Dblpiaxcdjc}
+Upper Bounds to Processor-Time Tradeoffs under Bounded-Speed Message Propagation | Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}; Franco P. Preparata {Franco P. Preparata Dblppxfppreparata}
+Finding Connected Components on a Scan Line Array Processor | Ronald I. Greenberg {Ronald I. Greenberg Dblpcexeecg}
+Future Applicability of Bus-Based Shared Memory Multiprocessors | C. R. M. Sundaram {C. R. M. Sundaram Dblpdexfidg}; Derek L. Eager {Derek L. Eager Dblpfaxfdbe}
+Parallel Molecular Computation | John H. Reif {John H. Reif Dblprxjohnhreif}
+Approximating Biconnectivity in Parallel | Ka Wong Chong {Ka Wong Chong Dblpcxkawongchong}; Tak Wah Lam {Tak Wah Lam Dblplxtakwahlam}
+On Testing Consecutive-Ones Property in Parallel | Fred S. Annexstein {Fred S. Annexstein Dblpaxfredsannexstein}; Ramjee P. Swaminathan {Ramjee P. Swaminathan Dblpegxdfdb}
+Optimal Parallel Dictionary Matching and Compression (Extended Abstract) | Martin Farach {Martin Farach-Colton Dblpfxmartinfarachcolton}; S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}
+Lower Bounds for Randomized Exclusive Write PRAMs | Philip D. MacKenzie {Philip D. MacKenzie Dblpeixegbg}
+Applying Randomized Edge Coloring Algorithms to Distributed Communication: An Experimental Study | Dannie Durand {Dannie Durand Dblpdxddurand}; Ravi Jain {Ravi Jain Dblpcexdfjd}; David Tseytlin {David Tseytlin Dblpjcxejca}
+ROMM Routing on Mesh and Torus Networks | Ted Nesson {Ted Nesson Dblpgbxecfb}; S. Lennart Johnsson {S. Lennart Johnsson Dblpjgxbgbb}
+Don't Be Too Clever: Routing BMMC Permutations on the MasPar MP-2 | Thomas H. Cormen {Thomas H. Cormen Dblpcxthcormen}; Kristin Bruhl {Kristin Bruhl Dblpicxigd}
+On Shortest Path Routing in Single Stage Shuffle-Exchange Networks | Sunil Kim {Sunil Kim Dblpgixecfd}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}

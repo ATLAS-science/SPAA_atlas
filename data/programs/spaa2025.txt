@@ -1,0 +1,78 @@
+# SPAA 2025
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://spaa.acm.org/wp-content/uploads/2025/07/program.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 55 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Keynote talk (NVIDIA) | Michael Garland {Michael Garland Dblpgaxdhih}
+@invited SPAA Parallel Computing Award talk | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+@session Tutorials | 
+@talk Concurrent Data Structures in RDMA (tutorial) | Vitaly Aksenov {Vitaly Aksenov Dblpbjfxgbag}; Amanda Baran {Amanda Baran Dblpdhgxcfci}; Alex Clevenger; Roberto Palmieri {Roberto Palmieri Dblpajxhjfa}; Yaodong Sheng {Yaodong Sheng Dblpcjgxbiha}; Michael F. Spear {Michael F. Spear Dblpghxgdef}
+@talk Parallelizing Sequential Iterative Algorithms (tutorial) | Yan Gu {Yan Gu Dblpgbxcacjyb}
+@talk Parallel Clustering (tutorial) | Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}
+@session Session 1 | 
+Parallel Minimum Cost Flow in Near-Linear Work and Square Root Depth for Dense Instances | Jan van den Brand {Jan van den Brand Dblpbjgxdhgc}; Hossein Gholizadeh {Hossein Gholizadeh Dblpbiixabjj}; Yonggang Jiang {Yonggang Jiang Dblpbiixgfeg}; Tijn de Vos {Tijn de Vos Dblpdagxhfhj}
+Applying Fast Fourier Transforms to Accelerate Spatially and Temporally Inhomogeneous Stencil Computations | Russell Bentley {Russell Bentley Dblpebbxcjjb}; Rezaul Chowdhury {Rezaul Chowdhury Dblpafxddba}; Aaron Gregory {Aaron Gregory Dblpcgaxdcda}; Michael Santomauro {Michael Santomauro Dblpebbxddaf}
+Towards Zero Spawn Overhead: Work Stealing Without Deques | Aaron Handleman {Aaron Handleman Dblpcjgxajci}; Kyle Singer {Kyle Singer Dblpcdfxcfad}; Tao B. Schardl {Tao B. Schardl Dblpddxibjj}; I-Ting Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}
+A Deterministic Work-Depth Tradeoff for Strongly Connected Components | Adam Karczmarz {Adam Karczmarz Dblpbgexfifc}; Bartlomiej Lewandowski {Bartlomiej Lewandowski Dblpdigxfaja}
+ABD-HFL: Byzantine-resistant Decentralized Hierarchical Federated Learning | Tengfei An {Tengfei An Dblpebbxddcd}; Serge Fdida {Serge Fdida Dblpdfxeifi}; Maria Potop-Butucaru {Maria Potop-Butucaru Dblppxmariapotopbutucaru}; Sébastien Tixeuil {Sébastien Tixeuil Dblptxsebastientixeuil}
+@session Session 2 | 
+Approximate Agreement Algorithms for Byzantine Collaborative Learning | Mélanie Cambus {Mélanie Cambus Dblpcigxbfge}; Darya Melnyk {Darya Melnyk Dblpcbhxbgjc}; Tijana Milentijevic {Tijana Milentijevic Dblpeaexjidh}; Stefan Schmid {Stefan Schmid Dblpfixdcijyb}
+Dataflow-Specific Algorithms for Resource-Constrained Scheduling and Memory Design | Abhishek Bhattacharjee {Abhishek Bhattacharjee Dblphixeehi}; Quanquan C. Liu {Quanquan C. Liu Dblpcadxciaa}; Rajit Manohar {Rajit Manohar Dblpmxrajitmanohar}; Raghavendra Pradyumna Pothukuchi {Raghavendra Pradyumna Pothukuchi Dblpbiexicbi}; Muhammed Ugur {Muhammed Ugur Dblpdcexdicg}
+TLF: Transactional Lock Fusion | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Zachary Kent {Zachary Kent Dblpebbxdade}; Yuanhao Wei {Yuanhao Wei Dblpbjixjfcg}
+Approximation Hardness of Resource Scheduling | Rathish Das {Rathish Das Dblpcdfxcehb}; Hao Sun {Hao Sun Dblpicxcceiycc}
+@session Session 3 | 
+Minimizing Processor Count for Fault Tolerant Toom-Cook Algorithms | Roy Nissim {Roy Nissim Dblpceixfddi}; Oded Schwartz {Oded Schwartz Dblpbixgeej}; Yuval Spiizer {Yuval Spiizer Dblpdfaxfhid}
+Parallel Point-to-Point Shortest Paths and Batch Queries | Xiaojun Dong {Xiaojun Dong Dblpcfaxeaefyb}; Andy Li {Andy Li Dblpbdcxbbbj}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Eliminating Bank Conflicts in GPU Mergesort | Kyle Berney {Kyle Berney Dblpccexajfj}; Nodari Sitchinava {Nodari Sitchinava Dblpfbxjeh}
+Managing High-Bandwidth Memory is a Parallel Scheduling Problem (full paper only) | Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}; Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs}; Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}; Clifford Stein {Clifford Stein Dblpsxcliffordstein}
+Optimal quantum sampling on distributed databases | Longyun Chen {Longyun Chen Dblpcjfxcbic}; Jingcheng Liu {Jingcheng Liu Dblpbdfxgdhjyb}; Penghui Yao {Penghui Yao Dblpiixdeaa}
+@session Session 4 | 
+ReFINE: A Reactive and Fine-Grained Scheduling Framework For Concurrency on General Purpose GPUs | Guin Gilman {Guin Gilman Dblpcjaxibdi}; Robert J. Walls {Robert J. Walls Dblpbhxjefi}
+A New Algorithm for Online Scheduling of Rigid Task Graphs with Near-Optimal Competitive Ratio | Lucas Perotin {Lucas Perotin Dblpchixacjg}; Hongyang Sun {Hongyang Sun Dblpaaxcbbi}; Padma Raghavan {Padma Raghavan Dblpjgxgbde}
+Parallel Batch-Dynamic Coreness Decomposition with Worst-Case Guarantees | Mohsen Ghaffari {Mohsen Ghaffari Dblpddxfghd}; Jaehyun Koo {Jaehyun Koo Dblpdhfxcidf}
+Tight Bounds for Online Balanced Partitioning in the Generalized Learning Model | Harald Räcke {Harald Räcke Dblpajxbjbb}; Stefan Schmid {Stefan Schmid Dblpfixdcijyb}; Ruslan Zabrodin {Ruslan Zabrodin Dblpdcexbbad}
+Decoupled Fallback: A Portable Single-Pass GPU Scan | Thomas Smith {Thomas Smith Dblpgcxeiec}; Raph Levien {Raph Levien Dblpfgxbhhi}; John D. Owens {John D. Owens Dblpjhxbdgh}
+@session Session 5 | 
+POPQC: Parallel Optimization for Quantum Circuits | Pengyu Liu {Pengyu Liu Dblphdxhhid}; Jatin Arora {Jatin Arora Dblpbggxifhayc}; Mingkuan Xu {Mingkuan Xu Dblpcfexcgii}; Umut A. Acar {Umut A. Acar Dblpeexdecb}
+Listening Efficient Contention Resolution for Semi-batch Arrivals without Collision Detection | Yuntian Xie {Yuntian Xie Dblpdaixdbfd}; Chaodong Zheng {Chaodong Zheng Dblpbdcxeaac}
+Parallel Batch-Dynamic Algorithms for Spanners, and Extensions | Mohsen Ghaffari {Mohsen Ghaffari Dblpddxfghd}; Jaehyun Koo {Jaehyun Koo Dblpdhfxcidf}
+Reconciling Hardware Transactional Memory and Persistent Programming with Buffered Durability | Mingzhe Du {Mingzhe Du Dblpcbgxfedf}; Ziheng Su {Ziheng Su Dblpebbxdadg}; Michael L. Scott {Michael L. Scott Dblpsxmichaellscott}
+@session Session 6 | 
+CLEANN: Lock-Free Augmented Trees for Low-Dimensional κ-Nearest Neighbor Search | Magdalen Dobson Manohar {Magdalen Dobson Manohar Dblpcggxffja}; Yuanhao Wei {Yuanhao Wei Dblpbjixjfcg}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}
+Faster MPC Algorithms for Approximate Allocation in Uniformly Sparse Graphs | Jakub Lacki {Jakub Lacki Dblpgdxjfbd}; Slobodan Mitrovic {Slobodan Mitrovic Dblpbddxhddb}; Srikkanth Ramachandran {Srikkanth Ramachandran Dblpcgexjghc}; Wen-Horng Sheu {Wen-Horng Sheu Dblpdfhxfajf}
+Optimal Batch-Dynamic kd-trees for Processing-in-Memory with Applications | Yiwei Zhao {Yiwei Zhao Dblpcahxccadyb}; Hongbo Kang {Hongbo Kang Dblpggxbabhi}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Charles McGuffey {Charles McGuffey Dblpbhdxachc}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+Dispersion is (Almost) Optimal under (A)synchrony | Ajay D. Kshemkalyani {Ajay D. Kshemkalyani Dblpjgxgdje}; Manish Kumar {Manish Kumar Dblpdfxeddcybe}; Anisur Rahaman Molla {Anisur Rahaman Molla Dblpbcxbaich}; Debasish Pattanayak {Debasish Pattanayak Dblpbifxaejf}; Gokarna Sharma {Gokarna Sharma Dblpgaxhigf}
+A Study of Synchronization Methods for Concurrent Size | Hen Kas-Sharir {Hen Kas-Sharir Dblpebaxedbi}; Gal Sela {Gal Sela Dblpggxdcfyb}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+@session Session 7 | 
+Fully-Dynamic Parallel Algorithms for Single-Linkage Clustering | Quinten De Man {Quinten De Man Dblpdjdxajae}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Kishen N. Gowda {Kishen N. Gowda Dblpcgexfeij}
+Persistent HyTM via Fast Path Fine-Grained Locking | Gaetano Coccimiglio {Gaetano C. Coccimiglio Dblpcbcxjchb}; Trevor Brown {Trevor Brown Dblpfgxbafigyb}; Srivatsan Ravi {Srivatsan Ravi Dblpbhxjaji}
+Parallel Batch-Dynamic Maximal Matching with Constant Work per Update | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Andrew C. Brady {Andrew C. Brady Dblpbhcxbdfh}
+A framework for boosting matching approximation: parallel, distributed, and dynamic | Slobodan Mitrovic {Slobodan Mitrovic Dblpbddxhddb}; Wen-Horng Sheu {Wen-Horng Sheu Dblpdfhxfajf}
+Non-preemptive Throughput Maximization under Time-varying Capacity | Aniket Murhekar {Aniket Murhekar Dblpcaaxicjh}; Manish Purohit {Manish Purohit Dblpbcfxcbgh}; Zoya Svitkina {Zoya Svitkina Dblpsxzoyasvitkina}; Erik Vee {Erik Vee Dblpacxdejc}; Joshua R. Wang {Joshua R. Wang Dblpbfaxchda}
+@session Brief Announcements | 
+Brief Announcement: Optimality Conditions for Parallel Communication-Avoiding Matrix Multiplication with Overlapped Communication | Mikhail Isaev {Mikhail Isaev Dblpbhxbahbf}; Srinivas Eswar {Srinivas Eswar Dblpccexbfgf}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}
+Δ-Snap: Snapshotting the Differential | Prasad Jayanti {Prasad Jayanti Dblpjxprasadjayanti}; Siddhartha Jayanti {Siddhartha Jayanti Dblpbidxjefh}
+Brief Announcement: Distributed Butterfly Analysis using Mobile Agents | Prabhat Kumar Chand {Prabhat Kumar Chand Dblpddexbdfc}; Apurba Das {Apurba Das Dblpjdxhgdayb}; Anisur Rahaman Molla {Anisur Rahaman Molla Dblpbcxbaich}
+Brief Announcement: Algorithms for Distance Sensitivity Oracles on the PRAM | Vignesh Manoharan {Vignesh Manoharan Dblpcbaxcfhc}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Brief Announcement: Improved Understanding of Landlord Under Suffix Analysis | Charles McGuffey {Charles McGuffey Dblpbhdxachc}; Bram Schuijff {Bram Schuijff Dblpebbxcjjc}; Adam Snelling {Adam Snelling Dblpebbxdahh}
+@session Session 9 | 
+Parallel Batch Queries on Dynamic Trees: Algorithms and Experiments | Humza Ikram {Humza Ikram Dblpddhxidia}; Andrew C. Brady {Andrew C. Brady Dblpbhcxbdfh}; Daniel Anderson {Daniel Anderson Dblpcaaxhifi}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}
+Formal Machine-Verification of MemSnap: An Efficient, Far-Future Linearizable Snapshot Algorithm | Siddhartha Jayanti {Siddhartha Jayanti Dblpbidxjefh}; Ugur Y. Yavuz {Ugur Y. Yavuz Dblpddjxgfbf}
+Don't Melt Your Cache: Low-Associativity with Heat-Sink | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Alex Conway {Alex Conway Dblpbhhxgcah}; Daniel DeLayo {Daniel DeLayo Dblpdcexaiee}; Martin Farach-Colton {Martin Farach-Colton Dblpfxmartinfarachcolton}; Jaehyun Han {Jaehyun Han Dblpdgxjfeb}; Linfeng He {Linfeng He Dblpdabxjehj}; Rob Johnson {Rob Johnson Dblpehxgbhcyb}; Sudarsun Kannan {Sudarsun Kannan Dblpicxjjdg}; William Kuszmaul {William Kuszmaul Dblpbeaxbbai}; Donald E. Porter {Donald E. Porter Dblpaixehdc}; Evan West {Evan West Dblpcjgxbhie}
+Bounded Memory in Distributed Networks | Ran Ben Basat {Ran Ben Basat Dblpbeaxhgja}; Keren Censor-Hillel {Keren Censor-Hillel Dblpjbxffjh}; Yi-Jun Chang {Yi-Jun Chang Dblpbdixejgf}; Wenchen Han {Wenchen Han Dblpccgxihfc}; Dean Leitersdorf {Dean Leitersdorf Dblpbhjxeicf}; Gregory Schwartzman {Gregory Schwartzman Dblpbhgxfdcc}
+@session Session 10 | 
+Scaling Parallel Algorithms to Massive Datasets using Multi-SSD Machines | Haohong Li {Haohong Li Dblpijxbabde}; Jamshed Khan {Jamshed Khan Dblpdajxaied}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}
+RACE: Operator Choreography for Inference Acceleration in Personalized Recommender System | Shaolong Li {Shaolong Li Dblpbjxfidg}; Xiang Yang {Xiang Yang Dblpfgxfhdj}; Jiaxing Liu {Jiaxing Liu Dblpccaxbagiyg}; Qi Qi {Qi Qi Dblpiaxgeagyb}; Jianxin Liao {Jianxin Liao Dblpgaxejfb}; Jun Huang {Jun Huang Dblpfbxfacc}; Jingyu Wang {Jingyu Wang Dblpdhxchejyb}
+JOVS: Joint Optimization of Vectorization and Scheduling for DNN on AI DSPs | Yaochen Han {Yaochen Han Dblpeagxbdeg}; Hongxu Jiang {Hongxu Jiang Dblpifxibgh}; Runhua Zhang {Runhua Zhang Dblpcejxhiigyc}; Rui She {Rui She Dblpfjxieafyb}
+The Impact of Partial Computations on the Red-Blue Pebble Game | Pál András Papp {Pál András Papp Dblpbdcxadfg}; Aleksandros Sobczyk {Aleksandros Sobczyk Dblpbhcxaffa}; Albert-Jan Nicholas Yzelman {Albert-Jan Nicholas Yzelman Dblpbdhxigae}
+@session Brief Announcements I | 
+Brief Announcement: A Novel Integrated Parallel Accelerator for an Irregular Killer App | Yuhao Song {Yuhao Song Dblpbbjxbedh}; Manoj Franklin {Manoj Franklin Dblpfxmanojfranklin}; Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Brief Announcement: Fine-Grained Computation in 3-Space: Matrix Multiplication, Paths, and Mazes | Quentin F. Stout {Quentin F. Stout Dblpsxquentinfstout}
+Brief Announcement: SCOT: Fix non-blocking data structures, not memory reclamation | Md Amit Hasan Arovi {Md Amit Hasan Arovi Dblpeafxdfjg}; Ruslan Nikolaev {Ruslan Nikolaev Dblpjixjhchyb}
+Brief Announcement: A Fully-Distributed Construction of Byzantine-Resilient Dynamic Peer-to-Peer Networks | Aayush Gupta {Aayush Gupta Dblpccxeifbye}; Gopal Pandurangan {Gopal Pandurangan Dblppxgopalpandurangan}
+Brief Announcement: Load Balancing with Duration Predictions | Yossi Azar {Yossi Azar Dblpaxyazar}; Niv Buchbinder {Niv Buchbinder Dblpeixebcd}; Tomer Epshtein {Tomer Epshtein Dblpebbxddef}
+Brief Announcement: Stochastic Parallel Scheduling with Bandit Feedback | Gerdus Benadè {Gerdus Benadè Dblpbjfxibga}; Rathish Das {Rathish Das Dblpcdfxcehb}; Thomas Lavastida {Thomas Lavastida Dblpcfhxebhc}
+Brief Announcement: Minimizing Communication for Parallel Symmetric Tensor Times Same Vector Computation | Hussam Al Daas {Hussam Al Daas Dblpcdjxcdbe}; Grey Ballard {Grey Ballard Dblpjfxdahf}; Laura Grigori {Laura Grigori Dblpiexhhi}; Suraj Kumar {Suraj Kumar Dblpbejxdicb}; Kathryn Rouse {Kathryn Rouse Dblpcafxcffe}; Mathieu Vérité {Mathieu Vérité Dblpcjbxffcb}
+@session Brief Announcements II | 
+Brief Announcement: LCTree: A Fast Hardware BVH Constructor for Real-Time Ray Tracing | Run Yan {Run Yan Dblpddbxiafg}; Su Yin {Su Yin Dblphdxdiic}; Hui Guo {Hui Guo Dblphaxcccbye}; Yongwen Wang {Yongwen Wang Dblpgexdjia}; Gang Chen {Gang Chen Dblpghxgdidycd}; Nong Xiao {Nong Xiao Dblpecxcfcfyb}; Libo Huang {Libo Huang Dblpeixeigdyc}
+Brief Announcement: Accelerating Distributed Search System with In-network Computation | Penghao Zhang {Penghao Zhang Dblpcejxccag}

@@ -1,0 +1,24 @@
+{
+ "year": 2000,
+ "source": "https://spaa.acm.org/2000/index.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote talk (Akamai)",
+     "authors": [
+      "Daniel Lewin {Daniel Lewin Dblpiixicj}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpiixicj": "88/829"
+ }
+}

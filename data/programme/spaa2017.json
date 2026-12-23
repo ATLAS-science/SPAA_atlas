@@ -1,0 +1,331 @@
+{
+ "year": 2017,
+ "source": "https://spaa.acm.org/2017/SPAA-Program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Beyond P vs. NP: Quadratic-Time Hardness for Big Data Problems",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Some Sequential Algorithms are Almost Always Parallel",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Blockchains and the Future of Distributed Computing",
+     "authors": [
+      "Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [
+    "Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomized Composable Coresets for Matching and Vertex Cover",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Almost Optimal Streaming Algorithms for Coverage Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bicriteria Distributed Submodular Maximization in a Few Rounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Energy Conservation in Data Centers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [
+    "Michael Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asymptotically Optimal Approximation Algorithms for Coflow Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Flexible Job Scheduling for Minimum Span",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing Total Weighted Flow Time with Calibrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight Bounds for Clairvoyant Dynamic Bin Packing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Scheduling Parallelizable Jobs Online to Maximize Throughput",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A New Improved Bound for Coflow Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [
+    "Hossein Bateni {MohammadHossein Bateni Dblpccxehdj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bounding Laconic Proof Systems by Solving CSPs in Parallel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matrix Multiplication, a Little Faster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Communication-Avoiding Parallel Algorithm for the Symmetric Eigenvalue Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sharing is Caring: Multiprocessor Scheduling with a Sharable Resource",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Graph Matching in Massive Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Using Multi-Level Parallelism and 2-3 Cuckoo Filters for Set Intersection Queries and Sparse Boolean Matrix Multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [
+    "Susanne Albers {Susanne Albers Dblpaxsusannealbers}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Partial Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Detection of Cycles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Graph Clustering by Load Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Scheduling in Distributed Transactional Memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [
+    "Keren Censor-Hillel {Keren Censor-Hillel Dblpjbxffjh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Is Our Model for Contention Resolution Wrong?: Confronting the Cost of Collisions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Reissue Policies for Reducing Tail Latency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impact of Knowledge on Election Time in Anonymous Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Swarm-based Incast Congestion Control in Datacenters Serving Web Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Approximation Algorithms for Unsplittable Resource Allocation Problems with Diseconomies of Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Towards Fault-Tolerant Bin Packing for Online Cloud Resource Allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [
+    "Frank Dehne {Frank K. H. A. Dehne Dblpdxfkhadehne}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Concurrent Data Structures for Near-Memory Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower Bounds in the Asymmetric External Memory Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hand-Over-Hand Transactions with Precise Memory Reclamation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Local Buffer Management for Information Gathering with Adversarial Traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Parallel Dynamic Tree Contraction via Self-Adjusting Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: STAR (Space-Time Adaptive and Reductive) Algorithms for Dynamic Programming Recurrences with more than O(1) Dependency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [
+    "Mohsen Ghaffari {Mohsen Ghaffari Dblpddxfghd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near Optimal Parallel Algorithms for Dynamic DFS in Undirected Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Julienne: A Framework for Parallel Graph Algorithms using Work-efficient Bucketing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Cover Time Bounds for the Coalescing-Branching Random Walk on Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Mobile Server Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Efficient Best Response Computation for Strategic Network Formation under Attack",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Complete Visibility for Oblivious Robots in Linear Time",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [
+    "Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Tree Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably Efficient Scheduling of Cache-oblivious Wavefront Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounding Cache Miss Costs of Multithreaded Computations Under General Schedulers: Extended Abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Meeting the Challenges of Parallelizing Sequential Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Hazard Eras - Non-Blocking Memory Reclamation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Extending Transactional Memory with Atomic Deferral",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Hardware Transactional Storage Class Memory",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphxmauriceherlihy": "h/MauriceHerlihy",
+  "Dblphxfmaufderheide": "h/FMaufderHeide",
+  "Dblpgxmichaeltgoodrich": "g/MichaelTGoodrich",
+  "Dblpccxehdj": "22/4739",
+  "Dblpaxsusannealbers": "a/SusanneAlbers",
+  "Dblpjbxffjh": "91/5597",
+  "Dblpdxfkhadehne": "d/FKHADehne",
+  "Dblpddxfghd": "33/5673",
+  "Dblpccxcifi": "22/2858"
+ }
+}

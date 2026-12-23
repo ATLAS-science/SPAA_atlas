@@ -1,0 +1,24 @@
+# HOPC 2024 (2nd HOPC), held with SPAA 2024
+# source: https://ucrparlay.github.io/hopc24/program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj} [organizer]; Yihan Sun {Yihan Sun Dblpbeaxjfda} [organizer]
+@session Programme | 
+Lock-Free Locks Revisited | Naama Ben-David {Naama Ben-David Dblpbgfxahgf}; Guy Blelloch {Guy Blelloch Dblpbxgeblelloch}; Yuanhao Wei {Yuanhao Wei Dblpbjixjfcg}
+Efficient Parallel Output-Sensitive Edit Distance | Xiangyun Ding {Xiangyun Ding Dblpceexcdfg}; Xiaojun Dong {Xiaojun Dong Dblpcfaxeaefyb}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Youzhe Liu {Youzhe Liu Dblpdfaxfecf}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Modern Software Libraries for Graph Partitioning | Lars Gottesbüren {Lars Gottesbüren Dblpcedxgiie}; Nikolai Maas {Nikolai Maas Dblpciexibga}; Peter Sanders {Peter Sanders Dblpsxpetersanders}; Daniel Seemaier {Daniel Seemaier Dblpccfxfecc}
+TeraHAC: Hierarchical Agglomerative Clustering of Trillion-Edge Graphs | Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Jakub Łącki {Jakub Łącki Dblpgdxjfbd}; Jason Lee {Jason Lee Dblpjbxdegg}; Vahab Mirrokni {Vahab Mirrokni Dblpmxvahabsmirrokni}
+Parallel Integer Sort: Theory and Practice | Xiaojun Dong {Xiaojun Dong Dblpcfaxeaefyb}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Fast and Space-Efficient Parallel Algorithms for Influence Maximization | Letong Wang {Letong Wang Dblpcebxfcdg}; Xiangyun Ding {Xiangyun Ding Dblpceexcdfg}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Jiffy: A Lock-free Skip List with Batch Updates and Snapshots | Tadeusz Kobus {Tadeusz Kobus Dblpcjxbahgd}; Maciej Kokociński {Maciej Kokociński Dblpbcgxafbd}; Paweł T. Wojciechowski {Paweł T. Wojciechowski Dblpwxpaweltwojciechowski}
+Concurrent Immediate Reference Counting | Jaehwang Jung {Jaehwang Jung Dblpbijxfghe}; Jeonghyeon Kim {Jeonghyeon Kim Dblpdagxefee}; Matthew J. Parkinson {Matthew J. Parkinson Dblpbjxfeed}; Jeehoon Kang {Jeehoon Kang Dblpbdaxjagf}
+Meta-configuration Tracking: A Universal, Sound, and Complete Forward Reasoning Technique for Machine-Verified Proofs of Linearizability | Prasad Jayanti {Prasad Jayanti Dblpjxprasadjayanti}; Siddhartha Jayanti {Siddhartha Jayanti Dblpbidxjefh}; Ugur Yavuz {Ugur Yavuz Dblpifxhcja}; Lizzie Hernandez {Lizzie Hernandez Dblpddjxgehf}
+Scalable SAT Solving on Demand | Dominik Schreiber {Dominik Schreiber Dblpbhixdajfyb}; Peter Sanders {Peter Sanders Dblpsxpetersanders}
+Concurrent Size | Gal Sela {Gal Sela Dblpggxdcfyb}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+@poster The FIDS Theorems: Tensions between Multinode and Multicore Performance in Transactional Systems | Naama Ben-David {Naama Ben-David Dblpbgfxahgf}; Gal Sela {Gal Sela Dblpggxdcfyb}; Adriana Szekeres {Adriana Szekeres Dblpgjxjigh}
+@poster Concurrent Disjoint Set Union | Siddhartha Jayanti {Siddhartha Jayanti Dblpbidxjefh}; Robert Tarjan {Robert Tarjan Dblptxrobertendretarjan}
+@poster BP-tree: Overcoming the Point-Range Operation Tradeoff for In-Memory B-trees | Helen Xu {Helen Xu Dblpgaxifchyb}; Amanda Li {Amanda Li Dblpdfixcade}; Brian Wheatman {Brian Wheatman Dblpbijxejji}; Manoj Marneni {Manoj Marneni Dblpdfixbhhe}; Prashant Pandey {Prashant Pandey Dblpgexgaabyb}
+@poster Parallel Derandomization for Coloring | Sam Coy {Sam Coy Dblpcjjxbjbh}; Artur Czumaj {Artur Czumaj Dblpcxarturczumaj}; Peter Davies {Peter Davies Dblpdgjxeecb}; Gopinath Mishra {Gopinath Mishra Dblpbhcxejjd}
+@poster Last-use Opacity: A Strong Safety Property for Transactional Memory with Prerelease Support | Konrad Siek {Konrad Siek Dblpjexfgia}; Paweł T. Wojciechowski {Paweł T. Wojciechowski Dblpwxpaweltwojciechowski}
+@poster TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators | Nandeeka Nayak {Nandeeka Nayak Dblpcjixifhg}; Toluwanimi Odemuyiwa {Toluwanimi O. Odemuyiwa Dblpdecxidbe}; Shubham Ugare {Shubham Ugare Dblpcchxdabe}; Christopher W. Fletcher {Christopher W. Fletcher Dblpcfxibgg}; Michael Pellauer {Michael Pellauer Dblpccxdjgj}; Joel S. Emer {Joel S. Emer Dblphdxccdb}
+@poster Fast, Parallel, and Cache-friendly Suffix Array Construction | Jamshed Khan {Jamshed Khan Dblpdajxaied}; Tobias Rubel {Tobias Rubel Dblpchixebdc}; Erin Molloy {Erin Molloy Dblpbdixghjh}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Robert Patro {Robert Patro Dblpggxieab}

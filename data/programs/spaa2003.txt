@@ -1,0 +1,66 @@
+# SPAA 2003
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://spaa.acm.org/2003/program-2003.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 47 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Scheduling I | 
+Optimal sharing of bags of tasks in heterogeneous clusters | Micah Adler {Micah Adler Dblpaxmicahadler}; Ying Gong {Ying Gong Dblpeixgjab}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+Minimizing total flow time and total completion time with immediate dispatching | Nir Avrahami {Nir Avrahami Dblpjbxbhbi}; Yossi Azar {Yossi Azar Dblpaxyazar}
+Online deadline scheduling: multiple machines and randomization | Jae-Ha Lee {Jae-Ha Lee Dblpiexghje}
+@session Routing I | 
+A practical algorithm for constructing oblivious routing schemes | Marcin Bienkowski {Marcin Bienkowski Dblpgdxgbff}; Miroslaw Korzeniowski {Miroslaw Korzeniowski Dblpihxfcgd}; Harald Räcke {Harald Räcke Dblpajxbjbb}
+A polynomial-time tree decomposition to minimize congestion | Chris Harrelson {Chris Harrelson Dblpgdxdgac}; Kirsten Hildrum {Kirsten Hildrum Dblphxkirstenhildrum}; Satish Rao {Satish Rao Dblprxsrao}
+Online oblivious routing | Nikhil Bansal {Nikhil Bansal Dblpgjxfgab}; Avrim Blum {Avrim Blum Dblpbxavrimblum}; Shuchi Chawla {Shuchi Chawla Dblpcxshuchichawla}; Adam Meyerson {Adam Meyerson Dblpmxameyerson}
+Novel architectures for P2P applications: the continuous-discrete approach | Moni Naor {Moni Naor Dblpnxmoninaor}; Udi Wieder {Udi Wieder Dblpwxudiwieder}
+@session Networks I | 
+Optimal fault-tolerant linear arrays | Toshinori Yamada {Toshinori Yamada Dblpbexegai}; Shuichi Ueno {Shuichi Ueno Dblpibxbfib}
+The effect of communication costs in solid-state quantum computing architectures | Dean Copsey {Dean Copsey Dblpcixgieb}; Mark Oskin {Mark Oskin Dblpoxmarkoskin}; Tzvetan S. Metodi {Tzvetan S. Metodi Dblpbexbjfi}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}; Isaac L. Chuang {Isaac L. Chuang Dblpfexecdh}; John Kubiatowicz {John Kubiatowicz Dblpkxjohnkubiatowicz}
+VLSI layout of trees into grids of minimum width | Akira Matsubayashi {Akira Matsubayashi Dblpdgxbed}
+@session Algorithms I | 
+I/O-efficient topological sorting of planar DAGs | Lars Arge {Lars Arge Dblpaxlarge}; Laura Toma {Laura Toma Dblpaixbfcj}; Norbert Zeh {Norbert Zeh Dblphdxddjf}
+MST construction in O(log log n) communication rounds | Zvi Lotker {Zvi Lotker Dblphexdhae}; Elan Pavlov {Elan Pavlov Dblpibxicg}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}; David Peleg {David Peleg Dblppxdavidpeleg}
+@session Scheduling II | 
+A proportionate fair scheduling rule with good worst-case performance | Micah Adler {Micah Adler Dblpaxmicahadler}; Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Tom Friedetzky {Tom Friedetzky Dblpfxtomfriedetzky}; Leslie Ann Goldberg {Leslie Ann Goldberg Dblpghxjeb}; Paul W. Goldberg {Paul W. Goldberg Dblpibxhga}; Mike Paterson {Mike Paterson Dblppxmikepaterson}
+Integrated prefetching and caching in single and parallel disk systems | Susanne Albers {Susanne Albers Dblpaxsusannealbers}; Markus Büttner {Markus Büttner Dblpjixfehj}
+@session SPAA Revue I | 
+High throughput, parallelized 128-bit AES encryption in a resource-limited FPGA | Christopher Caltagirone {Christopher Caltagirone Dblphfxegdd}; Kasi Anantha {Kasi Anantha Dblpifxfecd}
+MAPO: using a committee of algorithm-experts for parallel optimization of costly functions | Christine A. Shoemaker {Christine A. Shoemaker Dblpibxffcg}; Rommel G. Regis {Rommel G. Regis Dblpfhxbgjg}
+Short length menger's theorem and reliable optical routing | Amitabha Bagchi {Amitabha Bagchi Dblphhxfade}; Amitabh Chaudhary {Amitabh Chaudhary Dblpjcxdgaa}; Petr Kolman {Petr Kolman Dblpfixebff}
+Relaxing the problem-size bound for out-of-core columnsort | Geeta Chaudhry {Geeta Chaudhry Dblphdxiag}; Elizabeth A. Hamon {Elizabeth A. Hamon Dblpjfxeiga}; Thomas H. Cormen {Thomas H. Cormen Dblpcxthcormen}
+Bicriteria approximation algorithms for scheduling problems with communications | Evripidis Bampis {Evripidis Bampis Dblpahxddaa}; Alexander V. Kononov {Alexander V. Kononov Dblpfdxddib}
+The complexity of verifying memory coherence | Jason F. Cantin {Jason F. Cantin Dblpbjxgfij}; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}; James E. Smith {James E. Smith Dblpbhxbjihyb}
+@session Algorithms II | 
+Performance comparison of MPI and three openMP programming styles on shared memory multiprocessors | Géraud Krawezik {Géraud Krawezik Dblpijxbfdc}
+Quantifying instruction criticality for shared memory multiprocessors | Tong Li {Tong Li Dblpcjxdicgyd}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}; Daniel J. Sorin {Daniel J. Sorin Dblpchxcage}
+Asynchronous parallel disk sorting | Roman Dementiev {Roman Dementiev Dblpdxromandementiev}; Peter Sanders {Peter Sanders Dblpsxpetersanders}
+@session Networks II | 
+Designing overlay multicast networks for streaming | Konstantin Andreev {Konstantin Andreev Dblpfixefcb}; Bruce M. Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}; Adam Meyerson {Adam Meyerson Dblpmxameyerson}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}
+Combining online algorithms for rejection and acceptance | Yossi Azar {Yossi Azar Dblpaxyazar}; Avrim Blum {Avrim Blum Dblpbxavrimblum}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}
+Off-line and on-line guaranteed start-up delay for media-on-demand with stream merging | Amotz Bar-Noy {Amotz Bar-Noy Dblpbxamotzbarnoy}; Justin Goshi {Justin Goshi Dblpfixfehc}; Richard E. Ladner {Richard E. Ladner Dblplxreladner}
+TCP is competitive against a limited adversary | Jeff Edmonds {Jeff Edmonds Dblpexjeffedmonds}; Suprakash Datta {Suprakash Datta Dblpjdxjef}; Patrick W. Dymond {Patrick W. Dymond Dblpigxhabh}
+@session Routing II | 
+Compact routing with name independence | Marta Arias {Marta Arias Dblpddxbecc}; Lenore Cowen {Lenore Cowen Dblpcxlenorecowen}; Kofi A. Laing {Kofi A. Laing Dblplxkofialaing}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}; Orjeta Taka {Orjeta Taka Dblpcexcjha}
+Tree based MPLS routing | Anupam Gupta {Anupam Gupta Dblpchxcjdb}; Amit Kumar {Amit Kumar Dblpkxamitkumarb}; Mikkel Thorup {Mikkel Thorup Dblptxmikkelthorup}
+Throughput-centric routing algorithm design | Brian Towles {Brian Towles Dblpfixccee}; William J. Dally {William J. Dally Dblpdxwjdally}; Stephen P. Boyd {Stephen P. Boyd Dblpbxspboyd}
+@session Ad Hoc Networks | 
+Analysis of link reversal routing algorithms for mobile ad hoc networks | Costas Busch {Costas Busch Dblpdixbcgi}; Srikanth Surapaneni {Srikanth Surapaneni Dblpicxffad}; Srikanta Tirthapura {Srikanta Tirthapura Dblpeaxdhba}
+On local algorithms for topology control and routing in ad hoc networks | Lujun Jia {Lujun Jia Dblpdbxige}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+Worst case mobility in ad hoc networks | Christian Schindelhauer {Christian Schindelhauer Dblpsxchristianschindelhauer}; Tamás Lukovszki {Tamás Lukovszki Dblpaaxbgah}; Stefan Rührup {Stefan Rührup Dblpidxfhc}; Klaus Volbert {Klaus Volbert Dblpaaxegac}
+@session SPAA Revue II | 
+Buffer overflows of merging streams | Alexander Kesselman {Alexander Kesselman Dblpkxalexanderkesselman}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}; Zvi Lotker {Zvi Lotker Dblphexdhae}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}
+Randomized permutations in a coarse grained parallel environment | Jens Gustedt {Jens Gustedt Dblpgxjensgustedt}
+Efficient galois field arithmetic on SIMD architectures | Raghav Bhaskar {Raghav Bhaskar Dblpjhxgbaa}; Pradeep K. Dubey {Pradeep K. Dubey Dblpegxghff}; Vijay Kumar {Vijay Kumar Dblpbibxciie}; Atri Rudra {Atri Rudra Dblpaexejia}
+@session Load Balancing | 
+The load rebalancing problem | Gagan Aggarwal {Gagan Aggarwal Dblphfxdieh}; Rajeev Motwani {Rajeev Motwani Dblpmxrajeevmotwani}; An Zhu {An Zhu Dblpadxdhgb}
+Load balancing of unit size tokens and expansion properties of graphs | Robert Elsässer {Robert Elsässer Dblpexrobertelsasser}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}
+Cycle stealing under immediate dispatch task assignment | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Cuihong Li {Cuihong Li Dblpfdxehfa}; Takayuki Osogami {Takayuki Osogami Dblpjfxfgdb}; Alan Scheller-Wolf {Alan Scheller-Wolf Dblpebxbgji}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+@session Algorithms III | 
+Polynomial time algorithms for network information flow | Peter Sanders {Peter Sanders Dblpsxpetersanders}; Sebastian Egner {Sebastian Egner Dblpggxdfea}; Ludo M. G. M. Tolhuizen {Ludo M. G. M. Tolhuizen Dblpafxhcbi}
+Improved approximation algorithms for the freeze-tag problem | Esther M. Arkin {Esther M. Arkin Dblpegxfade}; Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Dongdong Ge {Dongdong Ge Dblpebxdeee}
+@session Distributed Computing | 
+Toward a decidable notion of sequential consistency | Jesse D. Bingham {Jesse D. Bingham Dblpahxeebf}; Anne Condon {Anne Condon Dblpcxannecondon}; Alan J. Hu {Alan J. Hu Dblpabxchbc}
+Nonblocking k-compare-single-swap | Victor Luchangco {Victor Luchangco Dblpdbxdbac}; Mark Moir {Mark Moir Dblpmxmarkmoir}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Can we elect if we cannot compare? | Lali Barrière {Lali Barrière Dblpbxlalibarriere}; Paola Flocchini {Paola Flocchini Dblpjgxhhi}; Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}; Nicola Santoro {Nicola Santoro Dblpsxnicolasantoro}
+@session Networks III | 
+Information gathering in adversarial systems: lines and cycles | Kishore Kothapalli {Kishore Kothapalli Dblpiexcgii}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+A near optimal scheduler for switch-memory-switch routers | Adnan Aziz {Adnan Aziz Dblpfdxfdgi}; Amit Prakash {Amit Prakash Dblphgxccgj}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Scheduling policies for CIOQ switches | Alexander Kesselman {Alexander Kesselman Dblpkxalexanderkesselman}; Adi Rosén {Adi Rosén Dblprxadirosen}

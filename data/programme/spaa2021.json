@@ -1,0 +1,344 @@
+{
+ "year": 2021,
+ "source": "https://spaa.acm.org/2021/Program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Panel",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "SPAA'21 Panel Paper: Architecture-Friendly Algorithms versus Algorithm-Friendly Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed",
+   "chairs": [
+    "Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding Subgraphs in Highly Dynamic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Sparsity Awareness in Distributed Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Four Shades of Deterministic Leader Election in Anonymous Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Time-Energy Trade-Offs for Deterministic Leader Election",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supervised Average Consensus in Anonymous Dynamic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Size Discovery and Topology Recognition in Radio Networks with Short Labels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Scaffolding for Efficient Stabilization of the Chord Overlay Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed + Shared Memory",
+   "chairs": [
+    "Gopal Pandurangan {Gopal Pandurangan Dblppxgopalpandurangan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Load-Balancing through Distributed Token Dropping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Complexity of Load Balancing in Dynamic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Graph Coloring Made Easy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Oblivious Algorithms for Multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BALM: QoS-Aware Memory Bandwidth Partitioning for Multi-Socket Cloud Nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PHPRX: An Efficient Hash Table for Persistent Memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Shared Memory",
+   "chairs": [
+    "Vahab Mirrokni {Vahab S. Mirrokni Dblpmxvahabsmirrokni}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Processing-in-Memory Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Parallel Self-Adjusting Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Durable Queues: The Second Amendment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hemlock: Compact and Scalable Mutual Exclusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Scalable Concurrent Algorithm for Dynamic Connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VBR: Version Based Reclamation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Race-detection / Data Structure",
+   "chairs": [
+    "Panagiota Fatourou {Panagiota Fatourou Dblpeexgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Parallel Determinacy Race Detection for Structured Futures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pebbles, Graphs, and a Pinch of Combinatorics: Towards Tight I/O Lower Bounds for Statically Analyzable Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Access History for Race Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Scalable Recoverable Skip List for Persistent Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Conflict Detection for Transactional Data Structure Libraries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Semifinalists",
+   "chairs": [
+    "Yossi Azar {Yossi Azar Dblpaxyazar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast Stencil Computations using Fast Fourier Transforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms for Right-Sizing Heterogeneous Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Clairvoyant Scheduling with Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Span Parallel Algorithms for the Binary-Forking Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper",
+   "chairs": [
+    "Yossi Azar {Yossi Azar Dblpaxyazar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Minimum Cuts in O(m log2n) Work and Low Depth",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms",
+   "chairs": [
+    "Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Online Weighted Multi-Level Paging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Virtual Network Embeddings for Tree Topologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Paging and the Address-Translation Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling Opportunistic Links in Two-Tiered Reconfigurable Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Busy-Time Scheduling on Heterogeneous Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speed Scaling with Explorable Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Block-Granularity-Aware Caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms/Practical-Algorithms",
+   "chairs": [
+    "Julian Shun {Julian Shun Dblpicxjihg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficiency and Stability in Euclidean Network Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Stepping Algorithms and Implementations for Parallel Shortest Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provable Advantages for Graph Algorithms in Spiking Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Min-Max Gathering of Oblivious Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Distributed Algorithms for Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Self-Adjusting Networks for the Matching Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "MPC/PRAM",
+   "chairs": [
+    "Yan Gu {Yan Gu Dblpgbxcacjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "String Matching with Wildcards in the Massively Parallel Computation Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Massively Parallel Algorithms for Distance Approximation and Spanners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic PRAM Approximate Shortest Paths in Polylogarithmic Time and Slightly Super-Linear Work",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Algorithms for Finding Large Cliques in Sparse Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Work-Optimal Parallel Minimum Cuts for Non-Sparse Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Network Mapping Algorithms",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpajxfbbd": "09/5113",
+  "Dblprxrrajaraman": "r/RRajaraman",
+  "Dblppxgopalpandurangan": "p/GopalPandurangan",
+  "Dblpmxvahabsmirrokni": "m/VahabSMirrokni",
+  "Dblpeexgb": "44/61",
+  "Dblpaxyazar": "a/YAzar",
+  "Dblphxfmaufderheide": "h/FMaufderHeide",
+  "Dblpicxjihg": "82/9876",
+  "Dblpgbxcacjyb": "61/2029-1"
+ }
+}

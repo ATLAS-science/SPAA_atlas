@@ -1,0 +1,307 @@
+{
+ "year": 2014,
+ "source": "https://www.cs.jhu.edu/~spaa/2014/SPAA-Program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A distributed perspective on graph connectivity and cuts",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "A universal approach to data center network design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On dynamic bin packing for resource allocation in the cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the online fault-tolerant server consolidation problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitively scheduling tasks with intermediate parallelizability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experimental analysis of space-bounded schedulers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On computing maximal independent sets of hypergraphs in parallel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical graph partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple parallel and distributed algorithms for spectral graph sparsification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: few buffers, many hot spots, and no tree saturation (with high probability)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: queue delegation locking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: fast dual ring queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: concurrent data structures for efficient streaming aggregation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: cache-oblivious scheduling of streaming pipelines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: persistent unfairness arising from cache residency imbalance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Structures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Provably good scheduling for parallel programs that use data structures through implicit batching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Phase-concurrent hash tables for determinism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling selfish jobs on multidimensional parallel machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LP rounding and combinatorial algorithms for minimizing active and busy time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling shared continuous resources on many-cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A note on multiprocessor speed scaling with precedence constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A simple and practical linear-work parallel algorithm for connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Executing dynamic data-graph computations deterministically using chromatic scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ordering heuristics for parallel graph coloring",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional Memory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The PCL theorem: transactions cannot be parallel, consistent and live",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive integration of hardware and software lock elision techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transaction-friendly condition variables",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: fairness-efficiency tradeoffs in tiered storage allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: deadline-aware scheduling of big-data processing jobs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: parallelization of asynchronous variational integrators forshared memory architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief annoucement: a distributed minimum cut approximation scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: amoebot - a new model for programmable matter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: faster 3-periodic merging networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Automatic Complexity Analysis and Streaming",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic complexity analysis of explicitly parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel streaming frequency-based aggregates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simple dynamics for plurality consensus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "(Near) optimal resource-competitive broadcast with jamming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ephemeral networks with random availability of links: diameter and connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality-based network creation games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lower Bounds",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding approximate partitions and splitters in external memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On characterizing the data movement complexity of computational DAGs for parallel execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tradeoffs between synchronization, communication, and computation in parallel linear algebra computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Randomness (Best Paper)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel peeling algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced allocations and double hashing",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

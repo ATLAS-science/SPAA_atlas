@@ -1,0 +1,56 @@
+# SPAA 2004
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://spaa.acm.org/2004/program-2004.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 40 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Routing I | 
+On delivery times in packet networks under adversarial traffic | Adi Rosén {Adi Rosén Dblprxadirosen}; Michael S. Tsirkin {Michael S. Tsirkin Dblphexfiga}
+Adaptive channel queue routing on k-ary n-cubes | Arjun Singh {Arjun Singh Dblpbhxbedh}; William J. Dally {William J. Dally Dblpdxwjdally}; Amit K. Gupta {Amit K. Gupta Dblpggxcicc}; Brian Towles {Brian Towles Dblpfixccee}
+Compact name-independent routing with minimum stretch | Ittai Abraham {Ittai Abraham Dblpdgxfhca}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}; Dahlia Malkhi {Dahlia Malkhi Dblpmxdahliamalkhi}; Noam Nisan {Noam Nisan Dblpnxnoamnisan}; Mikkel Thorup {Mikkel Thorup Dblptxmikkelthorup}
+@session Peer-to-Peer Systems | 
+Object location in realistic networks | Kirsten Hildrum {Kirsten Hildrum Dblphxkirstenhildrum}; Robert Krauthgamer {Robert Krauthgamer Dblpkxrobertkrauthgamer}; John Kubiatowicz {John Kubiatowicz Dblpkxjohnkubiatowicz}
+Simple efficient load balancing algorithms for peer-to-peer systems | David R. Karger {David R. Karger Dblpkxdavidrkarger}; Matthias Ruhl {Matthias Ruhl Dblpeexcfah}
+Consistent and compact data management in distributed storage systems | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+Geometric generalizations of the power of two choices | John W. Byers {John W. Byers Dblpbxjohnwbyers}; Jeffrey Considine {Jeffrey Considine Dblpidxdgdb}; Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}
+@session Caching I | 
+Fighting against two adversaries: page migration in dynamic networks | Marcin Bienkowski {Marcin Bienkowski Dblpgdxgbff}; Miroslaw Korzeniowski {Miroslaw Korzeniowski Dblpihxfcgd}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+Online hierarchical cooperative caching | Xiaozhou Li {Xiaozhou Li Dblplxxiaozhousteveli}; C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}; Mitul Tiwari {Mitul Tiwari Dblpbhxcbce}; Arun Venkataramani {Arun Venkataramani Dblpvxarunvenkataramani}
+New results on web caching with request reordering | Susanne Albers {Susanne Albers Dblpaxsusannealbers}
+@session Routing II | 
+Packet-mode policies for input-queued switches | Dan Guez {Dan Guez Dblpjdxcdc}; Alexander Kesselman {Alexander Kesselman Dblpkxalexanderkesselman}; Adi Rosén {Adi Rosén Dblprxadirosen}
+Parallelism versus memory allocation in pipelined router forwarding engines | Fan R. K. Chung {Fan R. K. Chung Dblpcxfrkchung}; Ronald L. Graham {Ronald L. Graham Dblpgxrlgraham}; George Varghese {George Varghese Dblpvxgeorgevarghese}
+Lower bounds for graph embeddings and combinatorial preconditioners | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Peter C. Richter {Peter C. Richter Dblpagxbdh}
+@session Algorithms | 
+Balanced graph partitioning | Konstantin Andreev {Konstantin Andreev Dblpfixefcb}; Harald Räcke {Harald Räcke Dblpajxbjbb}
+Bi-criteria algorithm for scheduling jobs on cluster platforms | Pierre-François Dutot {Pierre-François Dutot Dblpgdxfiif}; Lionel Eyraud {Lionel Eyraud-Dubois Dblpexlioneleyrauddubois}; Grégory Mounié {Grégory Mounié Dblpmxgregorymounie}; Denis Trystram {Denis Trystram Dblpbfxgjjh}
+On-the-fly maintenance of series-parallel relationships in fork-join multithreaded programs | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Seth Gilbert {Seth Gilbert Dblpiexdgab}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+An NC algorithm for finding a maximal acyclic set in a graph | Aaron Windsor {Aaron Windsor Dblpcaxbigg}
+@session Networks I | 
+Scheduling against an adversarial network | Stefano Leonardi {Stefano Leonardi Dblplxstefanoleonardi}; Alberto Marchetti-Spaccamela {Alberto Marchetti-Spaccamela Dblpmxalbertomarchettispaccamela}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+On achieving optimized capacity utilization in application overlay networks with multiple competing sessions | Yi Cui {Yi Cui Dblpgfxcfhgyb}; Baochun Li {Baochun Li Dblplxbaochunli}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+Pagoda: a dynamic overlay network for routing, data management, and multicasting | Ankur Bhargava {Ankur Bhargava Dblpccxfgba}; Kishore Kothapalli {Kishore Kothapalli Dblpiexcgii}; Chris Riley {Chris Riley Dblpdfxcijc}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Mark Thober {Mark Thober Dblphbxehgj}
+@session Algorithmic Game Theory | 
+Sharing the cost of multicast transmissions in wireless networks | Vittorio Bilò {Vittorio Bilò Dblpbxvittoriobilo}; Chiara Di Francescomarino {Chiara Di Francescomarino Dblpjaxeifa}; Michele Flammini {Michele Flammini Dblpfxmicheleflammini}; Giovanna Melideo {Giovanna Melideo Dblpcjxcdjh}
+Selfish load balancing and atomic congestion games | Subhash Suri {Subhash Suri Dblpsxsubhashsuri}; Csaba D. Tóth {Csaba D. Tóth Dblptxcsabadtoth}; Yunhong Zhou {Yunhong Zhou Dblpifxefgh}
+How to route and tax selfish unsplittable traffic | Vincenzo Auletta {Vincenzo Auletta Dblpejxddii}; Roberto De Prisco {Roberto De Prisco Dblpedxfigg}; Paolo Penna {Paolo Penna Dblpdcxdbgi}; Pino Persiano {Giuseppe Persiano Dblppxgiuseppepersiano}
+@session Shared Memory and Architecture | 
+A scalable lock-free stack algorithm | Danny Hendler {Danny Hendler Dblphbxbeid}; Nir Shavit {Nir Shavit Dblpsxnirshavit}; Lena Yerushalmi {Lena Yerushalmi Dblpjaxgeb}
+DCAS is not a silver bullet for nonblocking algorithm design | Simon Doherty {Simon Doherty Dblpdcxecdi}; David Detlefs {David Detlefs Dblpgbxhce}; Lindsay Groves {Lindsay Groves Dblpdfxfhib}; Christine H. Flood {Christine H. Flood Dblpdixdgee}; Victor Luchangco {Victor Luchangco Dblpdbxdbac}; Paul Alan Martin {Paul Alan Martin Dblpafxgaiha}; Mark Moir {Mark Moir Dblpmxmarkmoir}; Nir Shavit {Nir Shavit Dblpsxnirshavit}; Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}
+Efficient orchestration of sub-word parallelism in media processors | John Y. Oliver {John Y. Oliver Dblpfhxcica}; Venkatesh Akella {Venkatesh Akella Dblpaxvenkateshakella}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}
+@session Caching II | 
+Effectively sharing a cache among threads | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+Cache-oblivious shortest paths in graphs using buffer heap | Rezaul Alam Chowdhury {Rezaul Chowdhury Dblpafxddba}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Online algorithms for prefetching and caching on parallel disks | Rahul Shah {Rahul Shah Dblphfxdfaa}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+@session SPAA Revue | 
+Improved combination of online algorithms for acceptance and rejection | David P. Bunde {David P. Bunde Dblpdaxcfjb}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}
+Time complexity of practical parallel steiner point insertion algorithms | Daniel A. Spielman {Daniel A. Spielman Dblpsxdanielaspielman}; Shang-Hua Teng {Shang-Hua Teng Dblptxshanghuateng}; Alper Üngör {Alper Üngör Dblpfjxbaid}
+The inherent queuing delay of parallel packet switches | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; David Hay {David Hay Dblpjhxcigh}
+Efficient search in unstructured peer-to-peer networks | Vicent Cholvi {Vicent Cholvi Dblpcxvicentcholvi}; Pascal Felber {Pascal Felber Dblpfxpascalfelber}; Ernst W. Biersack {Ernst W. Biersack Dblpexernstwbiersack}
+The potential in energy efficiency of a speculative chip-multiprocessor | Yuu Tanaka {Yuu Tanaka Dblpbaxcghj}; Toshinori Sato {Toshinori Sato Dblphbxbaiyb}; Takenori Koushiro {Takenori Koushiro Dblpddxddgh}
+@session Networks II | 
+Online algorithms for network design | Adam Meyerson {Adam Meyerson Dblpmxameyerson}
+Expansion properties of (secure) wireless networks | Alessandro Panconesi {Alessandro Panconesi Dblpfdxgffi}; Jaikumar Radhakrishnan {Jaikumar Radhakrishnan Dblpijxfehg}
+The effect of faults on network expansion | Amitabha Bagchi {Amitabha Bagchi Dblphhxfade}; Ankur Bhargava {Ankur Bhargava Dblpccxfgba}; Amitabh Chaudhary {Amitabh Chaudhary Dblpjcxdgaa}; David Eppstein {David Eppstein Dblpexdeppstein}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+@session Distributed Computation | 
+Dynamic analysis of the arrow distributed protocol | Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}; Roger Wattenhofer {Roger Wattenhofer Dblpwxrogerwattenhofer}
+Optimal early stopping uniform consensus in synchronous systems with process omission failures | Philippe Raipin Parvédy {Philippe Raipin Parvédy Dblpegxcfif}; Michel Raynal {Michel Raynal Dblprxmichelraynal}
+Writing-all deterministically and optimally using a non-trivial number of asynchronous processors | Dariusz R. Kowalski {Dariusz R. Kowalski Dblpedxgbaj}; Alexander A. Shvartsman {Alexander A. Shvartsman Dblpsxalexanderashvartsman}

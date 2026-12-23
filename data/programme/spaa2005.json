@@ -1,0 +1,301 @@
+{
+ "year": 2005,
+ "source": "https://www.cs.jhu.edu/~spaa/2005/SPAA-Program.txt",
+ "read": "2026-12-23",
+ "note": "Two of the sessions were joint with PODC; their papers printed in the PODC book are not listed here.",
+ "sessions": [
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Invited talk",
+     "authors": [
+      "Elias Koutsoupias {Elias Koutsoupias Dblpdfxeebb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Queuing and Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomized queue management for DiffServ",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomization does not reduce the average delay in parallel packet switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic circular work-stealing deque",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lexicographic QoS scheduling for parallel I/O",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Joint session with PODC I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coloring unstructured radio networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Name independent routing for growth bounded networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Windows scheduling of arbitrary length jobs on parallel machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel scheduling of complex dags under uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On distributed smooth scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling malleable tasks with precedence constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sensor Networks and Ad Hoc Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Irrigating ad hoc networks in constant time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An adaptive power conservation scheme for heterogeneous wireless sensor networks with node redeployment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant density spanners for wireless ad-hoc networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Peer-to-Peer Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The expansion and mixing time of skip graphs with applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decentralized algorithms using both local and random probes for P2P load balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast construction of overlay networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Peer-to-peer networks based on random transformations of connected regular undirected graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel and Quantum Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Processor efficient parallel matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing time with polynomial circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding effective support-tree preconditioners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is partial quantum search of a database any easier?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Game Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A truthful mechanism for the non-utilitarian minimum radius spanning tree problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Selfish routing with incomplete information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A segmented parallel-prefix VLSI circuit with small delays for small segments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A forward planning situated protocol for data propagation in wireless sensor networks based on swarm intelligence techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous virtual mobile nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A space lower bound for name-independent compact routing in trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On competitive online read-many parallel disks scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms and Data Structures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Weighted distributed hash tables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent cache-oblivious b-trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Admission control to minimize rejections and online set cover with repetitions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient algorithms for verifying memory consistency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Joint session with PODC II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using elimination to implement scalable and lock-free FIFO queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collaborate with strangers to find own preferences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic page migration with stochastic requests",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Broadcasting on networks of workstations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Traffic engineering of management flows by link augmentations on confluent trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Value-maximizing deadline scheduling and its application to animation rendering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Radio Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Radio communication in random graphs: extended abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oblivious routing on geometric networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adversarial contention resolution for simple channels",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdfxeebb": "35/4411"
+ }
+}

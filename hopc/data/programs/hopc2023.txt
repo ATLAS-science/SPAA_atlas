@@ -1,0 +1,22 @@
+# HOPC 2023 (1st HOPC), held with SPAA 2023
+# source: https://ucrparlay.github.io/hopc23/program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj} [organizer]; Yihan Sun {Yihan Sun Dblpbeaxjfda} [organizer]
+@session Programme | 
+@poster Parallel Strong Connectivity Based on Faster Reachability | Letong Wang {Letong Wang Dblpcebxfcdg}; Xiaojun Dong {Xiaojun Dong Dblpcfaxeaefyb}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Provably Fast and Space-Efficient Parallel Biconnectivity | Xiaojun Dong {Xiaojun Dong Dblpcfaxeaefyb}; Letong Wang {Letong Wang Dblpcebxfcdg}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+Efficient Construction of Directed Hopsets and Parallel Single-source Shortest Paths | Nairen Cao {Nairen Cao Dblpbhgxjfbi}; Jeremy Fineman {Jeremy Fineman Dblpdhxcigi}; Katina Russell {Katina Russell Dblpcdcxjaib}
+@poster Empirical Challenge for NC Theory | Ananth Hari {Ananth Hari Dblpcggxdchi}; Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Faster Parallel Exact Density Peaks Clustering | Yihao Huang {Yihao Huang Dblpcffxfaifye}; Shangdi Yu {Shangdi Yu Dblpcdgxedea}; Julian Shun {Julian Shun Dblpicxjihg}
+CommonGraph: Graph Analytics on Evolving Data | Mahbod Afarin {Mahbod Afarin Dblpdaexachb}; Chao Gao {Chao Gao Dblpigxfdff}; Shafiur Rahman {Shafiur Rahman Dblpcaaxdbdh}; Nael Abu-Ghazaleh {Nael Abu-Ghazaleh Dblpigxcgfe}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+@poster Streaming Sparse Graphs Using Efficient Dynamic Sets | Brian Wheatman {Brian Wheatman Dblpbijxejji}; Randal Burns {Randal Burns Dblpbxrandalcburns}
+Theoretically and Practically Efficient Parallel Nucleus Decomposition | Jessica Shi {Jessica Shi Dblpcbbxibcg}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Julian Shun {Julian Shun Dblpicxjihg}
+Fast Parallel Algorithms for Euclidean Minimum Spanning Tree and Hierarchical Spatial Clustering | Yiqiu Wang {Yiqiu Wang Dblpcagxheih}; Shangdi Yu {Shangdi Yu Dblpcdgxedea}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Julian Shun {Julian Shun Dblpicxjihg}
+@poster Static Prediction of Parallel Computation Graphs | Stefan K Muller {Stefan K Muller Dblpbgcxaefa}
+Smarter Atomic Smart Pointers: Safe and Efficient Concurrent Memory Management | Daniel Anderson {Daniel Anderson Dblpcaaxhifi}; Guy Blelloch {Guy Blelloch Dblpbxgeblelloch}; Yuanhao Wei {Yuanhao Wei Dblpbjixjfcg}
+@poster Taming Misaligned Graph Traversals in Concurrent Graph Processing | Xizhe Yin {Xizhe Yin Dblpbghxfhih}; Zhijia Zhao {Zhijia Zhao Dblpeaxghdc}; Rajiv Gupta {Rajiv Gupta Dblpgxrajivgupta}
+PIM-tree: A Skew-resistant Index for Processing-in-Memory | Hongbo Kang {Hongbo Kang Dblpggxbabhi}; Yiwei Zhao {Yiwei Zhao Dblpcahxccadyb}; Guy E. Blelloch {Guy Blelloch Dblpbxgeblelloch}; Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Charles McGuffey {Charles McGuffey Dblpbhdxachc}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+@poster BLOCKSET (Block-Aligned Serialized Trees): Reducing Inference Latency for Tree-Ensemble Deployment | Meghana Madhyastha {Meghana Madhyastha Dblpcbaxdehb}; Randal Burns {Randal Burns Dblpbxrandalcburns}
+Accelerating Sparse Data Orchestration via Dynamic Reflexive Tiling | Toluwanimi O. Odemuyiwa {Toluwanimi O. Odemuyiwa Dblpdecxidbe}; Hadi Asghari-Moghaddam {Hadi Asghari-Moghaddam Dblpbgcxjhge}; Michael Pellauer {Michael Pellauer Dblpccxdjgj}; Kartik Hegde {Kartik Hegde Dblpcbixfgbi}; Po-An Tsai {Po-An Tsai Dblpbgaxaffc}; Neal C. Crago {Neal C. Crago Dblpaaxfghc}; Aamer Jaleel {Aamer Jaleel Dblpjjxgjae}; John D. Owens {John D. Owens Dblpjhxbdgh}; Edgar Solomonik {Edgar Solomonik Dblpfjxijgf}; Joel S. Emer {Joel S. Emer Dblphdxccdb}; Christopher W. Fletcher {Christopher W. Fletcher Dblpcfxibgg}
+Parallel Nearest Neighbors in Low Dimensions with Batch Updates | Magdalen Dobson {Magdalen Dobson Dblpcggxffja}; Guy Blelloch {Guy Blelloch Dblpbxgeblelloch}

@@ -1,0 +1,48 @@
+# SPAA 1990
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Average Case Analysis of Greedy Routing algorithms on Arrays | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+Message-Passing Algorithms for a SIMD Torus with Coteries | Martin C. Herbordt {Martin C. Herbordt Dblpihxdce}; Charles C. Weems {Charles C. Weems Dblpwxcharlescweems}; James C. Corbett {James C. Corbett Dblpecxfejf}
+The Chaos Router: A Practical Application of Randomization in Network Routing | Smaragda Konstantinidou {Smaragda Konstantinidou Dblpcbxficg}; Lawrence Snyder {Lawrence Snyder Dblpdgjxidfiyb}
+Tight Bounds for Oblivious Routing in the Hypercube | Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; Thanasis Tsantilas {Thanasis Tsantilas Dblpiexjfe}
+Running Algorithms Efficiently on Faulty Hypercubes | Jehoshua Bruck {Jehoshua Bruck Dblpbxjehoshuabruck}; Robert Cypher {Robert Cypher Dblpccxeebj}; Danny Soroker {Danny Soroker Dblpbexcfgc}
+Routing Multiple Paths in Hypercubes | David S. Greenberg {David S. Greenberg Dblpjcxcace}; Sandeep N. Bhatt {Sandeep N. Bhatt Dblpfdxebhb}
+Fast Algorithms for Bit-Serial Routing on a Hypercube | William Aiello {William Aiello Dblpaxwilliamaiello}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Bruce M. Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}; Mark Newman {Mark Newman Dblpbdxbide}
+Low Overhead Parallel Schedules for Task Graphs | Richard J. Anderson {Richard J. Anderson Dblpjdxgagh}; Paul Beame {Paul Beame Dblpbxpaulbeame}; Walter L. Ruzzo {Walter L. Ruzzo Dblprxwalterlruzzo}
+Asynchronous Shared Memory Parallel Computation | Naomi Nishimura {Naomi Nishimura Dblpnxnaominishimura}
+The Expected Advantage of Asynchrony | Richard Cole {Richard Cole Dblpjgxffbg}; Ofer Zajicek {Ofer Zajicek Dblpgjxddgh}
+Parallel Algorithms for Generating Random Permutations on a Shared memory Machine | Richard J. Anderson {Richard J. Anderson Dblpjdxgagh}
+Processor Networks and Alternating Machines | Jonathan F. Buss {Jonathan F. Buss Dblpbxjonathanfbuss}
+Lower Bounds for Parallel Computation on Linked Structures | Faith E. Fich {Faith Ellen Dblpfxfefich}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Every Robust CRCW PRAM Can Efficiently Simulate a PRIORITY PRAM | Torben Hagerup {Torben Hagerup Dblphxtorbenhagerup}; Tomasz Radzik {Tomasz Radzik Dblphbxeffh}
+Exact Time Bounds for Computing Boolean Functions on PRAMs Without Simultaneous Writes | Martin Dietzfelbinger {Martin Dietzfelbinger Dblpdxmartindietzfelbinger}; Miroslaw Kutylowski {Miroslaw Kutylowski Dblpajxdgja}; Rüdiger Reischuk {Rüdiger Reischuk Dblprxrreischuk}
+Hardware Speedups in Long Integer Multiplication | Mark Shand {Mark Shand Dblpbcxbjeb}; Patrice Bertin {Patrice Bertin Dblpedxeaj}; Jean Vuillemin {Jean Vuillemin Dblpghxddf}
+Optimal-Time Multipliers and C-Testability | Bernd Becker {Bernd Becker Dblpbxberndbecker}; Joachim Hartmann {Joachim Hartmann Dblpefxdabc}
+Cache Coherence for Large Scale Shared Memory Multiprocessors | Manu Thapar {Manu Thapar Dblpcaxfhjc}; Bruce Delagi {Bruce Delagi Dblpifxgjfi}
+FLIP-FLOP: A Stack-Oriented Multiprocessing System | Peter Grabienski {Peter Grabienski Dblpbixbeaf}
+Analysis of Multithreaded Architectures for Parallel Computing | Rafael H. Saavedra-Barrera {Rafael H. Saavedra-Barrera Dblpsxrafaelhsaavedra}; David E. Culler {David E. Culler Dblpcxdavideculler}; Thorsten von Eicken {Thorsten von Eicken Dblphgxfcai}
+Architectural Support for the Efficient Data-Driven Evaluation Scheme | Harrick M. Vin {Harrick M. Vin Dblpvxharrickmvin}; Francine Berman {Francine Berman Dblpbxfberman}
+Utilizing Virtual Shared Memory in a Topology Independent, Multicomputer Environment | Creve Maples {Creve Maples Dblphjxdhdc}
+High-Probability Parallel Transitive Closure Algorithms | Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+A Randomized Parallel Algorithm for Planar Graph Isomorphism | Hillel Gazit {Hillel Gazit Dblpgexfacc}; John H. Reif {John H. Reif Dblprxjohnhreif}
+A New Preconditioner for the Parallel Solution of Positive Definite Toeplitz Systems | Dario Bini {Dario Bini Dblpbxdariobini}; Fabio Di Benedetto {Fabio Di Benedetto Dblpjixbhej}
+Disjoint Paths Through a 3-Dimensional Grid | Martin L. Brady {Martin L. Brady Dblpbexggcb}; Donna J. Brown {Donna J. Brown Dblpbxdonnajbrown}; P. McGuinness {P. McGuinness Dblpfdxjbc}
+Parallel Construction of near Optimal binary Trees | David G. Kirkpatrick {David G. Kirkpatrick Dblpbjxbcic}; Teresa M. Przytycka {Teresa M. Przytycka Dblpbhxgifh}
+Parallel Least-Squares Solution of General and Toeplitz Systems | Victor Y. Pan {Victor Y. Pan Dblpjdxcjaa}
+On the Euclidean Scheme for Polynomials Having Interlaced Real Zeros | Dario Bini {Dario Bini Dblpbxdariobini}; Luca Gemignani {Luca Gemignani Dblpgxlucagemignani}
+Parallel Searching in Generalized Monge Arrays with Applications | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Dina Kravets {Dina Kravets Dblpibxdffb}; James K. Park {James K. Park Dblpfixeajj}; Sandeep Sen {Sandeep Sen Dblpsxsandeepsen}
+Parallel Rectilinear Shortest Paths with Rectangular Obstacles | Mikhail J. Atallah {Mikhail J. Atallah Dblpaxmikhailjatallah}; Danny Z. Chen {Danny Z. Chen Dblpcxdannyzchen}
+Generalized Sweep Methods for Parallel Computational Geometry | Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}; Mujtaba R. Ghouse {Mujtaba R. Ghouse Dblpahxccbi}; J. Bright {J. Bright Dblpjcxdgeg}
+Efficient Parallel Computation of Arrangements of Hyperplanes in d Dimensions | Torben Hagerup {Torben Hagerup Dblphxtorbenhagerup}; H. Jung {H. Jung Dblpbhxgece}; Emo Welzl {Emo Welzl Dblpwxemowelzl}
+Parallel Algorithms for Arrangements | Richard J. Anderson {Richard J. Anderson Dblpjdxgagh}; Paul Beame {Paul Beame Dblpbxpaulbeame}; Erik Brisson {Erik Brisson Dblpdgxhaae}
+Optimal Cooperative Search in Fractional Cascaded Data Structures | Roberto Tamassia {Roberto Tamassia Dblptxrobertotamassia}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+P-Complete Geometric Problems | Mikhail J. Atallah {Mikhail J. Atallah Dblpaxmikhailjatallah}; Paul B. Callahan {Paul B. Callahan Dblpbexebha}; Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}
+Randomized Algorithms for Binary Search and Load Balancing with Geometric Applications | John H. Reif {John H. Reif Dblprxjohnhreif}; Sandeep Sen {Sandeep Sen Dblpsxsandeepsen}
+Wait-Free Data Structures in the Asynchronous PRAM Model | James Aspnes {James Aspnes Dblpaxjamesaspnes}; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+A Foundation for Sequentializing Parallel Code | Barbara Simons {Barbara Simons Dblpsxbarbarabsimons}; David Alpern {David Alpern Dblpcdhxegcb}; Jeanne Ferrante {Jeanne Ferrante Dblpfxjeanneferrante}
+Preconditioning Index Set Transformations for Time-Optimal Affine Scheduling | Björn Lisper {Björn Lisper Dblpbbxgf}
+Study of Parallelism in Regular Iterative Algorithms | Vwani P. Roychowdhury {Vwani P. Roychowdhury Dblprxvproychowdhury}; Thomas Kailath {Thomas Kailath Dblpkxthomaskailath}
+Fast-Fault-Tolerant Parallel Communication and On-Line Maintenance Using Information Dispersal | Yuh-Dauh Lyuu {Yuh-Dauh Lyuu Dblpcaxdgeh}
+On the Computational Equivalence of Hypercube-Derived Networks | Eric J. Schwabe {Eric J. Schwabe Dblpbaxdecg}
+A Unified Approach to Off-Line Permutation Routing on Parallel Networks | Fred S. Annexstein {Fred S. Annexstein Dblpaxfredsannexstein}; Marc Baumslag {Marc Baumslag Dblpbhxgcaa}
+Space-Efficient Representations of Shared Data for Parallel Computers | Kieran T. Herley {Kieran T. Herley Dblphdxbeb}

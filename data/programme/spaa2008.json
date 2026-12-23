@@ -1,0 +1,448 @@
+{
+ "year": 2008,
+ "source": "https://www.cs.jhu.edu/~spaa/2008/SPAA-Program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Towards pervasive parallelism",
+     "authors": [
+      "Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Where is your dog's belly button?",
+     "authors": [
+      "Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote talk",
+     "authors": [
+      "Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote talk (second)",
+     "authors": [
+      "Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Cilk++",
+     "authors": [
+      "Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Parallel Computing at Microsoft",
+     "authors": [
+      "Burton Smith {Burton Smith Dblpgexeiaf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special Track Multicore Systems",
+   "chairs": [
+    "Nir Shavit {Nir Shavit Dblpsxnirshavit}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Utilizing shared data in chip multiprocessors with the nahalal architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A consistency architecture for hierarchical shared caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinable memory-block transactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing dynamic information flow tracking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms on Graphs",
+   "chairs": [
+    "Emmanuelle Lebhar {Emmanuelle Lebhar Dblpbcxefhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "What can be approximated locally?: case study: dominating sets in planar graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed packing in planar graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polylogarithmic network navigability using compact metrics with small stretch",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Broadcasting in Networks",
+   "chairs": [
+    "Andrea Pietracaprina {Andrea Pietracaprina Dblpjfxdbhi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online multicast with egalitarian cost sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trade-offs between the size of advice and broadcasting time in trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cost sharing mechanisms for near-optimal traffic aggregation and network design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On spreading recommendations via social gossip",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements",
+   "chairs": [
+    "Christof Fetzer {Christof Fetzer Dblpfxchristoffetzer}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Against lock-based semantics for transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A transactional approach to lock scalability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RaceTM: detecting data races using transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A first insight into object-aware hardware transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safe open-nested transactions through ownership",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging non-blocking collective communication in high-performance applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fractal communication in software data dependency graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms",
+   "chairs": [
+    "Danny Hendler {Danny Hendler Dblphbxbeid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Many random walks are faster than one",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved distributed approximate matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph partitioning into isolated, high conductance clusters: theory, computation and applications to preconditioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding strongly connected components in parallel using o(log2n) reachability queries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Track Transactional Memory",
+   "chairs": [
+    "Panagiota Fatourou {Panagiota Fatourou Dblpeexgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic data partitioning in software transactional memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RingSTM: scalable transactions with a single atomic instruction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive transaction scheduling for transactional memory systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements (second session)",
+   "chairs": [
+    "Faith Ellen {Faith Ellen Dblpfxfefich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Operational analysis of processor speed scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A temperature-aware virtual submesh allocation scheme for noc-based manycore chips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal speedup on a low-degree multi-core parallel architecture (LoPRAM)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-optimal distributed algorithms for minimum spanning trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data replication in p2p environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graphical congestion games with linear latencies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Track Multicore Algorithms",
+   "chairs": [
+    "Ravi Rajwar {Ravi Rajwar Dblpjixgiba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fundamental parallel algorithms for private-cache chip multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-efficient dynamic programming algorithms for multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling strategies for optimistic parallel execution of irregular programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel and Distributed Scheduling",
+   "chairs": [
+    "Susanne Albers {Susanne Albers Dblpaxsusannealbers}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast distributed scheduling via primal-dual",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A primal-dual resource augmentation analysis of a constant approximate algorithm for stable coalitions in a cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved approximations for multiprocessor scheduling under uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive non-migratory scheduling for flow time and energy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Track STM Design and Locks",
+   "chairs": [
+    "Alexandra Fedorova {Alexandra Fedorova Dblphbxcfcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Kicking the tires of software transactional memory: why the going gets tough",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Checkpoints and continuations instead of nested transactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Irrevocable transactions and their applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partial snapshot objects",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "STM Analysis and Semantics",
+   "chairs": [
+    "Pascal Felber {Pascal Felber Dblpfxpascalfelber}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On obstruction-free transactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical weak-atomicity semantics for java stm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Commit phase in timestamp-based stm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms",
+   "chairs": [
+    "Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dreadlocks: efficient deadlock detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication in wireless networks with directional antennas",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight competitive ratios for parallel disk prefetching and caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "The adaptive transactional memory test platform: a tool for experimenting with transactional code for rock (poster)",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Improving software concurrency with hardware-assisted memory snapshot",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Distributed voronoi diagram computation in wireless sensor networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Directed transmission method, a fully asynchronous approach to solve sparse linear systems in parallel",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Ased: availability, security, and debugging support usingtransactional memory",
+     "authors": [],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpoxkunleolukotun": "o/KunleOlukotun",
+  "Dblprxarnoldlrosenberg": "r/ArnoldLRosenberg",
+  "Dblpvxlesliegvaliant": "v/LeslieGValiant",
+  "Dblpaxhagitattiya": "a/HagitAttiya",
+  "Dblplxceleiserson": "l/CELeiserson",
+  "Dblpgexeiaf": "64/4805",
+  "Dblpsxnirshavit": "s/NirShavit",
+  "Dblpbcxefhh": "12/4577",
+  "Dblpjfxdbhi": "95/3178",
+  "Dblpfxchristoffetzer": "f/ChristofFetzer",
+  "Dblphbxbeid": "71/1483",
+  "Dblpeexgb": "44/61",
+  "Dblpfxfefich": "f/FEFich",
+  "Dblpjixgiba": "98/6810",
+  "Dblpaxsusannealbers": "a/SusanneAlbers",
+  "Dblphbxcfcb": "71/2521",
+  "Dblpfxpascalfelber": "f/PascalFelber",
+  "Dblprxrrajaraman": "r/RRajaraman"
+ }
+}

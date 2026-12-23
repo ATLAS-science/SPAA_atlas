@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,ssw2026.txt
+1,2026,talk,Organizing committee,Naama Ben-David (organizer); Hanna Komlós (organizer),Organizers,,ssw2026.txt
+1,2026,session,Programme,,,,ssw2026.txt
+1,2026,talk,Distributed Computability with Automata Theory,Yannis Coutouly,Programme,,ssw2026.txt
+1,2026,talk,"Compress or Random: Bipartite Matching is in Catalytic Logspace, and more",Aryan Agarwala,Programme,,ssw2026.txt
+1,2026,talk,Distributed MIS Algorithms for Rational Agents using Games,Nithin Salevemula,Programme,,ssw2026.txt
+1,2026,talk,Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing,Xinjian Jiang,Programme,,ssw2026.txt
+1,2026,talk,Synchronization in Anonymous Networks Under Arbitrary Dynamics,Anya Chaturvedi,Programme,,ssw2026.txt
+1,2026,talk,Consensus Time in 3-Majority and 2-Choices Is Determined by the Maximum Initial Opinion Density,Niccolò D'Archivio,Programme,,ssw2026.txt
+1,2026,talk,Safe Diameter-Free Consensus in Granular Synchrony,Hadar Matlaw,Programme,,ssw2026.txt
+1,2026,talk,"TEE is not a Healer, TEE-Rex is",Sadegh Keshavarzi,Programme,,ssw2026.txt
+1,2026,talk,History-Independent Concurrent Hash Tables,Noa Schiller,Programme,,ssw2026.txt
+1,2026,talk,Workload Informed Concurrent Priority Queue Design,Olivia Grimes,Programme,,ssw2026.txt
+1,2026,talk,Flexible Lock-Free Locks,Yael Zak,Programme,,ssw2026.txt
+1,2026,talk,Machine Verification of Concurrent Fast Arrays,Evan Lucca,Programme,,ssw2026.txt

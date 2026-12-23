@@ -1,0 +1,31 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:amir-kamil-dblphdxfjcj, dblp: "73/5929"}
+  - {id: name:charles-leiserson-dblplxceleiserson, dblp: "l/CELeiserson"}
+  - {id: name:cynthia-phillips-dblpbixbiah, dblp: "18/1807"}
+  - {id: name:david-bader-dblpebxdaaf, dblp: "41/3005"}
+  - {id: name:dean-tullsen-dblptxdeanmtullsen, dblp: "t/DeanMTullsen"}
+  - {id: name:gary-miller-dblpmxgarylmiller, dblp: "m/GaryLMiller"}
+  - {id: name:guy-blelloch-dblpbxgeblelloch, dblp: "b/GEBlelloch"}
+  - {id: name:katherine-yelick-dblpyxkayelick, dblp: "y/KAYelick"}
+  - {id: name:kirk-pruhs-dblppxkirkpruhs, dblp: "p/KirkPruhs"}
+  - {id: name:marc-snir-dblpeaxdaeh, dblp: "40/3047"}
+  - {id: name:maurice-herlihy-dblphxmauriceherlihy, dblp: "h/MauriceHerlihy"}
+  - {id: name:michael-bender-dblpbxmichaelabender, dblp: "b/MichaelABender"}
+  - {id: name:phillip-gibbons-dblpgxphillipbgibbons, dblp: "g/PhillipBGibbons"}
+  - {id: name:sergei-vassilvitskii-dblpdbxgife, dblp: "31/6854"}
+  - {id: name:susanne-hambrusch-dblphxsusanneshambrusch, dblp: "h/SusanneSHambrusch"}
+  - {id: name:tim-mattson-dblpfgxhje, dblp: "56/794"}
+  - {id: name:uzi-vishkin-dblpvxuzivishkin, dblp: "v/UziVishkin"}
+  - {id: name:vijay-saraswat-dblpsxvijayasaraswat, dblp: "s/VijayASaraswat"}
+  - {id: name:vijaya-ramachandran-dblpajxfbbd, dblp: "09/5113"}

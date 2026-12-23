@@ -1,0 +1,10 @@
+# One row per programme item of Large-Scale Graph Processing. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://paralg.github.io/largescalegraphs
+2022	talk	Organizing committee	Laxman Dhulipala [organizer]#147/3439	https://paralg.github.io/largescalegraphs
+2022	session	Programme		https://paralg.github.io/largescalegraphs
+2022	talk	Parallel Algorithm Design for Classic Graph Problems	Yan Gu#61/2029-1	https://paralg.github.io/largescalegraphs
+2022	talk	Scaling up Hierarchical Agglomerative Clustering to Trillion-Edge Graphs	Jakub Łącki#63/9513	https://paralg.github.io/largescalegraphs
+2022	talk	Recent Advances in Parallel Graph Partitioning	Lars Gottesbüren#243/6884	https://paralg.github.io/largescalegraphs
+2022	talk	So You Want to Make a Dynamic Graph Data Structure	Brian Wheatman#189/4998	https://paralg.github.io/largescalegraphs
+2022	talk	GraphIt - A High-Performance DSL for Graph Analytics	Julian Shun#82/9876	https://paralg.github.io/largescalegraphs

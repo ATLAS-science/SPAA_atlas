@@ -1,0 +1,35 @@
+# SPAA 1997
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Efficient Detection of Determinacy Races in Cilk Programs | Mingdong Feng {Mingdong Feng Dblpbexciaj}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+Space-Efficient Scheduling of Parallelism with Synchronization Variables | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Girija J. Narlikar {Girija J. Narlikar Dblpnxgirijajnarlikar}; Yossi Matias {Yossi Matias Dblpmxyossimatias}
+Reactive Diffracting Trees | Giovanni Della-Libera {Giovanni Della-Libera Dblpeexdbea}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Efficient Load Balancing and Data Remapping for Adaptive Grid Calculations | Leonid Oliker {Leonid Oliker Dblphexbiab}; Rupak Biswas {Rupak Biswas Dblpbhxcfie}
+HARP: A Fast Spectral Partitioner | Horst D. Simon {Horst D. Simon Dblpjaxfaf}; Andrew Sohn {Andrew Sohn Dblpajxfdaa}; Rupak Biswas {Rupak Biswas Dblpbhxcfie}
+Three-Dimensional Pattern Matching | Zvi Galil {Zvi Galil Dblpgxzvigalil}; Jong Geun Park {Jong Geun Park Dblpdhxbac}; Kunsoo Park {Kunsoo Park Dblppxkunsoopark}
+On the Parallel Complexity of Matrix Factorization Algorithms | Mauro Leoncini {Mauro Leoncini Dblpiexghbg}; Giovanni Manzini {Giovanni Manzini Dblpgdxbaig}; Luciano Margara {Luciano Margara Dblpmxlmargara}
+Can Shared-Memory Model Serve as a Bridging Model for Parallel Computation? | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Yossi Matias {Yossi Matias Dblpmxyossimatias}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Efficient Computations on Fault-Prone BSP Machines | Spyros C. Kontogiannis {Spyros C. Kontogiannis Dblpbixgeib}; Grammati E. Pantziou {Grammati E. Pantziou Dblpiixcjgd}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+Modeling Parallel Bandwidth: Local vs. Global Restrictions | Micah Adler {Micah Adler Dblpaxmicahadler}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}; Yossi Matias {Yossi Matias Dblpmxyossimatias}
+Efficient External Memory Algorithms by Simulating Coarse-Grained Parallel Algorithms | Frank K. H. A. Dehne {Frank K. H. A. Dehne Dblpdxfkhadehne}; Wolfgang Dittrich {Wolfgang Dittrich Dblpiaxbii}; David A. Hutchinson {David A. Hutchinson Dblphxdavidahutchinson}
+System Area Network Mapping | Brent N. Chun {Brent N. Chun Dblpcxbrentnchun}; Alan M. Mainwaring {Alan M. Mainwaring Dblpijxggbd}; Saul Schleimer {Saul Schleimer Dblpahxfhgi}; Daniel Shawcross Wilkerson {Daniel Shawcross Wilkerson Dblpjfxeab}
+Triplex: A Multi-Class Routing Algorithm | Melanie L. Fulgham {Melanie L. Fulgham Dblpifxdghb}; Lawrence Snyder {Lawrence Snyder Dblpdgjxidfiyb}
+Bounds to the Throughput of an Interconnection Network | Ludek Kucera {Ludek Kucera Dblpkxludekkucera}
+Deadlock-Free Oblivious Wormhole Routing with Cyclic Dependencies | Loren Schwiebert {Loren Schwiebert Dblphaxdgfd}
+The Performance of Simple Routing Algorithms That Drop Packets | Suprakash Datta {Suprakash Datta Dblpjdxjef}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}
+Simple, Efficient Routing Schemes for All-Optical Networks | Michele Flammini {Michele Flammini Dblpfxmicheleflammini}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+Approximation Algorithms for Structured Communication Problems | Dominique Barth {Dominique Barth Dblpedxcjag}; Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}
+Fine-Grain Multithreading with the EM-X Multiprocessor | Andrew Sohn {Andrew Sohn Dblpajxfdaa}; Yuetsu Kodama {Yuetsu Kodama Dblpbbxdfhf}; Jui Ku {Jui Ku Dblpbjxbaij}; Mitsuhisa Sato {Mitsuhisa Sato Dblpaexcfge}; Hirofumi Sakane {Hirofumi Sakane Dblpeixcggc}; Hayato Yamana {Hayato Yamana Dblpfgxdjbh}; Shuichi Sakai {Shuichi Sakai Dblpfgxccgd}; Yoshinori Yamaguchi {Yoshinori Yamaguchi Dblpfgxegga}
+Using Speculative Retirement and Larger Instruction Windows to Narrow the Performance Gap Between Memory Consistency Models | Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}; Vijay S. Pai {Vijay S. Pai Dblpafxefba}; Sarita V. Adve {Sarita V. Adve Dblpjhxebib}
+Temporal Notions of Synchronization and Consistency in Beehive | Aman Singla {Aman Singla Dblpabxdhhf}; Umakishore Ramachandran {Umakishore Ramachandran Dblprxuramachandran}; Jessica K. Hodgins {Jessica K. Hodgins Dblphfxdifc}
+Better Trade-Offs for Parallel List Ranking | Jop F. Sibeyn {Jop F. Sibeyn Dblpsxjopfsibeyn}
+Using Tadpoles to Reduce Memory and Communication Requirements for Exhaustive, Breadth-First Search Using Distributed Computers | Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}; Michael Tselman {Michael Tselman Dblpjgxgcc}
+Implementation and Evaluation of an Efficient Parallel Delaunay Triangulation Algorithm | Jonathan C. Hardwick {Jonathan C. Hardwick Dblpaixgdef}
+Pipelining with Futures | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Margaret Reid-Miller {Margaret Reid-Miller Dblpcfxjgb}
+From Algorithm Parallelism to Instruction-Level Parallelism: An Encode-Decode Chain Using Prefix-Sum | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Thread Partitioning and Scheduling Based on Cost Model | Xinan Tang {Xinan Tang Dblpegxchce}; Jing Wang {Jing Wang Dblpacxhdg}; Kevin B. Theobald {Kevin B. Theobald Dblphhxgehf}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Optimal Weighted Loop Fusion for Parallel Programs | Nimrod Megiddo {Nimrod Megiddo Dblpmxnimrodmegiddo}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+On the Analysis of Randomized Load Balancing Schemes | Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}
+Allocating Weighted Jobs in Parallel | Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Klaus Schröder {Klaus Schröder Dblpicxdebe}
+Accessing Nearby Copies of Replicated Objects in a Distributed Environment | C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}; Andréa W. Richa {Andréa W. Richa Dblprxandreawricha}
+A Localized Algorithm for Parallel Association Mining | Mohammed Javeed Zaki {Mohammed Javeed Zaki Dblpzxmohammedjaveedzaki}; Srinivasan Parthasarathy {Srinivasan Parthasarathy Dblppxsparathasarathy}; Wei Li {Wei Li Dblpgexgacfybf}

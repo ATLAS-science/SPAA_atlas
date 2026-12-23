@@ -1,0 +1,53 @@
+# SPAA 1993
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Fault-Tolerant Meshes with Small Degree | Jehoshua Bruck {Jehoshua Bruck Dblpbxjehoshuabruck}; Robert Cypher {Robert Cypher Dblpccxeebj}; Ching-Tien Ho {Ching-Tien Ho Dblphxchingtienho}
+The Verification of Cache Coherence Protocols | Fong Pong {Fong Pong Dblpigxdgc}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+Fault Diagnosis in a Small Constant Number of Parallel Testing Rounds | Richard Beigel {Richard Beigel Dblpbxrichardbeigel}; Grigorii Margulis {Grigorii Margulis Dblpahxgjai}; Daniel A. Spielman {Daniel A. Spielman Dblpsxdanielaspielman}
+Tight Bounds on the Size of Fault-Tolerant Merging and Sorting Networks With Destructive Faults | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Yuan Ma {Yuan Ma Dblpgcxgjej}
+Scalable Parallel Computing: The IBM 9076 Scalable POWERparallel 1 | Marc Snir {Marc Snir Dblpeaxdaeh}
+On Gazit and Miller's Parallel Algorithm for Planar Separators: Achieving Greater Efficiency Through Random Sampling | Philip N. Klein {Philip N. Klein Dblpkxphilipnklein}
+Parallel and Output Sensitive Algorithms for Combinatorial and Linear Algebra Problems | Joseph Cheriyan {Joseph Cheriyan Dblpihxfgfe}; John H. Reif {John H. Reif Dblprxjohnhreif}
+Efficient Parallel Shortest-Paths in Digraphs with a Separator Decomposition | Edith Cohen {Edith Cohen Dblpeaxbadj}
+Components for Computing and Communications | David May {David May Dblpmxdavidmay}
+Highly Efficient Dictionary Matching in Parallel | S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}; Krishna V. Palem {Krishna V. Palem Dblpebxeeei}
+Optimal Parallel Two Dimensional Pattern Matching | Amihood Amir {Amihood Amir Dblpaxaamir}; Gary Benson {Gary Benson Dblpbxgarybenson}; Martin Farach {Martin Farach-Colton Dblpfxmartinfarachcolton}
+Parallel Construction and Query of Suffix Trees for Two-Dimensional Matrices | Raffaele Giancarlo {Raffaele Giancarlo Dblpgxraffaelegiancarlo}; Roberto Grossi {Roberto Grossi Dblpgxrobertogrossi}
+Autonomous SIMD Flexibility in the MP-1 and MP-2 | John R. Nickolls {John R. Nickolls Dblpgdxegef}; Jochen Reusch {Jochen Reusch Dblpjhxgjfi}
+A Practical Constructive Scheme for Deterministic Shared-Memory Access | Andrea Pietracaprina {Andrea Pietracaprina Dblpjfxdbhi}; Franco P. Preparata {Franco P. Preparata Dblppxfppreparata}
+Simple, Efficient Shared Memory Simulations | Martin Dietzfelbinger {Martin Dietzfelbinger Dblpdxmartindietzfelbinger}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+Deterministic Distribution Sort in Shared and Distributed Memory Multiprocessors | Mark H. Nodine {Mark H. Nodine Dblpbdxcfge}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+Asymptotically Tight Bounds for Performing BMMC Permutations on Parallel Disk Systems | Thomas H. Cormen {Thomas H. Cormen Dblpcxthcormen}; Leonard F. Wisniewski {Leonard F. Wisniewski Dblphdxefcj}
+The S3.mp Architecture: A Local Area Multiprocessor | Andreas Nowatzyk {Andreas Nowatzyk Dblpjfxdggj}; M. Monger {M. Monger Dblpidxeadi}; Michael Parkin {Michael Parkin Dblpcixbgaf}; Edmund J. Kelly {Edmund J. Kelly Dblpaexdgg}; Michael C. Browne {Michael C. Browne Dblpbexfijh}; Gunes Aybay {Gunes Aybay Dblpiexghjg}; David Lee {David Lee Dblphgxbgda}
+Optimal Broadcast and Summation in the LogP Model | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Abhijit Sahay {Abhijit Sahay Dblpadxfffd}; Eunice E. Santos {Eunice E. Santos Dblpfhxfidb}; Klaus E. Schauser {Klaus E. Schauser Dblpsxklauseschauser}
+An Atomic Model for Message-Passing | Pangfeng Liu {Pangfeng Liu Dblpahxfhbc}; William Aiello {William Aiello Dblpaxwilliamaiello}; Sandeep N. Bhatt {Sandeep N. Bhatt Dblpfdxebhb}
+A Dynamic Distributed Load Balancing Algorithm with Provable Good Performance | Reinhard Lüling {Reinhard Lüling Dblpfhxdjed}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}
+Bounds on the Efficiency of Message-Passing Protocols for Parallel Computers | Robert Cypher {Robert Cypher Dblpccxeebj}; Smaragda Konstantinidou {Smaragda Konstantinidou Dblpcbxficg}
+Technology Advances in the Intel Paragon System | Joe Brandenburg {Joe Brandenburg Dblpiixdheg}
+An Implementation of the epsilon-Relaxation Algorithm on the CM-5 | B. Narendran {B. Narendran Dblphaxffci}; Renato De Leone {Renato De Leone Dblpgexfeja}; Prasoon Tiwari {Prasoon Tiwari Dblpgbxfehg}
+Experience in Massively Parallel Discrete Event Simulation | Albert G. Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}; Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}; Li-C. Wang {Li-C. Wang Dblpwxlicwang}
+Supporting Sets of Arbitrary Connections on iWarp Through Communication Context Switches | Anja Feldmann {Anja Feldmann Dblpfxanjafeldmann}; Thomas Stricker {Thomas Stricker Dblphcxcifj}; Thomas E. Warfel {Thomas E. Warfel Dblpbaxedic}
+The Meiko CS-2 System Architecture | Duncan Roweth {Duncan Roweth Dblphixcb}
+Parallel Construction of Optimal Alphabetic Trees | Lawrence L. Larmore {Lawrence L. Larmore Dblplxlllarmore}; Teresa M. Przytycka {Teresa M. Przytycka Dblpbhxgifh}; Wojciech Rytter {Wojciech Rytter Dblprxwojciechrytter}
+Optimal Parallel Construction of Hamiltonian Cycles and Spanning Trees in Random Graphs | Philip D. MacKenzie {Philip D. MacKenzie Dblpeixegbg}; Quentin F. Stout {Quentin F. Stout Dblpsxquentinfstout}
+An Efficient Parallel Algorithm for the Single Function Coarsest Partition Problem | Joseph F. JáJá {Joseph F. JáJá Dblpjxjosephjaja}; Kwan Woo Ryu {Kwan Woo Ryu Dblpidxddbe}
+Scalable Hardware and Scalable Software : The nCUBE System | Bernd Wiesen {Bernd Wiesen Dblpiaxdaah}
+Shared Memory Consistency Conditions for Non-Sequential Execution: Definitions and Programming Strategies | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Soma Chaudhuri {Soma Chaudhuri Dblpcxsomachaudhuri}; Roy Friedman {Roy Friedman Dblpfxroyfriedman}; Jennifer L. Welch {Jennifer L. Welch Dblpwxjenniferlwelch}
+The Power of Processor Consistency | Mustaque Ahamad {Mustaque Ahamad Dblphdxdbgc}; Rida A. Bazzi {Rida A. Bazzi Dblpbxridaabazzi}; Ranjit John {Ranjit John Dblpcgxgag}; Prince Kohli {Prince Kohli Dblpghxgfia}; Gil Neiger {Gil Neiger Dblpcaxhadd}
+A Method for Implementing Lock-Free Shared-Data Structures | Greg Barnes {Greg Barnes Dblpggxfhef}
+An Overview of Cray Research Computers Including the Y-MP/C90 and the new MPP T3D | Wilfried Oed {Wilfried Oed Dblpjhxbigg}; Martin Walker {Martin Walker Dblpdexbdfh}
+Randomized routing with shorter paths | Eli Upfal {Eli Upfal Dblpuxeliupfal}; Sergio A. Felperin {Sergio A. Felperin Dblphjxecbe}; Marc Snir {Marc Snir Dblpeaxdaeh}
+Fast Parallel Matching in Expander Graphs | Pierre Kelsen {Pierre Kelsen Dblpiixdcad}
+A Doubly Logarithmic Communication Algorithm for the Completely Connected Optical Communication Parallel Computer | Leslie Ann Goldberg {Leslie Ann Goldberg Dblpghxjeb}; Mark Jerrum {Mark Jerrum Dblpjxmarkjerrum}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Satish Rao {Satish Rao Dblprxsrao}
+Scalable Operating Systems, or What Do a Million Processors Mean? | Falk Langhammer {Falk Langhammer Dblpejxffbj}
+Lower Bounds for Graph Embeddings via Algebraic Topology | Lenwood S. Heath {Lenwood S. Heath Dblphxlenwoodsheath}
+Efficient Wiring of Reconfigurable Parallel Processors | David S. Greenberg {David S. Greenberg Dblpjcxcace}
+New Graph Decompositions and Fast Emulations in Hypercubes and Butterflies | Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; Satish Rao {Satish Rao Dblprxsrao}
+KRS1: High Performance and Ease of Programming, No Longer an Oxymoron | Steven Frank {Steven Frank Dblpgcxcfce}
+Average Case Analysis of Five Two-Dimensional Bubble Sorting Algorithms | Serap A. Savari {Serap A. Savari Dblpjgxehba}
+Fast Deterministic Approximate and Exact Parallel Sorting | Torben Hagerup {Torben Hagerup Dblphxtorbenhagerup}; Rajeev Raman {Rajeev Raman Dblpcgxgia}
+The New Class of g-Chain Periodic Sorters | Ronald I. Becker {Ronald I. Becker Dblpcjxciah}; David Nassimi {David Nassimi Dblphbxfeaf}; Yehoshua Perl {Yehoshua Perl Dblppxyehoshuaperl}
+The Connection Machine Systems CM-5 | S. Lennart Johnsson {S. Lennart Johnsson Dblpjgxbgbb}
+Scan Grammars: Parallel Attribute Evaluation via Data-Parallelism | Thomas W. Reps {Thomas W. Reps Dblprxtwreps}
+Implementing the Multiprefix Operation on Parallel and Vector Computers | Thomas J. Sheffler {Thomas J. Sheffler Dblpjhxefgf}
+Vector Prefix Addition on Sub-Bus Mesh Computers | Richard E. Ladner {Richard E. Ladner Dblplxreladner}; Jordan Lampe {Jordan Lampe Dblpbcxehi}; Richard A. Rogers {Richard A. Rogers Dblpajxbjh}

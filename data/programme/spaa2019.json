@@ -1,0 +1,306 @@
+{
+ "year": 2019,
+ "source": "https://spaa.acm.org/2019/spaa-program.pdf",
+ "read": "2026-12-23",
+ "note": "The five talks that the programme prints without a session are left outside the sessions.",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Asymptotically Optimal Filters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [
+    "Tao B. Schardl {Tao B. Schardl Dblpddxibjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Price of Clustering in Bin-Packing with Applications to Bin-Packingwith Delays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NC Algorithms for Computing a Perfect Matching, the Number of Perfect Matchings, and a Maximum Flow in One-Crossing-Minor-Free Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved MPC Algorithms for Edit Distance and Ulam Distance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Diversity Maximization via Small-size Composable Core-sets (Brief Announcement)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [
+    "Minming Li {Minming Li Dblphixgiib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Algorithms for the Massively Parallel Computation Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Massively Parallel Computation via Remote Memory Access",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Computation in Node-Capacitated Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ultra-Fast Asynchronous Randomized Rumor Spreading (Brief Announcement)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [
+    "Andrea Richa {Andréa W. Richa Dblprxandreawricha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Time to Break Symmetry: Universal Deterministic Anonymous Rendezvous",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Almost Logarithmic-Time Space Optimal Leader Election in Population Protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Dispersion Time of Random Walks on Finite Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [
+    "Nicolas Rivera {Nicolás Rivera Dblpbdbxfcge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near Optimal Coflow Scheduling in Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An EPTAS for Machine Scheduling with Bag-Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiency Guarantees for Parallel Incremental Algorithms under Relaxed Schedulers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Linear Approximation Algorithms for Scheduling Problems with Batch Setup Times",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reduced I/O Latency with Futures (Brief Announcement)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Persistent Transactions (Brief Announcement)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [
+    "Leszek Gasieniec {Leszek Gasieniec Dblpgxleszekgasieniec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constant-Length Labeling Schemes for Deterministic Radio Broadcast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Resource Competitive Broadcast in Multi-channel Radio Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy Efficient Adversarial Routing in Shared Channels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [
+    "Lars Nagel {Lars Nagel Dblpidxdgbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Theoretically-Efficient and Practical Parallel In-Place Radix Sorting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation of Scheduling with Calibrations on Multiple Machines (Brief Announcement)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [
+    "Yan Gu {Yan Gu Dblpgbxcacjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multiversion Concurrency with Bounded Delay and Precise Garbage Collection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delay-Free Concurrency on Faulty Persistent Memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [
+    "Faith Ellen {Faith Ellen Dblpfxfefich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Small Refinements to the DAM Can Have Big Consequences for Data-Structure Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Persistent Non-Blocking Binary Search Trees Supporting Wait-Free Range Queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Skeap & Seap: Scalable Distributed Priority Queues for Constant and Arbitrary Priorities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent Data Structures with Near-Data-Processing: an Architecture-Aware Implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Persistent Atomics for Implementing Durable Lock-Free Data Structures for Non-Volatile Memory (Brief Announcement)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Writeback-Aware Caching (Brief Announcement)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [
+    "Michael Bender {Michael A. Bender Dblpbxmichaelabender}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Balanced Allocations: The Heavily Loaded Case",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometric Network Creation Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear-Size Hopsets with Small Hopbound, and Constant-Hopbound Hopsets in RNC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [
+    "Michael Elkin {Michael Elkin Dblpbjxgeae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Blockchain Abstract Data Type",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Races and the Discrete Resource-time Tradeoff Problem with Resource Reuse over Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Transactional Systems Cannot Be Fast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Batch-Dynamic Graph Connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Distributed Algorithms for LP-Type Problems of Bounded Dimension (Brief Announcement)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Memory Optimized Architecture for Multi-Field Packet Classification (Brief Announcement)",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpddxibjj": "33/8199",
+  "Dblphixgiib": "78/6881",
+  "Dblprxandreawricha": "r/AndreaWRicha",
+  "Dblpbdbxfcge": "131/5264",
+  "Dblpgxleszekgasieniec": "g/LeszekGasieniec",
+  "Dblpidxdgbg": "83/3616",
+  "Dblpgbxcacjyb": "61/2029-1",
+  "Dblpfxfefich": "f/FEFich",
+  "Dblpbxmichaelabender": "b/MichaelABender",
+  "Dblpbjxgeae": "19/6404"
+ }
+}

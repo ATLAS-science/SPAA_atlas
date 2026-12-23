@@ -1,0 +1,334 @@
+{
+ "year": 2003,
+ "source": "https://spaa.acm.org/2003/program-2003.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Scheduling I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal sharing of bags of tasks in heterogeneous clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing total flow time and total completion time with immediate dispatching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online deadline scheduling: multiple machines and randomization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A practical algorithm for constructing oblivious routing schemes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A polynomial-time tree decomposition to minimize congestion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online oblivious routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Novel architectures for P2P applications: the continuous-discrete approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal fault-tolerant linear arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The effect of communication costs in solid-state quantum computing architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VLSI layout of trees into grids of minimum width",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "I/O-efficient topological sorting of planar DAGs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MST construction in O(log log n) communication rounds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A proportionate fair scheduling rule with good worst-case performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrated prefetching and caching in single and parallel disk systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SPAA Revue I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High throughput, parallelized 128-bit AES encryption in a resource-limited FPGA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MAPO: using a committee of algorithm-experts for parallel optimization of costly functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Short length menger's theorem and reliable optical routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relaxing the problem-size bound for out-of-core columnsort",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bicriteria approximation algorithms for scheduling problems with communications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of verifying memory coherence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance comparison of MPI and three openMP programming styles on shared memory multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying instruction criticality for shared memory multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous parallel disk sorting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Designing overlay multicast networks for streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining online algorithms for rejection and acceptance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Off-line and on-line guaranteed start-up delay for media-on-demand with stream merging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TCP is competitive against a limited adversary",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compact routing with name independence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tree based MPLS routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Throughput-centric routing algorithm design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ad Hoc Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis of link reversal routing algorithms for mobile ad hoc networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On local algorithms for topology control and routing in ad hoc networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Worst case mobility in ad hoc networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SPAA Revue II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Buffer overflows of merging streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized permutations in a coarse grained parallel environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient galois field arithmetic on SIMD architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The load rebalancing problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load balancing of unit size tokens and expansion properties of graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cycle stealing under immediate dispatch task assignment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms III",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Polynomial time algorithms for network information flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved approximation algorithms for the freeze-tag problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward a decidable notion of sequential consistency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonblocking k-compare-single-swap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can we elect if we cannot compare?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks III",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Information gathering in adversarial systems: lines and cycles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A near optimal scheduler for switch-memory-switch routers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling policies for CIOQ switches",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

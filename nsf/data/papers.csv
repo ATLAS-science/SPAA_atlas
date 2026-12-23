@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Organizers,,,,nsf2012.txt
+1,2012,talk,Organizing committee,Guy Blelloch (organizer); Phillip Gibbons (organizer),Organizers,,nsf2012.txt
+1,2012,session,Programme,,,,nsf2012.txt
+1,2012,talk,NSF Viewpoint,Susanne Hambrusch,Programme,,nsf2012.txt
+1,2012,talk,"The Three Challenges of Exascale: Scale, Communication and Resilience",Marc Snir,Programme,,nsf2012.txt
+1,2012,talk,Challenges in Streaming Graph Analysis,Cynthia Phillips,Programme,,nsf2012.txt
+1,2012,talk,Three Challenges for Principles of Parallel Computing,Vijay Saraswat,Programme,,nsf2012.txt
+1,2012,talk,Energy as a Computation Resource,Kirk Pruhs,Programme,,nsf2012.txt
+1,2012,talk,"MapReduce is 10 Years Old, What's Next?",Sergei Vassilvitskii,Programme,,nsf2012.txt
+1,2012,talk,Opportunities and Challenges in Massive Data-Intensive Computing,David Bader,Programme,,nsf2012.txt
+1,2012,talk,Work-Efficient Parallel Algorithms,Guy Blelloch,Programme,,nsf2012.txt
+1,2012,talk,Parallel Algorithm Design using Spectral Graph Theory,Gary Miller,Programme,,nsf2012.txt
+1,2012,talk,Indexing Massive Data Sets,Michael Bender,Programme,,nsf2012.txt
+1,2012,talk,The High Hanging Fruit,Dean Tullsen,Programme,,nsf2012.txt
+1,2012,talk,Resilient Software using Modular Techniques that Normal Humans Can Write (and Understand),Tim Mattson,Programme,,nsf2012.txt
+1,2012,talk,"Hierarchical Communication Costs, Heterogeneous Computing Elements, Fault-Tolerance",Amir Kamil; Katherine Yelick,Programme,,nsf2012.txt
+1,2012,talk,Principles Matter and Can Matter More: Big Lead of PRAM Algorithms on Prototype-HW,Uzi Vishkin,Programme,,nsf2012.txt
+1,2012,talk,Does HTM Change Everything?,Maurice Herlihy,Programme,,nsf2012.txt
+1,2012,talk,Parallel Algorithm Design Techniques for the Multicore Era,Vijaya Ramachandran,Programme,,nsf2012.txt
+1,2012,talk,"Hierarchies, Clouds and Specialization",Phillip Gibbons,Programme,,nsf2012.txt
+1,2012,talk,Parallelism without Concurrency,Charles Leiserson,Programme,,nsf2012.txt

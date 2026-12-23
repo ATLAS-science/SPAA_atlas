@@ -1,0 +1,327 @@
+{
+ "year": 2006,
+ "source": "https://www.cs.jhu.edu/~spaa/2006/SPAA06-Program-final.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Why Intel is designing multi-core processors",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Chip-level integration: the new frontier for microprocessor architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Games and Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tell me who I am: an interactive recommendation system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Publish and perish: definition and analysis of an n-person publication impact game",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The price of optimum in Stackelberg games on arbitrary single commodity networks and latency functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network design with weighted players",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compilers, Supercomputing and Quantum Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards automatic parallelization of tree reductions in dynamic programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A general approach for partitioning N-dimensional parallel nested loops with conditionals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Astronomical real-time streaming signal processing on a Blue Gene/L supercomputer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exponential separation of quantum and classical online space complexity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Smooth scheduling under variable rates or the analog-digital confinement game",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the price of heterogeneity in parallel systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconfigurable resource scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing the stretch when scheduling flows of biological requests",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Programming Models: Need, Study and Position Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An empirical study to compare two parallel programming models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The FG programming environment: good and good for you",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Introducing the hydra parallel programming system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An envolutionary path towards virtual shared memory with random access",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient parallel algorithms for dead sensor diagnosis and multiple access channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conflict-free coloring for intervals: from offline to online",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Packet-mode emulation of output-queued switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the communication complexity of randomized broadcasting in random-like graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Processing and Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling instruction placement on a spatial architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Translating between itanium and sparc memory consistency models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strip packing with precedence constraints and strip packing with release times",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power-aware scheduling for makespan and flow",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphs and Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight bounds for the Min-Max boundary decomposition cost of weighted graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On space-stretch trade-offs: lower bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On space-stretch trade-offs: upper bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards small world emergence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing and Scientific Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compact routing with additive stretch using distance labelings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-oblivious routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An implementation report for parallel triangular decompositions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The cache-oblivious gaussian elimination paradigm: theoretical framework and experimental evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A distributed O(1)-approximation algorithm for the uniform facility location problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Playing push vs pull: models and algorithms for disseminating dynamic data in networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A performance analysis of local synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symmetric network computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caches, Registers and Load Balancing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The cache complexity of multithreaded cache oblivious algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault-tolerant semifast implementations of atomic read/write registers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fair online load balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic load balancing and dictionaries in the parallel disk model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Peer-to-Peer Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed random digraph transformations for peer-to-peer networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a scalable and robust DHT",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multicores, Multiprocessor Systems and Grids",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Energy implications of multiprocessor synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel depth first vs. work stealing schedulers on CMP architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing peak energy on mesh-connected systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Promoting cooperation in selfish grids",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

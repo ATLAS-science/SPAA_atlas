@@ -1,0 +1,37 @@
+# SPAA 1998
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@invited Algorithmic Problems in Internet Research | George Varghese {George Varghese Dblpvxgeorgevarghese}
+@invited High Performance Clusters: State of the Art and Challenges Ahead | David E. Culler {David E. Culler Dblpcxdavideculler}
+@invited How to Find It: Research Issues in Distributed Search | Udi Manber {Udi Manber Dblpmxudimanber}
+Elimination Forest Guided 2D Sparse LU Factorization | Kai Shen {Kai Shen Dblpiaxbecc}; Xiangmin Jiao {Xiangmin Jiao Dblpegxghfe}; Tao Yang {Tao Yang Dblpghxbbcayj}
+Fast Set Operations Using Treaps | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Margaret Reid-Miller {Margaret Reid-Miller Dblpcfxjgb}
+Communication-Optimal Parallel Minimum Spanning Tree Algorithms (Extended Abstract) | Micah Adler {Micah Adler Dblpaxmicahadler}; Wolfgang Dittrich {Wolfgang Dittrich Dblpiaxbii}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}; Miroslaw Kutylowski {Miroslaw Kutylowski Dblpajxdgja}; Ingo Rieping {Ingo Rieping Dblphexbgib}
+"Dynamic-Fault-Prone BSP": A Paradigm for Robust Computations in Changing Environments | Spyros C. Kontogiannis {Spyros C. Kontogiannis Dblpbixgeib}; Grammati E. Pantziou {Grammati E. Pantziou Dblpiixcjgd}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}; Moti Yung {Moti Yung Dblpyxmotiyung}
+An Adversarial Model for Distributed Dynamic Load Balancing | S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}
+Deadlock-Free Routing in Arbitrary Networks via the Flattest Common Supersequence Method | Ambrose Kofi Laing {Kofi A. Laing Dblplxkofialaing}; Robert Cypher {Robert Cypher Dblpccxeebj}
+Lamport Clocks: Verifying a Directory Cache-Coherence Protocol | Manoj Plakal {Manoj Plakal Dblpfbxejcf}; Daniel J. Sorin {Daniel J. Sorin Dblpchxcage}; Anne Condon {Anne Condon Dblpcxannecondon}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}
+@invited Distributed and Parallel Computing Issues in Data Warehousing | Hector Garcia-Molina {Hector Garcia-Molina Dblpgxhgarciamolina}; Wilburt Labio {Wilburt Labio Dblplxwilburtlabio}; Janet L. Wiener {Janet L. Wiener Dblpwxjanetlwiener}; Yue Zhuge {Yue Zhuge Dblpzxyuezhuge}
+Efficient Disk Allocation for Fast Similarity Searching | Sunil Prabhakar {Sunil Prabhakar Dblppxsunilprabhakar}; Divyakant Agrawal {Divyakant Agrawal Dblpaxdivyakantagrawal}; Amr El Abbadi {Amr El Abbadi Dblpaxamrelabbadi}
+A Framework for Simple Sorting Algorithms on Parallel Disk Systems (Extended Abstract) | Sanguthevar Rajasekaran {Sanguthevar Rajasekaran Dblprxsanguthevarrajasekaran}
+Blocking in Parallel Multisearch Problems (Extended Abstract) | Wolfgang Dittrich {Wolfgang Dittrich Dblpiaxbii}; David A. Hutchinson {David A. Hutchinson Dblphxdavidahutchinson}; Anil Maheshwari {Anil Maheshwari Dblpmxanilmaheshwari}
+Automatic Parallel I/O Performance Optimization in Panda | Ying Chen {Ying Chen Dblpcbxffcbyb}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}; Yong Cho {Yong Cho Dblpgexcajc}; Szu-Wen Kuo {Szu-Wen Kuo Dblpcfxfee}
+Thread Scheduling for Multiprogrammed Multiprocessors | Nimar S. Arora {Nimar S. Arora Dblphfxdgcd}; Robert D. Blumofe {Robert D. Blumofe Dblpbdxdfch}; C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}
+How "Hard" is Thread Partitioning and How "Bad" is a List Scheduling Based Partitioning Algorithm? | Xinan Tang {Xinan Tang Dblpegxchce}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+Explicit Multi-Threading (XMT) Bridging Models for Instruction Parallelism (Extended Abstract) | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}; Shlomit Dascal {Shlomit Dascal Dblpbhxdhgi}; Efraim Berkovich {Efraim Berkovich Dblpcfxcggh}; Joseph Nuzman {Joseph Nuzman Dblpjhxedei}
+Computational Bounds for Fundamental Problems on General-Purpose Parallel Models | Philip D. MacKenzie {Philip D. MacKenzie Dblpeixegbg}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Broadcasting, Multicasting and Gossiping in Trees Under the All-Port Line Model | Johanne Cohen {Johanne Cohen Dblpdexcfha}
+Layout of the Batcher Bitonic Sorter (Extended Abstract) | Shimon Even {Shimon Even Dblpexshimoneven}; S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}; Mike Paterson {Mike Paterson Dblppxmikepaterson}; Süleyman Cenk Sahinalp {Süleyman Cenk Sahinalp Dblpsxscsahinalp}
+Dynamic Scheduling With Incomplete Information | Hannah Bast {Hannah Bast Dblpbxhannahbast}
+Parallel Continuous Randomized Load Balancing (Extended Abstract) | Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Tom Friedetzky {Tom Friedetzky Dblpfxtomfriedetzky}; Ernst W. Mayr {Ernst W. Mayr Dblpmxewmayr}
+Recovery Time of Dynamic Allocation Processes | Artur Czumaj {Artur Czumaj Dblpcxarturczumaj}
+Analyses of Load Stealing Models Based on Differential Equations | Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}
+In-Memory Directories: Eliminating the Cost of Directories in CC-NUMAs | Christopher Ho {Christopher Ho Dblpeexcgba}; Heidi E. Ziegler {Heidi E. Ziegler Dblpfdxeffj}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+Using "Test Model-Checking" to Verify the Runway-PA8000 Memory Model | Rajnish Ghughal {Rajnish Ghughal Dblpddxgah}; Abdelillah Mokkedem {Abdelillah Mokkedem Dblpmxabdelillahmokkedem}; Ratan Nalumasu {Ratan Nalumasu Dblpccxbif}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}
+Computation-Centric Memory Models | Matteo Frigo {Matteo Frigo Dblpebxgafc}; Victor Luchangco {Victor Luchangco Dblpdbxdbac}
+Linear Programming Models for Scheduling Systems of Affine Recurrence Equations - A Comparative Study | Stephan Balev {Stephan Balev Dblpdexbiig}; Patrice Quinton {Patrice Quinton Dblpeexeagj}; Sanjay V. Rajopadhye {Sanjay V. Rajopadhye Dblprxsanjayvrajopadhye}; Tanguy Risset {Tanguy Risset Dblphdxbacf}
+Efficient Communication Strategies for Ad-Hoc Wireless Networks (Extended Abstract) | Micah Adler {Micah Adler Dblpaxmicahadler}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+Scheduling Time-Constrained Communication in Linear Networks | Micah Adler {Micah Adler Dblpaxmicahadler}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}; Walter Unger {Walter Unger Dblpuxwalterunger}
+Asynchronous Parallel Algorithm for Mining Association Rules on a Shared-Memory MultiPprocessors | David Wai-Lok Cheung {David Wai-Lok Cheung Dblpcxdwlcheung}; Kan Hu {Kan Hu Dblpjcxcgch}; Shaowei Xia {Shaowei Xia Dblphgxcfei}
+Trace-Driven Studies of VLIW Video Signal Processors | Zhao Wu {Zhao Wu Dblpcgxgjhd}; Wayne H. Wolf {Wayne H. Wolf Dblpdhgxgfgg}
+Detecting Data Rase in Cilk Programs That use Locks | Guang-Ien Cheng {Guang-Ien Cheng Dblpiaxbfij}; Mingdong Feng {Mingdong Feng Dblpbexciaj}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Keith H. Randall {Keith H. Randall Dblpiaxcdjd}; Andrew F. Stark {Andrew F. Stark Dblpdaxebfi}

@@ -1,0 +1,25 @@
+# Principles of Parallel Computation 2012 (1st Principles of Parallel Computation), held with SPAA 2012
+# source: http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Guy Blelloch {Guy Blelloch Dblpbxgeblelloch} [organizer]; Phillip Gibbons {Phillip Gibbons Dblpgxphillipbgibbons} [organizer]
+@session Programme | 
+@talk NSF Viewpoint | Susanne Hambrusch {Susanne Hambrusch Dblphxsusanneshambrusch}
+@talk The Three Challenges of Exascale: Scale, Communication and Resilience | Marc Snir {Marc Snir Dblpeaxdaeh}
+@talk Challenges in Streaming Graph Analysis | Cynthia Phillips {Cynthia Phillips Dblpbixbiah}
+@talk Three Challenges for Principles of Parallel Computing | Vijay Saraswat {Vijay Saraswat Dblpsxvijayasaraswat}
+@talk Energy as a Computation Resource | Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs}
+@talk MapReduce is 10 Years Old, What's Next? | Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife}
+@talk Opportunities and Challenges in Massive Data-Intensive Computing | David Bader {David Bader Dblpebxdaaf}
+@talk Work-Efficient Parallel Algorithms | Guy Blelloch {Guy Blelloch Dblpbxgeblelloch}
+@talk Parallel Algorithm Design using Spectral Graph Theory | Gary Miller {Gary Miller Dblpmxgarylmiller}
+@talk Indexing Massive Data Sets | Michael Bender {Michael Bender Dblpbxmichaelabender}
+@talk The High Hanging Fruit | Dean Tullsen {Dean Tullsen Dblptxdeanmtullsen}
+@talk Resilient Software using Modular Techniques that Normal Humans Can Write (and Understand) | Tim Mattson {Tim Mattson Dblpfgxhje}
+@talk Hierarchical Communication Costs, Heterogeneous Computing Elements, Fault-Tolerance | Amir Kamil {Amir Kamil Dblphdxfjcj}; Katherine Yelick {Katherine Yelick Dblpyxkayelick}
+@talk Principles Matter and Can Matter More: Big Lead of PRAM Algorithms on Prototype-HW | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+@talk Does HTM Change Everything? | Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+@talk Parallel Algorithm Design Techniques for the Multicore Era | Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+@talk Hierarchies, Clouds and Specialization | Phillip Gibbons {Phillip Gibbons Dblpgxphillipbgibbons}
+@talk Parallelism without Concurrency | Charles Leiserson {Charles Leiserson Dblplxceleiserson}

@@ -1,0 +1,31 @@
+# SPAA 2000
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://spaa.acm.org/2000/index.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 1 talks only in the programme, 24 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+The data locality of work stealing | Umut A. Acar {Umut A. Acar Dblpeexdecb}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Robert D. Blumofe {Robert D. Blumofe Dblpbdxdfch}
+Scheduling Cilk multithreaded parallel programs on processors of different speeds | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Michael O. Rabin {Michael O. Rabin Dblprxmorabin}
+Optimal schedules for data-parallel cycle-stealing in networks of workstations (extended abstract) | Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+Diffusive load balancing schemes on heterogeneous networks | Robert Elsässer {Robert Elsässer Dblpexrobertelsasser}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}; Robert Preis {Robert Preis Dblpfhxfgdg}
+Interprocessor communication with memory constraints | Ali Pinar {Ali Pinar Dblpeaxdehi}; Bruce Hendrickson {Bruce Hendrickson Dblphxbrucehendrickson}
+Efficient on-line communication in cellular networks | Ioannis Caragiannis {Ioannis Caragiannis Dblpcxioanniscaragiannis}; Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Evi Papaioannou {Evi Papaioannou Dblpcixjii}
+Connection caching under vaious models of communication | Edith Cohen {Edith Cohen Dblpeaxbadj}; Haim Kaplan {Haim Kaplan Dblpeixdjfa}; Uri Zwick {Uri Zwick Dblpzxurizwick}
+Fault tolerant networks with small degree | Li Zhang {Li Zhang Dblpijxfjjc}
+Generalized connection caching | Susanne Albers {Susanne Albers Dblpaxsusannealbers}
+Comparing the effectiveness of fine-grain memory caching against page migration/replication in reducing traffic in DSM clusters | An-Chow Lai {An-Chow Lai Dblpgjxgjhb}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}
+Asynchronous scheduling of redundant disk arrays | Peter Sanders {Peter Sanders Dblpsxpetersanders}
+Infinite parallel job allocation (extended abstract) | Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Artur Czumaj {Artur Czumaj Dblpcxarturczumaj}; Tom Friedetzky {Tom Friedetzky Dblpfxtomfriedetzky}; Nikita D. Vvedenskaya {Nikita D. Vvedenskaya Dblpicxfifb}
+Data management in hierarchical bus networks | Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Harald Räcke {Harald Räcke Dblpajxbjbb}; Matthias Westermann {Matthias Westermann Dblpwxmatthiaswestermann}
+Efficient, distributed data placement strategies for storage area networks (extended abstract) | André Brinkmann {André Brinkmann Dblpiexcfae}; Kay Salzwedel {Kay Salzwedel Dblphjxdgai}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+Broadcast scheduling optimization for heterogeneous cluster systems | Pangfeng Liu {Pangfeng Liu Dblpahxfhbc}; Tzu-Hao Sheng {Tzu-Hao Sheng Dblphbxfcbd}
+DCAS-based concurrent deques | Ole Agesen {Ole Agesen Dblphdxghch}; David Detlefs {David Detlefs Dblpgbxhce}; Christine H. Flood {Christine H. Flood Dblpdixdgee}; Alex Garthwaite {Alex Garthwaite Dblpgxalexgarthwaite}; Paul Alan Martin {Paul Alan Martin Dblpafxgaiha}; Nir Shavit {Nir Shavit Dblpsxnirshavit}; Guy L. Steele Jr. {Guy L. Steele Jr. Dblpsxguylsteelejr}
+A no-busy-wait balanced tree parallel algorithmic paradigm | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Algorithmic foundations for a parallel vector access memory system | Binu K. Mathew {Binu K. Mathew Dblpbfxbfbg}; Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}; John B. Carter {John B. Carter Dblpcxjohnbcarter}; Al Davis {Al Davis Dblpdxaldavis}
+An experimental study of a simple, distributed edge coloring algorithm | Madhav V. Marathe {Madhav V. Marathe Dblpfcxjjb}; Alessandro Panconesi {Alessandro Panconesi Dblpfdxgffi}; Larry D. Risinger Jr. {Larry D. Risinger Jr. Dblphjxfagc}
+Multithreaded algorithms for the fast Fourier transform | Parimala Thulasiraman {Parimala Thulasiraman Dblpegxebbc}; Kevin B. Theobald {Kevin B. Theobald Dblphhxgehf}; Ashfaq A. Khokhar {Ashfaq A. Khokhar Dblpkxashfaqakhokhar}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+A (2.954 epsilon)n oblivious routing algorithm on 2D meshes | Kazuo Iwama {Kazuo Iwama Dblpgfxegid}; Eiji Miyano {Eiji Miyano Dblpbaxcjhj}
+VLSI layout and packaging of butterfly networks | Chi-Hsiang Yeh {Chi-Hsiang Yeh Dblpbhxeei}; Behrooz Parhami {Behrooz Parhami Dblppxbehroozparhami}; Emmanouel A. Varvarigos {Emmanouel A. Varvarigos Dblpgfxdeea}; Hua Lee {Hua Lee Dblpbexcafc}
+Compact, multilayer layout for butterfly fat-tree | André DeHon {André DeHon Dblpdxadehon}
+An efficient self-simulation algorithm for reconfigurable meshes | Susumu Matsumae {Susumu Matsumae Dblpgjxdijh}; Nobuki Tokura {Nobuki Tokura Dblpcexdefh}
+@session Keynotes | 
+@keynote Keynote talk (Akamai) | Daniel Lewin {Daniel Lewin Dblpiixicj}

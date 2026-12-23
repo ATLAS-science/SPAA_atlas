@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,datastr2024.txt
+1,2024,talk,Organizing committee,Helen Xu (organizer); Laxman Dhulipala (organizer),Organizers,,datastr2024.txt
+1,2024,session,Programme,,,,datastr2024.txt
+1,2024,talk,Mining Perfect Hash Functions,Peter Sanders,Programme,,datastr2024.txt
+1,2024,talk,Batch-Dynamic Algorithms in the Parallel and Concurrent Models,Quanquan Liu,Programme,,datastr2024.txt
+1,2024,talk,Recent Improvements to Packed Memory Arrays,Brian Wheatman,Programme,,datastr2024.txt
+1,2024,talk,How to Design Parallel Data Structures?,Yan Gu,Programme,,datastr2024.txt
+1,2024,talk,Concurrent Data Structures in Persistent Memory,Naama Ben-David,Programme,,datastr2024.txt
+1,2024,talk,External-Memory Dictionaries,Rob Johnson,Programme,,datastr2024.txt

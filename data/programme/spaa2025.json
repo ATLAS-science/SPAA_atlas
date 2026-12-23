@@ -1,0 +1,421 @@
+{
+ "year": 2025,
+ "source": "https://spaa.acm.org/wp-content/uploads/2025/07/program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote talk (NVIDIA)",
+     "authors": [
+      "Michael Garland {Michael Garland Dblpgaxdhih}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "SPAA Parallel Computing Award talk",
+     "authors": [
+      "Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Concurrent Data Structures in RDMA (tutorial)",
+     "authors": [
+      "Vitaly Aksenov {Vitaly Aksenov Dblpbjfxgbag}",
+      "Amanda Baran {Amanda Baran Dblpdhgxcfci}",
+      "Alex Clevenger",
+      "Roberto Palmieri {Roberto Palmieri Dblpajxhjfa}",
+      "Yaodong Sheng {Yaodong Sheng Dblpcjgxbiha}",
+      "Michael F. Spear {Michael F. Spear Dblpghxgdef}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Parallelizing Sequential Iterative Algorithms (tutorial)",
+     "authors": [
+      "Yan Gu {Yan Gu Dblpgbxcacjyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Parallel Clustering (tutorial)",
+     "authors": [
+      "Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Minimum Cost Flow in Near-Linear Work and Square Root Depth for Dense Instances",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying Fast Fourier Transforms to Accelerate Spatially and Temporally Inhomogeneous Stencil Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Zero Spawn Overhead: Work Stealing Without Deques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Deterministic Work-Depth Tradeoff for Strongly Connected Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ABD-HFL: Byzantine-resistant Decentralized Hierarchical Federated Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate Agreement Algorithms for Byzantine Collaborative Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dataflow-Specific Algorithms for Resource-Constrained Scheduling and Memory Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TLF: Transactional Lock Fusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation Hardness of Resource Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimizing Processor Count for Fault Tolerant Toom-Cook Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Point-to-Point Shortest Paths and Batch Queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eliminating Bank Conflicts in GPU Mergesort",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Managing High-Bandwidth Memory is a Parallel Scheduling Problem (full paper only)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal quantum sampling on distributed databases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ReFINE: A Reactive and Fine-Grained Scheduling Framework For Concurrency on General Purpose GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Algorithm for Online Scheduling of Rigid Task Graphs with Near-Optimal Competitive Ratio",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Batch-Dynamic Coreness Decomposition with Worst-Case Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight Bounds for Online Balanced Partitioning in the Generalized Learning Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decoupled Fallback: A Portable Single-Pass GPU Scan",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "POPQC: Parallel Optimization for Quantum Circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Listening Efficient Contention Resolution for Semi-batch Arrivals without Collision Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Batch-Dynamic Algorithms for Spanners, and Extensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconciling Hardware Transactional Memory and Persistent Programming with Buffered Durability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CLEANN: Lock-Free Augmented Trees for Low-Dimensional κ-Nearest Neighbor Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster MPC Algorithms for Approximate Allocation in Uniformly Sparse Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Batch-Dynamic kd-trees for Processing-in-Memory with Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dispersion is (Almost) Optimal under (A)synchrony",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Study of Synchronization Methods for Concurrent Size",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fully-Dynamic Parallel Algorithms for Single-Linkage Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Persistent HyTM via Fast Path Fine-Grained Locking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Batch-Dynamic Maximal Matching with Constant Work per Update",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A framework for boosting matching approximation: parallel, distributed, and dynamic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-preemptive Throughput Maximization under Time-varying Capacity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Optimality Conditions for Parallel Communication-Avoiding Matrix Multiplication with Overlapped Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Δ-Snap: Snapshotting the Differential",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Distributed Butterfly Analysis using Mobile Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Algorithms for Distance Sensitivity Oracles on the PRAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Improved Understanding of Landlord Under Suffix Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Batch Queries on Dynamic Trees: Algorithms and Experiments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formal Machine-Verification of MemSnap: An Efficient, Far-Future Linearizable Snapshot Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Don't Melt Your Cache: Low-Associativity with Heat-Sink",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounded Memory in Distributed Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Parallel Algorithms to Massive Datasets using Multi-SSD Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RACE: Operator Choreography for Inference Acceleration in Personalized Recommender System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JOVS: Joint Optimization of Vectorization and Scheduling for DNN on AI DSPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Impact of Partial Computations on the Red-Blue Pebble Game",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A Novel Integrated Parallel Accelerator for an Irregular Killer App",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Fine-Grained Computation in 3-Space: Matrix Multiplication, Paths, and Mazes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: SCOT: Fix non-blocking data structures, not memory reclamation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A Fully-Distributed Construction of Byzantine-Resilient Dynamic Peer-to-Peer Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Load Balancing with Duration Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Stochastic Parallel Scheduling with Bandit Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Minimizing Communication for Parallel Symmetric Tensor Times Same Vector Computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: LCTree: A Fast Hardware BVH Constructor for Real-Time Ray Tracing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Accelerating Distributed Search System with In-network Computation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgaxdhih": "60/3787",
+  "Dblpvxuzivishkin": "v/UziVishkin",
+  "Dblpbjfxgbag": "195/6106",
+  "Dblpdhgxcfci": "376/2528",
+  "Dblpajxhjfa": "09/7950",
+  "Dblpcjgxbiha": "296/1870",
+  "Dblpghxgdef": "67/6345",
+  "Dblpgbxcacjyb": "61/2029-1",
+  "Dblpbehxdedj": "147/3439"
+ }
+}

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,filters2023.txt
+1,2023,talk,Organizing committee,Prashant Pandey (organizer),Organizers,,filters2023.txt
+1,2023,session,Programme,,,,filters2023.txt
+1,2023,talk,Welcome to Filters,Michael Bender,Programme,,filters2023.txt
+1,2023,talk,Binary Fuse Filters: Fast and Tiny Immutable Filters,Daniel Lemire,Programme,,filters2023.txt
+1,2023,talk,InfiniFilter: Expanding Filters to Infinity and Beyond,Niv Dayan,Programme,,filters2023.txt
+1,2023,talk,SplinterDB and Maplets,Alex Conway,Programme,,filters2023.txt
+1,2023,talk,Theory and Practice of Adaptive Filters,Sam McCauley,Programme,,filters2023.txt
+1,2023,talk,Application of Filters in Computational Biology,Rob Patro,Programme,,filters2023.txt
+1,2023,talk,High-Performance Filters for GPUs,Prashant Pandey,Programme,,filters2023.txt

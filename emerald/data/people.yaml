@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:denisa-andreea-constantinescu-dblpcedxedjf, dblp: "243/4395"}
+  - {id: name:eleni-kanellou-dblpbbixacih, dblp: "118/0287"}
+  - {id: name:erez-petrank-dblpcjxdcih, dblp: "29/3287"}
+  - {id: name:eric-ruppert-dblpfcxeggf, dblp: "52/4665"}
+  - {id: name:gala-yadgar-dblpcfxgeg, dblp: "25/646"}
+  - {id: name:george-hodgkins-dblpdfbxfjdf, dblp: "351/5935"}
+  - {id: name:gregory-chockler-dblpcxgregorychockler, dblp: "c/GregoryChockler"}
+  - {id: name:iris-bahar-dblpgixdici, dblp: "68/3828"}
+  - {id: name:james-r-larus-dblplxjamesrlarus, dblp: "l/JamesRLarus"}
+  - {id: name:joao-barreto-dblpbxjoaopbarretoc, dblp: "b/JoaoPBarreto2"}
+  - {id: name:maurice-herlihy-dblphxmauriceherlihy, dblp: "h/MauriceHerlihy"}
+  - {id: name:naama-ben-david-dblpbgfxahgf, dblp: "165/0765"}
+  - {id: name:panagiota-fatourou-dblpeexgb, dblp: "44/61"}
+  - {id: name:paolo-romano-dblprxpaoloromanoa, dblp: "r/PaoloRomano0"}
+  - {id: name:phillip-gibbons-dblpgxphillipbgibbons, dblp: "g/PhillipBGibbons"}
+  - {id: name:roberto-palmieri-dblpajxhjfa, dblp: "09/7950"}
+  - {id: name:samuel-thomas-dblpcgixhfab, dblp: "268/7501"}
+  - {id: name:wojciech-golab-dblpbfxfegh, dblp: "15/5467"}

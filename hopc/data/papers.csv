@@ -1,0 +1,59 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,hopc2023.txt
+1,2023,talk,Organizing committee,Laxman Dhulipala (organizer); Yihan Sun (organizer),Organizers,,hopc2023.txt
+1,2023,session,Programme,,,,hopc2023.txt
+1,2023,poster,Parallel Strong Connectivity Based on Faster Reachability,Letong Wang; Xiaojun Dong; Yan Gu; Yihan Sun,Programme,,hopc2023.txt
+1,2023,paper,Provably Fast and Space-Efficient Parallel Biconnectivity,Xiaojun Dong; Letong Wang; Yan Gu; Yihan Sun,Programme,,hopc2023.txt
+1,2023,paper,Efficient Construction of Directed Hopsets and Parallel Single-source Shortest Paths,Nairen Cao; Jeremy Fineman; Katina Russell,Programme,,hopc2023.txt
+1,2023,poster,Empirical Challenge for NC Theory,Ananth Hari; Uzi Vishkin,Programme,,hopc2023.txt
+1,2023,paper,Faster Parallel Exact Density Peaks Clustering,Yihao Huang; Shangdi Yu; Julian Shun,Programme,,hopc2023.txt
+1,2023,paper,CommonGraph: Graph Analytics on Evolving Data,Mahbod Afarin; Chao Gao; Shafiur Rahman; Nael Abu-Ghazaleh; Rajiv Gupta,Programme,,hopc2023.txt
+1,2023,poster,Streaming Sparse Graphs Using Efficient Dynamic Sets,Brian Wheatman; Randal Burns,Programme,,hopc2023.txt
+1,2023,paper,Theoretically and Practically Efficient Parallel Nucleus Decomposition,Jessica Shi; Laxman Dhulipala; Julian Shun,Programme,,hopc2023.txt
+1,2023,paper,Fast Parallel Algorithms for Euclidean Minimum Spanning Tree and Hierarchical Spatial Clustering,Yiqiu Wang; Shangdi Yu; Yan Gu; Julian Shun,Programme,,hopc2023.txt
+1,2023,poster,Static Prediction of Parallel Computation Graphs,Stefan K Muller,Programme,,hopc2023.txt
+1,2023,paper,Smarter Atomic Smart Pointers: Safe and Efficient Concurrent Memory Management,Daniel Anderson; Guy Blelloch; Yuanhao Wei,Programme,,hopc2023.txt
+1,2023,poster,Taming Misaligned Graph Traversals in Concurrent Graph Processing,Xizhe Yin; Zhijia Zhao; Rajiv Gupta,Programme,,hopc2023.txt
+1,2023,paper,PIM-tree: A Skew-resistant Index for Processing-in-Memory,Hongbo Kang; Yiwei Zhao; Guy Blelloch; Laxman Dhulipala; Yan Gu; Charles McGuffey; Phillip B. Gibbons,Programme,,hopc2023.txt
+1,2023,poster,BLOCKSET (Block-Aligned Serialized Trees): Reducing Inference Latency for Tree-Ensemble Deployment,Meghana Madhyastha; Randal Burns,Programme,,hopc2023.txt
+1,2023,paper,Accelerating Sparse Data Orchestration via Dynamic Reflexive Tiling,Toluwanimi O. Odemuyiwa; Hadi Asghari-Moghaddam; Michael Pellauer; Kartik Hegde; Po-An Tsai; Neal C. Crago; Aamer Jaleel; John D. Owens; Edgar Solomonik; Joel S. Emer; Christopher W. Fletcher,Programme,,hopc2023.txt
+1,2023,paper,Parallel Nearest Neighbors in Low Dimensions with Batch Updates,Magdalen Dobson; Guy Blelloch,Programme,,hopc2023.txt
+2,2024,session,Organizers,,,,hopc2024.txt
+2,2024,talk,Organizing committee,Laxman Dhulipala (organizer); Yihan Sun (organizer),Organizers,,hopc2024.txt
+2,2024,session,Programme,,,,hopc2024.txt
+2,2024,paper,Lock-Free Locks Revisited,Naama Ben-David; Guy Blelloch; Yuanhao Wei,Programme,,hopc2024.txt
+2,2024,paper,Efficient Parallel Output-Sensitive Edit Distance,Xiangyun Ding; Xiaojun Dong; Yan Gu; Youzhe Liu; Yihan Sun,Programme,,hopc2024.txt
+2,2024,paper,Modern Software Libraries for Graph Partitioning,Lars Gottesbüren; Nikolai Maas; Peter Sanders; Daniel Seemaier,Programme,,hopc2024.txt
+2,2024,paper,TeraHAC: Hierarchical Agglomerative Clustering of Trillion-Edge Graphs,Laxman Dhulipala; Jakub Łącki; Jason Lee; Vahab Mirrokni,Programme,,hopc2024.txt
+2,2024,paper,Parallel Integer Sort: Theory and Practice,Xiaojun Dong; Laxman Dhulipala; Yan Gu; Yihan Sun,Programme,,hopc2024.txt
+2,2024,paper,Fast and Space-Efficient Parallel Algorithms for Influence Maximization,Letong Wang; Xiangyun Ding; Yan Gu; Yihan Sun,Programme,,hopc2024.txt
+2,2024,paper,Jiffy: A Lock-free Skip List with Batch Updates and Snapshots,Tadeusz Kobus; Maciej Kokociński; Paweł T. Wojciechowski,Programme,,hopc2024.txt
+2,2024,paper,Concurrent Immediate Reference Counting,Jaehwang Jung; Jeonghyeon Kim; Matthew J. Parkinson; Jeehoon Kang,Programme,,hopc2024.txt
+2,2024,paper,"Meta-configuration Tracking: A Universal, Sound, and Complete Forward Reasoning Technique for Machine-Verified Proofs of Linearizability",Prasad Jayanti; Siddhartha Jayanti; Ugur Yavuz; Lizzie Hernandez,Programme,,hopc2024.txt
+2,2024,paper,Scalable SAT Solving on Demand,Dominik Schreiber; Peter Sanders,Programme,,hopc2024.txt
+2,2024,paper,Concurrent Size,Gal Sela; Erez Petrank,Programme,,hopc2024.txt
+2,2024,poster,The FIDS Theorems: Tensions between Multinode and Multicore Performance in Transactional Systems,Naama Ben-David; Gal Sela; Adriana Szekeres,Programme,,hopc2024.txt
+2,2024,poster,Concurrent Disjoint Set Union,Siddhartha Jayanti; Robert Tarjan,Programme,,hopc2024.txt
+2,2024,poster,BP-tree: Overcoming the Point-Range Operation Tradeoff for In-Memory B-trees,Helen Xu; Amanda Li; Brian Wheatman; Manoj Marneni; Prashant Pandey,Programme,,hopc2024.txt
+2,2024,poster,Parallel Derandomization for Coloring,Sam Coy; Artur Czumaj; Peter Davies; Gopinath Mishra,Programme,,hopc2024.txt
+2,2024,poster,Last-use Opacity: A Strong Safety Property for Transactional Memory with Prerelease Support,Konrad Siek; Paweł T. Wojciechowski,Programme,,hopc2024.txt
+2,2024,poster,TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators,Nandeeka Nayak; Toluwanimi O. Odemuyiwa; Shubham Ugare; Christopher W. Fletcher; Michael Pellauer; Joel S. Emer,Programme,,hopc2024.txt
+2,2024,poster,"Fast, Parallel, and Cache-friendly Suffix Array Construction",Jamshed Khan; Tobias Rubel; Erin Molloy; Laxman Dhulipala; Robert Patro,Programme,,hopc2024.txt
+3,2025,session,Organizers,,,,hopc2025.txt
+3,2025,talk,Organizing committee,Yan Gu (organizer); Helen Xu (organizer),Organizers,,hopc2025.txt
+3,2025,session,Programme,,,,hopc2025.txt
+3,2025,paper,Lock-Free Augmented Trees,Panagiota Fatourou; Eric Ruppert,Programme,,hopc2025.txt
+3,2025,paper,A Family of Post-Exascale Networks,Laura Monroe; Kartik Lakhotia; Kelly Isham; Fabrizio Petrini,Programme,,hopc2025.txt
+3,2025,paper,Parallel kd-tree with Batch Updates,Ziyang Men; Zheqi Shen; Yan Gu; Yihan Sun,Programme,,hopc2025.txt
+3,2025,paper,Parallel k-Core Decomposition: Theory and Practice,Youzhe Liu; Xiaojun Dong; Yan Gu; Yihan Sun,Programme,,hopc2025.txt
+3,2025,paper,Towards Scalable and Practical Batch-Dynamic Connectivity,Quinten De Man; Laxman Dhulipala; Adam Karczmarz; Jakub Łącki; Julian Shun; Zhongqi Wang,Programme,,hopc2025.txt
+3,2025,paper,Cases When Communicating More is Faster,Souvadra Hati; Richard Vuduc,Programme,,hopc2025.txt
+3,2025,paper,Parallel Contraction Hierarchies Can Be Efficient and Scalable,Zijin Wan; Xiaojun Dong; Letong Wang; Enzuo Zhu; Yan Gu; Yihan Sun,Programme,,hopc2025.txt
+3,2025,paper,Dynamic Mesh Processing on the GPU,Ahmed Mahmoud; Serban Porumbescu; John D. Owens,Programme,,hopc2025.txt
+3,2025,paper,Parallel Cluster-BFS and Applications to Shortest Paths,Letong Wang; Guy Blelloch; Yan Gu; Yihan Sun,Programme,,hopc2025.txt
+3,2025,poster,H4H: Hybrid Convolution-Transformer Architecture Search for NPU-CIM Heterogeneous Systems for AR/VR Applications,Yiwei Zhao; Jinhui Chen; Sai Qian Zhang; Syed Shakib Sarwar; Kleber Hugo Stangherlin; Jorge Tomas Gomez; Jae-Sun Seo; Barbara De Salvo; Chiao Liu; Phillip B. Gibbons; Ziyun Li,Programme,,hopc2025.txt
+3,2025,poster,Buffered Persistence in B+ Trees,Mingzhe Du; Michael Scott,Programme,,hopc2025.txt
+3,2025,poster,On Interplanetary and Relativistic Distributed Computing,Siddhartha Jayanti,Programme,,hopc2025.txt
+3,2025,poster,MemSnap: A Fast Adaptive Snapshot Algorithm for RMWable Shared-Memory,Prasad Jayanti; Siddhartha Jayanti; Sucharita Jayanti,Programme,,hopc2025.txt
+3,2025,poster,GPU External Algorithm for Biconnected Components,Abhijit Sahu; Andaluri S P V M Aditya; Gadhamsetty Ramakrishna,Programme,,hopc2025.txt
+3,2025,poster,Distributed kNN Graph Construction for Sparse & Dense Datasets on Heterogeneous Machines,William Ruys; Ali Ghafouri; Chao Chen; George Biros,Programme,,hopc2025.txt

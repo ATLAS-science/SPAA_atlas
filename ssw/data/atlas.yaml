@@ -1,0 +1,23 @@
+# Settings of the Student Spotlight atlas. It has no repository of its own: it lives in the folder ssw/ of the SPAA atlas,
+# and its page is docs/ssw/ (build: ATLAS_SUB=ssw).
+id: ssw
+short: "Student Spotlight"
+name: "Student Spotlight Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SPAA_atlas
+site: https://atlas-science.github.io/SPAA_atlas/ssw/
+intro: >-
+  Every circle is a person who took part in Student Spotlight, the Student Spotlight Workshop:
+  a workshop where students show their own results on parallel and distributed computing.
+  It met with SPAA and PODC, the symposium on distributed computing, in Egham in 2026: both conferences were its hosts.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://icalppodcspaa2026.cs.rhul.ac.uk/program/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the posters.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,383 @@
+{
+ "year": 2022,
+ "source": "https://spaa.acm.org/spaa-2022/program-2022/",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote Talk: Large Scale Parallel Sparse Matrix Streaming Graph/Network Analysis",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote Talk: Algorithm Improvement: How Fast Has It Been and How Much Farther Can It Go?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "ParlayLib: Fast and Scalable Parallelism for Everyone (tutorial)",
+     "authors": [
+      "Daniel Anderson {Daniel Anderson Dblpcaaxhifi}",
+      "Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Recent Progress in Practical State-Machine Replication Systems (tutorial)",
+     "authors": [
+      "Lewis Tseng {Lewis Tseng Dblpifxbaich}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Fast Fourier and Gauss Transforms as Fundamental Components of Fast Stencil Computations (tutorial)",
+     "authors": [
+      "Rezaul A. Chowdhury {Rezaul Chowdhury Dblpafxddba}",
+      "Pramod Ganapathi {Pramod Ganapathi Dblpabxifhg}",
+      "Rathish Das {Rathish Das Dblpcdfxcehb}",
+      "Zafar Ahmad {Zafar Ahmad Dblpcdfxcgbe}",
+      "Aaron Gregory {Aaron Gregory Dblpcgaxdcda}",
+      "Yimin Zhu {Yimin Zhu Dblpbixfeajyd}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Distributed Computing on Graphs",
+   "chairs": [
+    "Tim Kaler {Tim Kaler Dblpjbxijbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deterministic Distributed Sparse and Ultra-Sparse Spanners and Connectivity Certificates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fully Polynomial-Time Distributed Computation in Low-Treewidth Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Massively Parallel Algorithms for Cut Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Massively Parallel Algorithms for b-Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Average Awake Complexity of MIS and Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Distributed Lightweight Spanner Construction for Unit Ball Graphs in Doubling Metrics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Algorithms",
+   "chairs": [
+    "Guy Blelloch {Guy E. Blelloch Dblpbxgeblelloch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Preparing for Disaster: Leveraging Precomputation to Efficiently Repair Graph Structures Upon Failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Energy Complexity of Las Vegas Leader Election",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fully-Distributed Scalable Peer-to-Peer Protocol for Byzantine-Resilient Distributed Hash Tables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: The (Limited) Power of Multiple Identities: Asynchronous Byzantine Reliable Broadcast with Improved Resilience through Collusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Composable Dynamic Secure Emulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks and Communications",
+   "chairs": [
+    "Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust and Optimal Contention Resolution without Collision Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contention Resolution for Coded Radio Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achieving Sublinear Complexity under Constant T in T-interval Dynamic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Fast(er) Construction of Round-optimal n-Block Broadcast Schedules",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cache and Memory",
+   "chairs": [
+    "Yan Gu {Yan Gu Dblpgbxcacjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic HBM Management: Models and Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive Algorithms for Block-Aware Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Spatial Locality and Granularity Change in Caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Session",
+   "chairs": [
+    "Tao B. Schardl {Tao B. Schardl Dblpddxibjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Shortest Paths with Negative Edge Weights",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Batch-Dynamic Algorithms for k-Core Decomposition and Related Graph Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Parallel Paging with Optimal Makespan",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PREP-UC: A Practical Replicated Persistent Universal Construction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms and Data Structures",
+   "chairs": [
+    "Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Batch-Dynamic Minimum Spanning Forest and the Efficiency of Dynamic Agglomerative Graph Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Fine-Grained Parallel Cycle Enumeration Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Many Sequential Iterative Algorithms Can Be Parallel and (Nearly) Work-efficient",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Cover Trees and their Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A Parallel (Δ, Γ)-Stepping Algorithm for the Constrained Shortest Path Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Faster Stencil Computations using Gaussian Approximations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency and Synchronization",
+   "chairs": [
+    "Julian Shun {Julian Shun Dblpicxjihg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A NUMA-Aware Recoverable Mutex Lock",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "wCQ: A Fast Wait-Free Queue with Bounded Memory Usage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HybriDS: Cache-Conscious Concurrent Data Structures for Near-Memory Processing Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis and Modelling of Concurrent Multi-access Data Structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The k-Server with Preferences Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Permutation Predictions for Non-Clairvoyant Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balancing Flow Time and Energy Consumption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Nested Active-Time Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Towards a More Robust Algorithm for Flow Time Scheduling with Predictions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "More Scheduling",
+   "chairs": [
+    "Rathish Das {Rathish Das Dblpcdfxcehb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Balanced Allocations in Batches: Simplified and Generalized",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate Dynamic Balanced Graph Partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bamboo Trimming Revisited: Simple Algorithms Can Do Well Too",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Tight Bounds for Repeated Balls-into-Bins",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix-Based Algorithms and I/O Bounds",
+   "chairs": [
+    "Rezaul A. Chowdhury {Rezaul Chowdhury Dblpafxddba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "I/O-Optimal Algorithms for Symmetric Linear Algebra Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse Matrix Multiplication in the Low-Bandwidth Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Tight Memory-Independent Parallel Matrix Multiplication Communication Lower Bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: On the I/O Complexity of Sequential and Parallel Hybrid Integer Multiplication Algorithms",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcaaxhifi": "200/7858",
+  "Dblpbxgeblelloch": "b/GEBlelloch",
+  "Dblpifxbaich": "85/10827",
+  "Dblpafxddba": "05/3310",
+  "Dblpabxifhg": "01/8576",
+  "Dblpcdfxcehb": "235/2471",
+  "Dblpcdfxcgbe": "235/2614",
+  "Dblpcgaxdcda": "260/3230",
+  "Dblpbixfeajyd": "18/5409-3",
+  "Dblpjbxijbj": "91/8919",
+  "Dblpgxphillipbgibbons": "g/PhillipBGibbons",
+  "Dblpgbxcacjyb": "61/2029-1",
+  "Dblpddxibjj": "33/8199",
+  "Dblpbehxdedj": "147/3439",
+  "Dblpicxjihg": "82/9876",
+  "Dblpdfxjgc": "35/962"
+ }
+}

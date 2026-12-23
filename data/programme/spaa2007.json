@@ -1,0 +1,323 @@
+{
+ "year": 2007,
+ "source": "https://www.cs.jhu.edu/~spaa/2007/SPAA-program.txt",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Network Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Universal augmentation schemes for network navigability: overcoming the sqrt(n)-barrier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On triangulation of simple networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strong-diameter decompositions of minor free graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for multiprocessor scheduling under uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling DAGs on asynchronous processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speed scaling on parallel processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements I: Parallel and Multicore Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Feasibility study of MPI implementation on the heterogeneous multi-core cell BETM architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating synchronization techniques for light-weight multithreaded/multicore architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards soft optimization techniques for parallel cognitive applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cache-Oblivious/Cache-Aware Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal sparse matrix dense vector multiplication in the I/O-model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The cache-oblivious gaussian elimination paradigm: theoretical framework, parallelization and experimental evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-oblivious streaming B-trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An experimental comparison of cache-oblivious and cache-conscious programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multicore Architectures and Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling threads for constructive cache sharing on CMPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supermatrix out-of-order scheduling of matrix operations for SMP and multi-core architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proximity-aware directory-based coherence for multi-core processor architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A parallel dynamic programming algorithm on a multi-core architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Network Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight bounds for distributed selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local MST computation with short advice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed approximation of capacitated dominating sets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Packing, Coloring and Load Balancing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Packing to angles and sectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conflict-free coloring for rectangle ranges using O(n.382) colors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced allocations with heterogenous bins",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements II: Diverse Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Weakening the online adversary just enough to get optimal conflict-free colorings for intervals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the truthfulness and the approximation for scheduling selfish tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal bit-reversal using vector permutations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrent Programming",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The notion of a timed register and its application to indulgent synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonblocking transactions without indirection using alert-on-update",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-based transactional memory with scalable time bases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deadlock-free scheduling of X10 computations with bounded resources",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms for Wireless Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online frequency allocation in cellular networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy efficient randomised communication in unknown AdHoc networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local strategies for maintaining a chain of relay stations between an explorer and a base station",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Latency and Makespan",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Maximizing total upload in latency-sensitive P2P applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bi-objective scheduling algorithms for optimizing makespan and reliability on heterogeneous systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling to minimize gaps and power consumption",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements III: Parallel Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cilk provides the \"best overall productivity\" for high performance computing: (and won the HPC challenge award to prove it)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PRAM-on-chip: first commitment to silicon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transactional memory and the birthday paradox",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Algorithms and Games",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rate vs. buffer size: greedy information gathering on the line",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online collaborative filtering with nearly optimal dynamic regret",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Truthful unsplittable flow for large capacity networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the convergence of multicast games in directed networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms and Architectures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse parallel Delaunay mesh refinement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using SIMD registers and instructions to enable instruction-level parallelism in sorting algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A tight bound on online buffer management for two-port shared-memory switches",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

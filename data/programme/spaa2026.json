@@ -1,0 +1,437 @@
+{
+ "year": 2026,
+ "source": "https://spaa.acm.org/wp-content/uploads/2026/06/program-SPAA-2026.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote Talk: Parallel Algorithm Engineering Reconsidered",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote Talk: Highly Asynchronous Concurrency in Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Keynote Talk: Lessons Learned from Four Decades of Parallel Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Parallel Spatial Data Structures (tutorial)",
+     "authors": [
+      "Yan Gu {Yan Gu Dblpgbxcacjyb}",
+      "Ziyang Men {Ziyang Men Dblpdecxgcjj}",
+      "Yihan Sun {Yihan Sun Dblpbeaxjfda}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Grassroots Computing (tutorial, joint with PODC)",
+     "authors": [
+      "Idit Keidar {Idit Keidar Dblpkxiditkeidar}",
+      "Andrew Lewis-Pye {Andy Lewis-Pye Dblpbcgxfcah}",
+      "Ehud Shapiro {Ehud Shapiro Dblpsxehudyshapiro}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Scheduling Algorithms",
+   "chairs": [
+    "Phillip Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Faster EPTAS for Scheduling on Uniform Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lossless Robustification of Packet Scheduling Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Approximation Algorithms for Parallel Task Scheduling and Multiple Cluster Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Span Minimization for Flexible Uniform Jobs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel (Shared-Memory) Graph Algorithms",
+   "chairs": [
+    "Gokarna Sharma {Gokarna Sharma Dblpgaxhigf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Practical Parallel Algorithm for Expander Decompositions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Parallel (Δ + 1)-Edge-Coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Spectral Graph Sparsification via Low Diameter Decompositions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements, Fault Tolerance, Dispersion, Consensus",
+   "chairs": [
+    "Yihan Sun {Yihan Sun Dblpbeaxjfda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Asynchronous Dispersion with Optimal Time Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: An improved lower bound for local failover routing on directed networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Byzantine Generals with Stuttering Madness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Discrete Incremental Voting - New Bounds for General Graphs and Expanders",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrent Data Structures",
+   "chairs": [
+    "Erez Petrank {Erez Petrank Dblpcjxdcih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "uSTM: A Lightweight and Efficient STM Supporting General Types and Deferred Aborts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "KDB: A Scalable Persistent Key-Value Store with Atomic Batches and Snapshots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Big Atomics: Non-Blocking Algorithms with a Direct Fast Path",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault Tolerance in Distributed Systems",
+   "chairs": [
+    "Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asynchronous Verifiable Information Dispersal with Low Space and Communication Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Reliable Broadcast with Optimal Communication and Round Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Fault-Tolerant Local Load Balancing and its Applications against Adaptive Adversaries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel and (More) Concurrent Data Structures",
+   "chairs": [
+    "Siddhartha Jayanti {Siddhartha Jayanti Dblpbidxjefh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Metric Skip Lists and Nearest Neighbor Search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Concurrent Primitives Despite Contention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Theoretically Efficient Batch-Parallel Link-Cut Trees, Euler Tour Trees, and Treaps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CleanANN: Efficient and Robust Full Dynamism in Graph-based Approximate Nearest Neighbor Search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy-Efficient Computing",
+   "chairs": [
+    "Julian Shun {Julian Shun Dblpicxjihg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exponential Energy Savings in Local Distributed Graph Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-Efficient Aggregation and Minimum-Degree Spanning Trees in Radio Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing Total Flow Time in the Online Active-Time Scheduling Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements, Performance Modeling, Analysis, and Optimization",
+   "chairs": [
+    "Peter Sanders {Peter Sanders Dblpsxpetersanders}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: An I/O-Efficient Parallel FFT for Heterogeneous Architectures via a Single Global Exchange",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: PRESERVE: Prefetching Model Weights and KV-Cache in Distributed LLM Serving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Tiered Memory Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Energy-Time Trajectories: A Tool to Understand Complex Parallel Efficiency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Graph Algorithms",
+   "chairs": [
+    "Yi-Jun Chang {Yi-Jun Chang Dblpbdixejgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Dominating Set With Optimal Rounds and Message Size in Bounded Arboricity Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-, Message- and Memory-Efficient Distributed Minimum Spanning Tree and Partwise Aggregation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Bounds for Adversarial Wake-up in Distributed Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Distance Approximation in MPC via Improved Hitting Sets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Paging and PIM Scheduling",
+   "chairs": [
+    "Guy Blelloch {Guy E. Blelloch Dblpbxgeblelloch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight Latency Guarantees for Weighted Caching with Delayed Hits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Clairvoyant Scheduling for Processing-in-Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Local/Global Disk Problem: How to Use Shared High-Bandwidth Storage Economically",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Analysis and Optimization for Modern Computing Systems",
+   "chairs": [
+    "Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing Off-Chip Prefetch Request Latency of LLC Hardware Prefetchers via Neural Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PaHiS: A Hierarchical Synchronous Parallel Model for Irregular Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Tradeoffs in Backend Organization in Out-Of-Order RISC-V Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduler Augmentation: A Lightweight, Customizable, Low-Cost Profiling Technique for Fork-Join Parallel Programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements, Concurrency, Partitioning, and Scheduling",
+   "chairs": [
+    "Yan Gu {Yan Gu Dblpgbxcacjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: QPID: A Scalable, Strict Concurrent Priority Queue",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Recyclable Optimistic-Traversal Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Direction-Incentivized Spectral Partitioning for Acyclic Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Scheduling Problems with Constrained Rejections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: An Automatic Framework for High Performance Alternative Basis Fast Matrix Multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "More Distributed Algorithms",
+   "chairs": [
+    "MohammadTaghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Non-Uniform Content-Oblivious Leader Election on Oriented Asynchronous Rings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal Deterministic Symmetry Breaking Between Anonymous Agents in Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Composable Coresets for Fair Diversity Maximization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lower Bounds and Optimality",
+   "chairs": [
+    "Nodari Sitchinava {Nodari Sitchinava Dblpfbxjeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cell-Probe Lower Bounds for Data Structures in CRCW PRAM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication Lower Bounds and Algorithms for Sketching with Random Dense Matrices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Parallel Approximate Counting via Sampling",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgbxcacjyb": "61/2029-1",
+  "Dblpdecxgcjj": "342/6299",
+  "Dblpbeaxjfda": "140/9530",
+  "Dblpkxiditkeidar": "k/IditKeidar",
+  "Dblpbcgxfcah": "126/5207",
+  "Dblpsxehudyshapiro": "s/EhudYShapiro",
+  "Dblpgxphillipbgibbons": "g/PhillipBGibbons",
+  "Dblpgaxhigf": "60/7865",
+  "Dblpcjxdcih": "29/3287",
+  "Dblpaxhagitattiya": "a/HagitAttiya",
+  "Dblpbidxjefh": "183/9457",
+  "Dblpicxjihg": "82/9876",
+  "Dblpsxpetersanders": "s/PeterSanders",
+  "Dblpbdixejgf": "138/4965",
+  "Dblpbxgeblelloch": "b/GEBlelloch",
+  "Dblphhxbdbc": "77/1312",
+  "Dblpddexeeii": "334/4488",
+  "Dblpfbxjeh": "51/947"
+ }
+}

@@ -1,0 +1,23 @@
+# One row per programme item of Principles of Parallel Computation. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Organizers		http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Organizing committee	Guy Blelloch [organizer]#b/GEBlelloch;Phillip Gibbons [organizer]#g/PhillipBGibbons	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	session	Programme		http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	NSF Viewpoint	Susanne Hambrusch#h/SusanneSHambrusch	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	The Three Challenges of Exascale: Scale, Communication and Resilience	Marc Snir#40/3047	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Challenges in Streaming Graph Analysis	Cynthia Phillips#18/1807	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Three Challenges for Principles of Parallel Computing	Vijay Saraswat#s/VijayASaraswat	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Energy as a Computation Resource	Kirk Pruhs#p/KirkPruhs	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	MapReduce is 10 Years Old, What's Next?	Sergei Vassilvitskii#31/6854	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Opportunities and Challenges in Massive Data-Intensive Computing	David Bader#41/3005	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Work-Efficient Parallel Algorithms	Guy Blelloch#b/GEBlelloch	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Parallel Algorithm Design using Spectral Graph Theory	Gary Miller#m/GaryLMiller	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Indexing Massive Data Sets	Michael Bender#b/MichaelABender	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	The High Hanging Fruit	Dean Tullsen#t/DeanMTullsen	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Resilient Software using Modular Techniques that Normal Humans Can Write (and Understand)	Tim Mattson#56/794	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Hierarchical Communication Costs, Heterogeneous Computing Elements, Fault-Tolerance	Amir Kamil#73/5929;Katherine Yelick#y/KAYelick	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Principles Matter and Can Matter More: Big Lead of PRAM Algorithms on Prototype-HW	Uzi Vishkin#v/UziVishkin	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Does HTM Change Everything?	Maurice Herlihy#h/MauriceHerlihy	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Parallel Algorithm Design Techniques for the Multicore Era	Vijaya Ramachandran#09/5113	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Hierarchies, Clouds and Specialization	Phillip Gibbons#g/PhillipBGibbons	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
+2012	talk	Parallelism without Concurrency	Charles Leiserson#l/CELeiserson	http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html
