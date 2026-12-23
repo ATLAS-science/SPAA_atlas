@@ -1,0 +1,36 @@
+# SPAA 1991
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Comparison of Sorting Algorithms for the Connection Machine CM-2 | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Bruce M. Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}; C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}; Stephen J. Smith {Stephen J. Smith Dblpidxffaa}; Marco Zagha {Marco Zagha Dblpzxmarcozagha}
+Randomized Sorting and Selection on Mesh-Connected Processor Arrays (Preliminary Version) | Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; Lata Narayanan {Lata Narayanan Dblpnxlatanarayanan}; Thanasis Tsantilas {Thanasis Tsantilas Dblpiexjfe}
+Large-Scale Sorting in Parallel Memories (Extended Abstract) | Mark H. Nodine {Mark H. Nodine Dblpbdxcfge}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+Optimal Speedup for Backtrack Search on a butterfly Network | Abhiram G. Ranade {Abhiram G. Ranade Dblprxabhiramgranade}
+Fast and Reliable Parallel Hashing | Hannah Bast {Hannah Bast Dblpbxhannahbast}; Torben Hagerup {Torben Hagerup Dblphxtorbenhagerup}
+Tight Bounds for the Chaining Problem | Shiva Chaudhuri {Shiva Chaudhuri Dblpifxejhi}
+Parallel Construction of Trees with Optimal Weighted Path Length | Lawrence L. Larmore {Lawrence L. Larmore Dblplxlllarmore}; Teresa M. Przytycka {Teresa M. Przytycka Dblpbhxgifh}
+More Time-Work Tradeoffs for Parallel Graph Algorithms | Thomas H. Spencer {Thomas H. Spencer Dblphjxfdhc}
+An Overview of Supertoroidal Networks | Richard N. Draper {Richard N. Draper Dblpjjxbgfd}
+Architectural Primitives for a Scalable Shared Memory Multiprocessor | Joonwon Lee {Joonwon Lee Dblpcjxdhcd}; Umakishore Ramachandran {Umakishore Ramachandran Dblprxuramachandran}
+Architectural Mechanisms to Support Three-Dimensional Lattice Gas Simulations | Fung F. Lee {Fung F. Lee Dblpehxgegb}; Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+Coding Theory, Hypercube Embeddings, and Fault Tolerance | William Aiello {William Aiello Dblpaxwilliamaiello}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+Embedding de Bruijn and Shuffle-Exchange Graphs in Five Pages (Preliminary Version) | Bojana Obrenic {Bojana Obrenic Dblpfbxdege}
+Simulating Binary Trees on X-Trees (Extended Abstract) | Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}
+An Approach to Emulating Separable Graphs (preliminary Version) | Bojana Obrenic {Bojana Obrenic Dblpfbxdege}
+Constructing Arrangements Optimally in Parallel (Preliminary Version) | Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}
+Processor Efficient Parallel Solution of Linear Systems over an Abstract Field | Erich L. Kaltofen {Erich L. Kaltofen Dblpkxerichkaltofen}; Victor Y. Pan {Victor Y. Pan Dblpjdxcjaa}
+In-Place Techniques for Parallel Convex Hull Algorithms (Preliminary Version) | Mujtaba R. Ghouse {Mujtaba R. Ghouse Dblpahxccbi}; Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}
+Multisearch Techniques for Implementing Data Structures on a Mesh-Connected Computer (Preliminary Version) | Mikhail J. Atallah {Mikhail J. Atallah Dblpaxmikhailjatallah}; Frank K. H. A. Dehne {Frank K. H. A. Dehne Dblpdxfkhadehne}; Russ Miller {Russ Miller Dblpmxrussmiller}; Andrew Rau-Chaplin {Andrew Rau-Chaplin Dblprxarauchaplin}; Jyh-Jong Tsay {Jyh-Jong Tsay Dblpcgxdged}
+Generalised Multiprocessor Scheduling Using Optimal Control | G. N. Srinivasa Prasanna {G. N. Srinivasa Prasanna Dblpdgxbgad}; Bruce R. Musicus {Bruce R. Musicus Dblpfcxgcdi}
+Lock-Free garbage Collection for Multiprocessors | Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}; J. Eliot B. Moss {J. Eliot B. Moss Dblpmxjeliotbmoss}
+A Simple Load Balancing Scheme for Task Allocation in Parallel Machines | Larry Rudolph {Larry Rudolph Dblpfgxdhei}; Miriam Slivkin-Allalouf {Miriam Slivkin-Allalouf Dblpaxmiriamallalouf}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+The Efficiency of Greedy Routing in Hypercubes and Butterflies | George D. Stamoulis {George D. Stamoulis Dblpacxggi}; John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}
+Balanced Routing: Towards the Distance Bound on Grids | Manfred Kunde {Manfred Kunde Dblpkxmanfredkunde}
+Parallel Algorithms for Routing in Non-Blocking Networks | Geng Lin {Geng Lin Dblpaaxfcjj}; Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}
+Fully-Adaptive Minimal Deadlock-Free Packet Routing in Hypercubes, Meshes, and Other Networks | Gustavo D. Pifarré {Gustavo D. Pifarré Dblpfaxbfdg}; Luis Gravano {Luis Gravano Dblpgxluisgravano}; Sergio A. Felperin {Sergio A. Felperin Dblphjxecbe}; Jorge L. C. Sanz {Jorge L. C. Sanz Dblpeexbgci}
+Proving Sequential Consistency of High-Performance Shared Memories (Extended Abstract) | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Michael Merritt {Michael Merritt Dblphjxeecb}; Kourosh Gharachorloo {Kourosh Gharachorloo Dblphjxdghe}
+Sequential Consistency Versus Linearizability (Extended Abstract) | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Jennifer L. Welch {Jennifer L. Welch Dblpwxjenniferlwelch}
+Detecting Violations of Sequential Consistency | Kourosh Gharachorloo {Kourosh Gharachorloo Dblphjxdghe}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+Impossibility Results for Asynchronous PRAM (Extended Abstract) | Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+Understanding Retiming Through Maximum Average-Weight Cycles | Marios C. Papaefthymiou {Marios C. Papaefthymiou Dblphdxbjh}
+A One-Way Array Algorithm for Matroid Scheduling | Matthias F. M. Stallmann {Matthias F. M. Stallmann Dblpaaxffce}
+On the Capabilities of Systolic Systems (Extended Abstract) | Shimon Even {Shimon Even Dblpexshimoneven}; Ami Litman {Ami Litman Dblpebxcjhb}

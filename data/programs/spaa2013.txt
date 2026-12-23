@@ -1,0 +1,55 @@
+# SPAA 2013
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2013/SPAA-Program.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 39 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@invited Distributed computing theory for wireless and mobile systems (Athena Lecture, joint with PODC) | Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}
+@keynote Programming models for extreme-scale computing | Marc Snir {Marc Snir Dblpeaxdaeh}
+@keynote Randomization in shared memory algorithms | Philipp Woelfel {Philipp Woelfel Dblpwxphilippwoelfel}
+@session Session 1 | Philipp Woelfel {Philipp Woelfel Dblpwxphilippwoelfel}
+Fast greedy algorithms in mapreduce and streaming | Ravi Kumar {Ravi Kumar Dblpkxravikumar}; Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}; Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife}; Andrea Vattani {Andrea Vattani Dblpfjxbagc}
+Reduced hardware transactions: a new approach to hybrid transactional memory | Alexander Matveev {Alexander Matveev Dblpbbjxgdab}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Recursive design of hardware priority queues | Yehuda Afek {Yehuda Afek Dblpaxyafek}; Anat Bremler-Barr {Anat Bremler-Barr Dblpbxabremlerbarr}; Liron Schiff {Liron Schiff Dblpcdxecid}
+Drop the anchor: lightweight memory management for non-blocking data structures | Anastasia Braginsky {Anastasia Braginsky Dblpffxijja}; Alex Kogan {Alex Kogan Dblpbaxgjia}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+Scalable statistics counters | Dave Dice {David Dice Dblphdxdacd}; Yossi Lev {Yossi Lev Dblpchxfdji}; Mark Moir {Mark Moir Dblpmxmarkmoir}
+@session Session 2 | Magnus M. Halldorsson {Magnús M. Halldórsson Dblphxmmhalldorsson}
+Storage and search in dynamic peer-to-peer networks | John Augustine {John Augustine Dblpgjxcbfi}; Anisur Rahaman Molla {Anisur Rahaman Molla Dblpbcxbaich}; Ehab Morsy {Ehab Morsy Dblpihxfbgj}; Gopal Pandurangan {Gopal Pandurangan Dblppxgopalpandurangan}; Peter Robinson {Peter Robinson Dblpagxfccayc}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Broadcasting in logarithmic time for ad hoc network nodes on a line using mimo | Thomas Janson {Thomas Janson Dblpccxigdi}; Christian Schindelhauer {Christian Schindelhauer Dblpsxchristianschindelhauer}
+Expected sum and maximum of displacement of random sensors for coverage of a domain: extended abstract | Evangelos Kranakis {Evangelos Kranakis Dblpkxevangeloskranakis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; Oscar Morales-Ponce {Oscar Morales-Ponce Dblpijxibjc}; Lata Narayanan {Lata Narayanan Dblpnxlatanarayanan}; Jaroslav Opatrny {Jaroslav Opatrny Dblpoxjaroslavopatrny}; Sunil M. Shende {Sunil M. Shende Dblpsxsunilmshende}
+On dynamics in selfish network creation | Bernd Kawald {Bernd Kawald Dblpbcdxeiaa}; Pascal Lenzner {Pascal Lenzner Dblpfbxiicb}
+@session Brief Announcements | Charles Leiserson {Charles E. Leiserson Dblplxceleiserson}
+Brief announcement: truly parallel burrows-wheeler compression and decompression | James Alexander Edwards {James Alexander Edwards Dblpcixbajfe}; Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Brief announcement: locality in wireless scheduling | Magnús M. Halldórsson {Magnús M. Halldórsson Dblphxmmhalldorsson}
+Brief announcement: universally truthful secondary spectrum auctions | Martin Hoefer {Martin Hoefer Dblphxmartinhoefer}; Thomas Kesselheim {Thomas Kesselheim Dblpeixhbig}
+Brief announcement: online batch scheduling for flow objectives | Sungjin Im {Sungjin Im Dblpbixhbbg}; Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}
+Brief announcement: set it and forget it - approximating the set once strip cover problem | Amotz Bar-Noy {Amotz Bar-Noy Dblpbxamotzbarnoy}; Ben Baumer {Ben Baumer Dblpdfxbaeig}; Dror Rawitz {Dror Rawitz Dblpebxbfjh}
+Brief announcement: between all and nothing - versatile aborts in hardware transactional memory | Stephan Diestelhorst {Stephan Diestelhorst Dblphcxicja}; Martin Nowack {Martin Nowack Dblpdfxhfba}; Michael F. Spear {Michael F. Spear Dblpghxgdef}; Christof Fetzer {Christof Fetzer Dblpfxchristoffetzer}
+Brief announcement: towards a fully-articulated pessimistic distributed transactional memory | Konrad Siek {Konrad Siek Dblpjexfgia}; Pawel T. Wojciechowski {Pawel T. Wojciechowski Dblpwxpaweltwojciechowski}
+Brief announcement: a game-theoretic model motivated by the darpa network challenge | Rajesh Hemant Chitnis {Rajesh Hemant Chitnis Dblpaaxjjcd}; MohammadTaghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Jonathan Katz {Jonathan Katz Dblpkxjonathankatz}; Koyel Mukherjee {Koyel Mukherjee Dblpdbxbbcghyb}
+@session Session 4 | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}
+IRIS: a robust information system against insider dos-attacks | Martina Eikel {Martina Eikel Dblpeixijjh}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+SybilCast: broadcast on the open airwaves (extended abstract) | Seth Lewis Gilbert {Seth Gilbert Dblpiexdgab}; Chaodong Zheng {Chaodong Zheng Dblpbdcxeaac}
+On-the-fly pipeline parallelism | I-Ting Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Tao B. Schardl {Tao B. Schardl Dblpddxibjj}; Jim Sukha {Jim Sukha Dblpegxgeia}; Zhunping Zhang {Zhunping Zhang Dblpidxcdfg}
+Reducing contention through priority updates | Julian Shun {Julian Shun Dblpicxjihg}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+HEX: scaling honeycombs is easier than scaling clock trees | Danny Dolev {Danny Dolev Dblpdxdannydolev}; Matthias Függer {Matthias Függer Dblpeexhcbc}; Christoph Lenzen {Christoph Lenzen Dblpfjxgdadyb}; Martin Perner {Martin Perner Dblpbdcxeaba}; Ulrich Schmid {Ulrich Schmid Dblpfhxdgbeyb}
+@session Session 5 | Marc Snir {Marc Snir Dblpeaxdaeh}
+Coalescing-branching random walks on graphs | Chinmoy Dutta {Chinmoy Dutta Dblpfaxccdd}; Gopal Pandurangan {Gopal Pandurangan Dblppxgopalpandurangan}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}; Scott T. Roche {Scott T. Roche Dblpbdcxdjbe}
+Parallel rotor walks on finite graphs and applications in discrete load balancing | Hoda Akbari {Hoda Akbari Dblpidxcgec}; Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}
+Parallel graph decompositions using random shifts | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Richard Peng {Richard Peng Dblpegxhjjh}; Shen Chen Xu {Shen Chen Xu Dblpicxjijb}
+A constant factor approximation algorithm for the storage allocation problem: extended abstract | Reuven Bar-Yehuda {Reuven Bar-Yehuda Dblpbxreuvenbaryehuda}; Michael Beder {Michael Beder Dblphexbjif}; Dror Rawitz {Dror Rawitz Dblpebxbfjh}
+@session Session 6 | Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+Work-efficient matrix inversion in polylogarithmic time | Peter Sanders {Peter Sanders Dblpsxpetersanders}; Jochen Speck {Jochen Speck Dblpcixgdfd}; Raoul Steffen {Raoul Steffen Dblpbdcxdjii}
+Communication optimal parallel multiplication of sparse random matrices | Grey Ballard {Grey Ballard Dblpjfxdahf}; Aydin Buluç {Aydin Buluç Dblpiaxbffc}; James Demmel {James Demmel Dblpdxjdemmel}; Laura Grigori {Laura Grigori Dblpiexhhi}; Benjamin Lipshitz {Benjamin Lipshitz Dblpibxbajgc}; Oded Schwartz {Oded Schwartz Dblpbixgeej}; Sivan Toledo {Sivan Toledo Dblpddxgejb}
+Communication efficient gaussian elimination with partial pivoting using a shape morphing data layout | Grey Ballard {Grey Ballard Dblpjfxdahf}; James Demmel {James Demmel Dblpdxjdemmel}; Benjamin Lipshitz {Benjamin Lipshitz Dblpibxbajgc}; Oded Schwartz {Oded Schwartz Dblpbixgeej}; Sivan Toledo {Sivan Toledo Dblpddxgejb}
+Optimal patrolling of fragmented boundaries | Andrew Collins {Andrew Collins Dblpbaxgjjiyd}; Jurek Czyzowicz {Jurek Czyzowicz Dblpcdxfie}; Leszek Gasieniec {Leszek Gasieniec Dblpgxleszekgasieniec}; Adrian Kosowski {Adrian Kosowski Dblpkxadriankosowski}; Evangelos Kranakis {Evangelos Kranakis Dblpkxevangeloskranakis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; Russell Martin {Russell Martin Dblpmxrussellamartin}; Oscar Morales-Ponce {Oscar Morales-Ponce Dblpijxibjc}
+@session Session 7 | Robert Elsässer {Robert Elsässer Dblpexrobertelsasser}
+Profitable scheduling on multiple speed-scalable processors | Peter Kling {Peter Kling Dblpjixibjc}; Peter Pietrzyk {Peter Pietrzyk Dblphaxhgecyb}
+Nonclairvoyant sleep management and flow-time scheduling on multiple processors | Sze-Hang Chan {Sze-Hang Chan Dblpccxiebc}; Tak Wah Lam {Tak Wah Lam Dblplxtakwahlam}; Lap-Kei Lee {Lap-Kei Lee Dblpjfxdeca}; Jianqiao Zhu {Jianqiao Zhu Dblpihxbbbdb}
+Reallocation problems in scheduling | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Martin Farach-Colton {Martin Farach-Colton Dblpfxmartinfarachcolton}; Sándor P. Fekete {Sándor P. Fekete Dblpfxsandorpfekete}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Seth Gilbert {Seth Gilbert Dblpiexdgab}
+Efficient scheduling to minimize calibrations | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; David P. Bunde {David P. Bunde Dblpdaxcfjb}; Vitus J. Leung {Vitus J. Leung Dblphhxgfje}; Samuel McCauley {Samuel McCauley Dblpajxbbegb}; Cynthia A. Phillips {Cynthia A. Phillips Dblpbixbiah}
+Non-monetary fair scheduling: a cooperative game theory approach | Piotr Skowron {Piotr Skowron Dblpbddxbjaf}; Krzysztof Rzadca {Krzysztof Rzadca Dblpbbxbbih}
+@session Session 8 | Michael Bender {Michael A. Bender Dblpbxmichaelabender}
+Cloud scheduling with setup cost | Yossi Azar {Yossi Azar Dblpaxyazar}; Naama Ben-Aroya {Naama Ben-Aroya Dblpbdcxeabb}; Nikhil R. Devanur {Nikhil R. Devanur Dblpeixdejd}; Navendu Jain {Navendu Jain Dblpjexefch}
+Efficient online scheduling for deadline-sensitive jobs: extended abstract | Brendan Lucier {Brendan Lucier Dblpajxgbjb}; Ishai Menache {Ishai Menache Dblpgfxfcia}; Joseph Naor {Joseph Naor Dblpnxjosephnaor}; Jonathan Yaniv {Jonathan Yaniv Dblpffxbacfh}
+Locality-aware task management for unstructured parallelism: a quantitative limit study | Richard M. Yoo {Richard M. Yoo Dblpjcxeceb}; Christopher J. Hughes {Christopher J. Hughes Dblpedxdgga}; Changkyu Kim {Changkyu Kim Dblpfgxbieg}; Yen-Kuang Chen {Yen-Kuang Chen Dblpeexeagf}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}
+Balls-into-bins with nearly optimal load distribution | Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Kamyar Khodamoradi {Kamyar Khodamoradi Dblpbdcxdjce}; Thomas Sauerwald {Thomas Sauerwald Dblpadxfgii}; Alexandre Stauffer {Alexandre Stauffer Dblpcexibeh}

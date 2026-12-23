@@ -1,0 +1,12 @@
+# One row per programme item of Filters. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://prashantpandey.github.io/workshop/
+2023	talk	Organizing committee	Prashant Pandey [organizer]#64/6001-1	https://prashantpandey.github.io/workshop/
+2023	session	Programme		https://prashantpandey.github.io/workshop/
+2023	talk	Welcome to Filters	Michael Bender#b/MichaelABender	https://prashantpandey.github.io/workshop/
+2023	talk	Binary Fuse Filters: Fast and Tiny Immutable Filters	Daniel Lemire#l/DanielLemire	https://prashantpandey.github.io/workshop/
+2023	talk	InfiniFilter: Expanding Filters to Infinity and Beyond	Niv Dayan#129/6927	https://prashantpandey.github.io/workshop/
+2023	talk	SplinterDB and Maplets	Alex Conway#177/6207	https://prashantpandey.github.io/workshop/
+2023	talk	Theory and Practice of Adaptive Filters	Sam McCauley#09/11461	https://prashantpandey.github.io/workshop/
+2023	talk	Application of Filters in Computational Biology	Rob Patro#66/8401	https://prashantpandey.github.io/workshop/
+2023	talk	High-Performance Filters for GPUs	Prashant Pandey#64/6001-1	https://prashantpandey.github.io/workshop/

@@ -1,0 +1,23 @@
+# Settings of the EMERALD atlas. It has no repository of its own: it lives in the folder emerald/ of the SPAA atlas,
+# and its page is docs/emerald/ (build: ATLAS_SUB=emerald).
+id: emerald
+short: "EMERALD"
+name: "Workshop on Distributed Computing with Emerging Hardware Technology"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SPAA_atlas
+site: https://atlas-science.github.io/SPAA_atlas/emerald/
+intro: >-
+  Every circle is a person who took part in EMERALD, the Workshop on Distributed Computing with Emerging Hardware Technology:
+  a workshop on new hardware, for example memory that keeps its content when the power is off, and on what it changes in distributed computing.
+  It met with SPAA and PODC, the symposium on distributed computing, in Nantes in 2024: both conferences were its hosts.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://emerald-workshop.github.io/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

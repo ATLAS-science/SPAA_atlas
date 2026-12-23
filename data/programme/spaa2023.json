@@ -1,0 +1,342 @@
+{
+ "year": 2023,
+ "source": "https://spaa.acm.org/wp-content/uploads/2023/06/SPAA-2023-Schedule-4.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Are Parallel Algorithms Ready for Prime Time?",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "The Connection Machine CM-5, Moore's Law, and the Future of Computational Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Structures / Scheduling",
+   "chairs": [
+    "Martin Farach-Colton {Martin Farach-Colton Dblpfxmartinfarachcolton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PIM-trie: A Skew-resistant Trie for Processing-in-Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quancurrent: A Concurrent Quantiles Sketch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Scheduler for Task-Parallel Interactive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Synchronization-Light Work Stealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced Allocations in Batches: The Tower of Two Choices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Algorithms",
+   "chairs": [
+    "Mohsen Ghaffari {Mohsen Ghaffari Dblpddxfghd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Parallel k-Center Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Massively Parallel Tree Embeddings for High Dimensional Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Massively Parallel Symmetry Breaking for Sparse Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Location-Sensitive String Problems in MPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Regular and Dyck Languages in MPC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caching / Networks",
+   "chairs": [
+    "Helen Xu {Helen Xu Dblpgaxifchyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Associativity Threshold Phenomenon in Set-Associative Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Increment - and - Freeze: Every Cache, Everywhere, All of the Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multidimensional Approximate Agreement with Asynchronous Fallback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Tight Characterization of Fast Failover Routing: Resiliency to Two Link Failures is Possible",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In-network Allreduce with Multiple Spanning Trees on PolarFly",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency",
+   "chairs": [
+    "Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Releasing Memory with Optimistic Access: A Hybrid Approach to Memory Reclamation and Allocation in Lock-Free Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transactional Composition of Nonblocking Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protecting Locks Against Unbalanced Unlock()",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying Hazard Pointers to More Concurrent Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant RMR System-wide Failure Resilient Durable Locks with Dynamic Joining",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Candidates",
+   "chairs": [
+    "Julian Shun {Julian Shun Dblpicxjihg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Almost Optimal Massively Parallel Algorithms for k-Center Clustering and Diversity Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly Optimal Parallel Algorithms for Longest Increasing Subsequence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably-Efficient and Internally-Deterministic Parallel Union-Find",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly Work-Efficient Parallel DFS in Undirected Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements",
+   "chairs": [
+    "Yan Gu {Yan Gu Dblpgbxcacjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: On Solving Recoverable Mutual Exclusion Under System-Wide Failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A Parallel Architecture for Dynamic Approximate Membership",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Accelerate CNN Inference with Zoning Graph at Dynamic Granularity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Optimized GPU-accelerated Feature Extraction for ORB-SLAM Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Is the Problem-Based Benchmark Suite Fearless with Rust?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Dynamic Vector Bin Packing for Online Resource Allocation in the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Streaming Balanced Clustering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms",
+   "chairs": [
+    "Rezaul Chowdhury {Rezaul Chowdhury Dblpafxddba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Simple and Efficient Parallel Laplacian Solver",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Longest Increasing Subsequence and van Emde Boas Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Performance and Flexible Parallel Algorithms for Semisort and Related Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Parallel Sorting with Comparison Errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quadratic Speedups in Parallel Sampling from Determinantal Distributions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Linear Algebra / Graph Partitioning",
+   "chairs": [
+    "Yihan Sun {Yihan Sun Dblpbeaxjfda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multiplying 2 × 2 Sub-Blocks Using 4 Multiplications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Memory-Independent Communication Bounds for SYRK",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polylog-Competitive Algorithms for Dynamic Balanced Graph Partitioning for Ring Demands",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitioning Hypergraphs is Hard: Models, Inapproximability, and Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Communication Optimal Sparse LU Factorization for Planar Matrices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Algorithms II",
+   "chairs": [
+    "David Tench {David Tench Dblpbgcxiidj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Massively Parallel Connectivity in Optimal Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Dynamic Programming in Trees in the MPC Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coloring Fast with Broadcasts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Round and Sample-Size Complexity for Partitioning in Parallel Sorting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Multi-writer Multi-reader Atomic Register with Optimistically Fast Read and Write",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: List Defective Colorings: Distributed Algorithms and Applications",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfxmartinfarachcolton": "f/MartinFarachColton",
+  "Dblpddxfghd": "33/5673",
+  "Dblpgaxifchyb": "60/8527-1",
+  "Dblpbehxdedj": "147/3439",
+  "Dblpicxjihg": "82/9876",
+  "Dblpgbxcacjyb": "61/2029-1",
+  "Dblpafxddba": "05/3310",
+  "Dblpbeaxjfda": "140/9530",
+  "Dblpbgcxiidj": "162/8839"
+ }
+}

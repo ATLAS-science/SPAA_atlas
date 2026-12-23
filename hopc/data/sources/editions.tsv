@@ -1,0 +1,5 @@
+# One row per edition of HOPC. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2023	1	spaa	June 16, 2023	Orlando, FL, USA	https://ucrparlay.github.io/hopc23/program/
+2	2024	2	spaa	June 17, 2024	Nantes, France	https://ucrparlay.github.io/hopc24/program/
+3	2025	3	spaa	July 28, 2025	Portland, OR, USA	https://sites.gatech.edu/hopc25/accepted-papers/

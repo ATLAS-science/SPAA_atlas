@@ -1,0 +1,41 @@
+# SPAA 1994
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+An Optimal Randomized Logarithmic Time Connectivity algorithm for the EREW PRAM (Extended Abstract) | Shay Halperin {Shay Halperin Dblpejxggid}; Uri Zwick {Uri Zwick Dblpzxurizwick}
+A Comparison of Parallel Algorithms for Connected Components | John Greiner {John Greiner Dblpgxjohngreiner}
+Improved Bounds for Routing and Sorting on Multi-Dimensional Meshes | Torsten Suel {Torsten Suel Dblpsxtorstensuel}
+2d-Bubblesorting in Average time O(N lg N) | Doug Ierardi {Doug Ierardi Dblpjdxdci}
+Parallel Sorting by Over Partitioning | Hui Li {Hui Li Dblpggxddih}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+Efficient Compilation of High-Level Data Parallel Algorithms | Dan Suciu {Dan Suciu Dblpsxdansuciu}; Val Tannen {Val Tannen Dblptxvaltannen}
+SIMD Instruction Cache | Todd E. Rockoff {Todd E. Rockoff Dblpiixdddg}
+Improved Parity-Declustered Layouts for Disk Arrays | Eric J. Schwabe {Eric J. Schwabe Dblpbaxdecg}; Ian M. Sutherland {Ian M. Sutherland Dblpicxfejf}
+Scheduling Trees using FIFO Queues: A Control-Memory Tradeoff | Sandeep N. Bhatt {Sandeep N. Bhatt Dblpfdxebhb}; Fan R. K. Chung {Fan R. K. Chung Dblpcxfrkchung}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+Studying Overheads in Massively Parallel MIN/MAX-Tree Evaluation | Rainer Feldmann {Rainer Feldmann Dblpbjxdfgi}; Peter Mysliwietz {Peter Mysliwietz Dblpihxfchf}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}
+List Ranking and List Scan on the Cray C-90 | Margaret Reid-Miller {Margaret Reid-Miller Dblpcfxjgb}
+Dynamic Parallel Tree Contraction (Extended Abstract) | John H. Reif {John H. Reif Dblprxjohnhreif}; Stephen R. Tate {Stephen R. Tate Dblptxstephenrtate}
+Experiences with Parallel N-Body Simulation | Pangfeng Liu {Pangfeng Liu Dblpahxfhbc}; Sandeep N. Bhatt {Sandeep N. Bhatt Dblpfdxebhb}
+Bandwidth-Based Lower Bounds on Slowdown for Efficient Emulations of Fixed-Connection Networks | Clyde P. Kruskal {Clyde P. Kruskal Dblpkxclydepkruskal}; Kevin J. Rappoport {Kevin J. Rappoport Dblpgfxbfjg}
+AT2 Bounds for a Class of VLSI Problems and String Matching | Micah Adler {Micah Adler Dblpaxmicahadler}; John W. Byers {John W. Byers Dblpbxjohnwbyers}
+An W(log log n) Lower Bound for Routing in Optical Networks | Leslie Ann Goldberg {Leslie Ann Goldberg Dblpghxjeb}; Mark Jerrum {Mark Jerrum Dblpjxmarkjerrum}; Philip D. MacKenzie {Philip D. MacKenzie Dblpeixegbg}
+Programming DEC-Alpha Based Multiprocessors the Easy Way (Extended Abstract) | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Roy Friedman {Roy Friedman Dblpfxroyfriedman}
+Diffracting Trees (Preliminary Version) | Nir Shavit {Nir Shavit Dblpsxnirshavit}; Asaph Zemach {Asaph Zemach Dblpjdxbffb}
+On Testing Cache-Coherent Shared Memories | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Ephraim Korach {Ephraim Korach Dblpdixbbcb}
+Modeling Communication in Parallel Algorithms: A Fruitful Interaction Between Theory and Systems? | Jaswinder Pal Singh {Jaswinder Pal Singh Dblpsxjaswinderpalsingh}; Edward Rothberg {Edward Rothberg Dblpicxfggd}; Anoop Gupta {Anoop Gupta Dblpgxanoopgupta}
+Scheduling Parallelizable Tasks to Minimize Average Response Time | John Turek {John Turek Dblphixbihf}; Walter Ludwig {Walter Ludwig Dblpgjxdiah}; Joel L. Wolf {Joel L. Wolf Dblpdcxddid}; Lisa Fleischer {Lisa Fleischer Dblpcaxcjjh}; Prasoon Tiwari {Prasoon Tiwari Dblpgbxfehg}; Jason Glasgow {Jason Glasgow Dblpbbxdbcg}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Job Scheduling in Rings | Perry Fizzano {Perry Fizzano Dblpbhxcagb}; David R. Karger {David R. Karger Dblpkxdavidrkarger}; Clifford Stein {Clifford Stein Dblpsxcliffordstein}; Joel Wein {Joel Wein Dblpwxjoelwein}
+An Analysis of Diffusive Load-Balancing | Raghu Subramanian {Raghu Subramanian Dblpbcxijj}; Isaac D. Scherson {Isaac D. Scherson Dblpsxisaacdscherson}
+Dynamic Load Balancing in Parallel and Distributed Networks by Random Matchings (Extended Abstract) | Bhaskar Ghosh {Bhaskar Ghosh Dblpcjxdeed}; S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}
+Efficient Low-Contention Parallel Algorithms | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Yossi Matias {Yossi Matias Dblpmxyossimatias}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Constructive Deterministic PRAM Simulation on a Mesh-Connected Computer | Andrea Pietracaprina {Andrea Pietracaprina Dblpjfxdbhi}; Geppino Pucci {Geppino Pucci Dblppxgeppinopucci}; Jop F. Sibeyn {Jop F. Sibeyn Dblpsxjopfsibeyn}
+An Optical Simulation of Shared Memory | Leslie Ann Goldberg {Leslie Ann Goldberg Dblpghxjeb}; Yossi Matias {Yossi Matias Dblpmxyossimatias}; Satish Rao {Satish Rao Dblprxsrao}
+Construction of the Mesh and the Torus Tolerating a Large Number of Faults | Hisao Tamaki {Hisao Tamaki Dblpcjxefie}
+O(log² n) Time Efficient Parallel Factorization of Dense, Sparse Separable, and Banded Matrices | John H. Reif {John H. Reif Dblprxjohnhreif}
+How Much Can We Speedup Gaussian Elimination with Pivoting? | Mauro Leoncini {Mauro Leoncini Dblpiexghbg}
+Efficient Algorithms for All-to-All Communications in Multi-Port Message-Passing Systems | Jehoshua Bruck {Jehoshua Bruck Dblpbxjehoshuabruck}; Ching-Tien Ho {Ching-Tien Ho Dblphxchingtienho}; Shlomo Kipnis {Shlomo Kipnis Dblpbexbchi}; Derrick Weathersby {Derrick Weathersby Dblpibxgief}
+An Architecture for Optimal All-to-All Personalized Communication | Susan Hinrichs {Susan Hinrichs Dblpabxfhbg}; Corey Kosak {Corey Kosak Dblpbdxghij}; David R. O'Hallaron {David R. O'Hallaron Dblpcjxbgga}; Thomas Stricker {Thomas Stricker Dblphcxcifj}; Riichiro Take {Riichiro Take Dblpegxbdib}
+Communication Efficient Matrix Multiplication on Hypercubes | Himanshu Gupta {Himanshu Gupta Dblpddaxahga}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+A Model for Multi-Grained Parallelism (Extended Abstract) | John E. Savage {John E. Savage Dblpsxjohnesavage}
+Increasing Network Bandwidth on Meshes | Jerry Stamatopoulos {Jerry Stamatopoulos Dblpcfxdfjc}; Jon A. Solworth {Jon A. Solworth Dblpsxjonasolworth}
+Bounds on the Greedy Routing Algorithm for Array Networks | Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}
+Minimal Adaptive Routing on the Mesh with Bounded Queue Size | Donald D. Chinn {Donald D. Chinn Dblpbaxdbaf}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Martin Tompa {Martin Tompa Dblptxmartintompa}
+Segment Router: A Novel Router Design for Parallel Computers | Smaragda Konstantinidou {Smaragda Konstantinidou Dblpcbxficg}

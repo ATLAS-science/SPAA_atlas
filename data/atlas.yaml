@@ -1,0 +1,30 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: spaa                      # short id, lower case; ids of papers start with it ("spaa2025:004")
+short: "SPAA"
+name: ACM Symposium on Parallelism in Algorithms and Architectures
+edition_word: symposium       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/SPAA_atlas
+site: https://atlas-science.github.io/SPAA_atlas/
+intro: >-
+  Every circle is a person who took part in SPAA, the ACM symposium on parallelism.
+  Its question is simple: how can many processors work on one task at the same time, and how much faster does it get?
+  For example, one person sorts a pack of cards alone, but four people can each sort a quarter and then merge the four
+  piles. SPAA studies both sides of this: the methods (algorithms) and the machines (architectures) that carry them out.
+  The meetings started in 1989 as the Symposium on Parallel Algorithms and Architectures; the name changed a little in 2003,
+  the short name SPAA did not. In 1998, 2005, 2009, 2013, 2017, 2024 and 2026 SPAA was held side by side with PODC,
+  the symposium on distributed computing, but each of the two had its own programme and its own book of papers.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at SPAA, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the sessions of 1989-2000, 2010 and 2011; the session chairs of those years and of
+  2002-2007, 2012, 2014, 2016, 2020 and 2025.
+talks_note: >-
+  Posters, keynotes, invited talks, tutorials, panels and session chairs are shown with a label and counted apart
+  from the papers; choose what to see in the list “Show”. A brief announcement (a short paper of two or three pages)
+  is counted as a paper, because it is reviewed, printed and presented like one.

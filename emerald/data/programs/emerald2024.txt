@@ -1,0 +1,23 @@
+# EMERALD 2024 (1st EMERALD), held with SPAA 2024
+# source: https://emerald-workshop.github.io/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Iris Bahar {Iris Bahar Dblpgixdici} [organizer]; João Barreto {João Barreto Dblpbxjoaopbarretoc} [organizer]; Panagiota Fatourou {Panagiota Fatourou Dblpeexgb} [organizer]; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy} [organizer]; Erez Petrank {Erez Petrank Dblpcjxdcih} [organizer]
+@session Programme | 
+@talk How Persistent Memory Changed Distributed Computing Theory | Wojciech Golab {Wojciech Golab Dblpbfxfegh}
+@talk The Persistence Bug: Dead or Alive? | Erez Petrank {Erez Petrank Dblpcjxdcih}
+@talk Highly-Efficient Persistent Data Structures: The performance principles that govern their design | Panagiota Fatourou {Panagiota Fatourou Dblpeexgb}
+@talk The Power of Software Combining in Persistence | Eleni Kanellou {Eleni Kanellou Dblpbbixacih}
+@talk When is Recoverable Consensus harder than consensus? | Eric Ruppert {Eric Ruppert Dblpfcxeggf}
+@talk Synchronization using RDMA: High Performance, Programmability, and Scalability | Roberto Palmieri {Roberto Palmieri Dblpajxhjfa}
+@talk LOCO: Building Applications in Network Memory with Cross-Node Objects | George Hodgkins {George Hodgkins Dblpdfbxfjdf}
+@talk Hardware-Accelerated, Fine-Grain BSP | James R. Larus {James R. Larus Dblplxjamesrlarus}
+@talk Neuro-Inspired Edge AI Architectures for Distributed Federated Learning | Denisa-Andreea Constantinescu {Denisa-Andreea Constantinescu Dblpcedxedjf}
+@talk The Effects of Fast I/O on Concurrent Computing | Naama Ben-David {Naama Ben-David Dblpbgfxahgf}
+@talk Who moved my cheese? How storage systems deal with changes in their media | Gala Yadgar {Gala Yadgar Dblpcfxgeg}
+@talk Mangosteen: Fast Transparent Durability for Linearizable Applications using NVM | Gregory Chockler {Gregory Chockler Dblpcxgregorychockler}
+@talk Persistent hardware transactions can scale | João Barreto {João Barreto Dblpbxjoaopbarretoc}
+@talk Rethinking Secure NVM in the Age of CXL | Samuel Thomas {Samuel Thomas Dblpcgixhfab}
+@talk Processing-in-Memory: Theory and Practice | Phillip Gibbons {Phillip Gibbons Dblpgxphillipbgibbons}
+@talk Transactional Memory for Processing-In-Memory Systems: a Software-based Implementation for the UPMEM platform | Paolo Romano {Paolo Romano Dblprxpaoloromanoa}

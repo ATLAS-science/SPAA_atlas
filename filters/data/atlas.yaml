@@ -1,0 +1,23 @@
+# Settings of the Filters atlas. It has no repository of its own: it lives in the folder filters/ of the SPAA atlas,
+# and its page is docs/filters/ (build: ATLAS_SUB=filters).
+id: filters
+short: "Filters"
+name: "Workshop on Filters: From Bloom to Quotient and Everything in Between"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SPAA_atlas
+site: https://atlas-science.github.io/SPAA_atlas/filters/
+intro: >-
+  Every circle is a person who took part in Filters, the Workshop on Filters: From Bloom to Quotient and Everything in Between:
+  a workshop on filters: tiny tables that answer "have I seen this before?" very fast and take little memory, with a rare wrong "yes".
+  It met with SPAA 2023.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://prashantpandey.github.io/workshop/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

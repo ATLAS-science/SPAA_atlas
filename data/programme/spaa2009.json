@@ -1,0 +1,377 @@
+{
+ "year": 2009,
+ "source": "https://www.cs.jhu.edu/~spaa/2009/SPAA09-schedule.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Memory models: a case for rethinking parallel languages and hardware",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Emerging challenges and opportunities in parallel computing: the cretaceous redux?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industrial Applications of Algorithms (invited session)",
+   "chairs": [
+    "Marcos Aguilera {Marcos K. Aguilera Dblpbaxffd}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The life and times of a zookeeper",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Cassandra: a structured storage system on a P2P network",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Pregel: a system for large-scale graph processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multiprocessor Scheduling",
+   "chairs": [
+    "Cynthia Phillips {Cynthia A. Phillips Dblpbixbiah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Speed scaling of processes with arbitrary speedup curves on a multiprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The bell is ringing in speed-scaled multiprocessor scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mapping filtering streaming applications with communication costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling to minimize staleness and stretch in real-time data warehouses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements I",
+   "chairs": [
+    "Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: parameterized maximum and average degree approximation in topic-based publish-subscribe overlay network design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: selfishness in transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "At-most-once semantics in asynchronous shared memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional Memory I",
+   "chairs": [
+    "Victor Luchangco {Victor Luchangco Dblpdbxdbac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards transactional memory semantics for C++",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On avoiding spare aborts in transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inherent limitations on disjoint-access parallel implementations of transactional memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrency Mechanisms",
+   "chairs": [
+    "Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducers and other Cilk++ hyperobjects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond nested parallelism: tight bounds on work-stealing overheads for parallel futures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable reader-writer locks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The weakest failure detector for wait-free dining under eventual weak exclusion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements: Performance of Parallel Algorithms",
+   "chairs": [
+    "Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: low depth cache-oblivious sorting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: a lower bound for depth-restricted work stealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: TeraByte TokuSampleSort sorts 1TB in 197s",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Labeling/Coloring",
+   "chairs": [
+    "Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Weak graph colorings: distributed algorithms and applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On randomized representations of graphs using short labels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Routing without ordering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the complexity of the regenerator placement problem in optical networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements: Algorithms Meets Hardware",
+   "chairs": [
+    "Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: performance potential of an easy-to-program PRAM-on-chip prototype versus state-of-the-art processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: the impact of classical electronics constraints on a solid-state logical qubit memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Organization and Design",
+   "chairs": [
+    "Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding similar users in social networks: extended abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A randomized, o(log w)-depth 2 smoothing network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Field-split parallel architecture for high performance multi-match packet classification using FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed algorithms for QoS load balancing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional Memory II",
+   "chairs": [
+    "Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NZTM: nonblocking zero-indirection transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing transactions for captured memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A lightweight in-place implementation for software thread-level speculation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High-Performance Parallel Computation",
+   "chairs": [
+    "Vitus Leung {Vitus J. Leung Dblphhxgfje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel sparse matrix-vector and matrix-transpose-vector multiplication using compressed sparse blocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication-optimal parallel and sequential Cholesky decomposition: extended abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic external hashing: the limit of buffering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Local Distributed Computation",
+   "chairs": [
+    "Victor Luchangco {Victor Luchangco Dblpdbxdbac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An optimal local approximation algorithm for max-min linear programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gradient clock synchronization in dynamic networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault Tolerance and Reliability",
+   "chairs": [
+    "Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Remote storage with byzantine servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locally scalable randomized consensus for synchronous crash failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A DoS-resilient information system for dynamic data management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classifying peer-to-peer network coding schemes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling and Resource Management",
+   "chairs": [
+    "Vitus Leung {Vitus J. Leung Dblphhxgfje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Buffer management for colored packets with deadlines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive buffer management for multi-queue switches in qos networks using packet buffering algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for time-constrained scheduling on line networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power-aware online file allocation in mobile ad hoc networks: [extended abstract]",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxffd": "10/553",
+  "Dblpbixbiah": "18/1807",
+  "Dblppxkirkpruhs": "p/KirkPruhs",
+  "Dblpdbxdbac": "31/3102",
+  "Dblpdhxcigi": "37/2868",
+  "Dblpibxgfcb": "81/6521",
+  "Dblpsxchristianscheideler": "s/ChristianScheideler",
+  "Dblphhxgfje": "77/6594",
+  "Dblpcgxfecg": "26/5426"
+ }
+}

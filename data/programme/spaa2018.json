@@ -1,0 +1,374 @@
+{
+ "year": 2018,
+ "source": "https://spaa.acm.org/2018/SPAA-Program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Resurgence of Software Performance Engineering",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Massive-scale Streaming Analytics: Models, Parallelism, & Real-world Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphs",
+   "chairs": [
+    "Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Minimum Cuts in Near-linear Work and Low Depth",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wireless Expanders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trees for Vertex Cuts, Hypergraph Cuts and Minimum Hypergraph Bisection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Representations of Sparse Distributed Networks: A Locality-Sensitive Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Greedy and Local Ratio Algorithms in the MapReduce Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Matrix and matrix-based algorithms",
+   "chairs": [
+    "Oded Schwartz {Oded Schwartz Dblpbixgeej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A 3D Parallel Algorithm for QR Decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant-Depth and Subcubic-Size Threshold Circuits for Matrix Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrated Model, Batch, and Domain Parallelism in Training Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief announcements I",
+   "chairs": [
+    "Oded Schwartz {Oded Schwartz Dblpbixgeej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: On Approximating PageRank Locally with Sublinear Query Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Coloring-based Task Mapping for Dragonfly Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Parallel Transitive Closure Within 3D Crosspoint Memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrent data structures",
+   "chairs": [
+    "Aydın Buluç {Aydin Buluç Dblpiaxbffc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BQ: A Lock-Free Queue with Batching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Wait-free Resizable Hash Table",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lock-free Contention Adapting Search Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributionally Linearizable Data Structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed algorithms",
+   "chairs": [
+    "Seth Gilbert {Seth Gilbert Dblpiexdgab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Domination on Graph Classes of Bounded Expansion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Possibilities and Impossibilities for Distributed Subgraph Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Complexity Theory for the Congested Clique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breaking the $ilde$Omega($sqrt{n})$ Barrier: Fast Consensus under a Late Adversary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intense Competition can Drive Selfish Explorers to Optimize Coverage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caching",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Red-Blue Pebble Game: Complexity of Computing the Trade-Off between Cache Size and Memory Transfers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Generalized Caching with Varying Weights and Costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-Adaptive Exploration: Experimental Results and Scan-Hiding for Adaptivity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief announcements II",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Distributed Symmetry-Breaking with Improved Vertex-Averaged Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Hardware Transactional Persistent Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Competitive Routing in Hybrid Communication Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Non-volatile memories",
+   "chairs": [
+    "Tao B. Schardl {Tao B. Schardl Dblpddxibjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Write-Efficient Algorithms and Data Structures for Computational Geometry",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Parallel Persistent Memory Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Inherent Cost of Remembering Consistently",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Romulus: Efficient Algorithms for Persistent Transactional Memory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling and load balancing",
+   "chairs": [
+    "Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Unified Rounding Algorithm For Unrelated Machines Scheduling Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Non-preemptive Scheduling on Unrelated Machines with Rejections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Price of Bounded Preemption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate Traffic Splitting on Commodity Switches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel data structures",
+   "chairs": [
+    "Julian Shun {Julian Shun Dblpicxjihg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Working-Set Search Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Worst-Case Deterministic Parallel Dynamic Minimum Spanning Forest",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief announcements III",
+   "chairs": [
+    "Julian Shun {Julian Shun Dblpicxjihg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Approximation Algorithms for Preemptive Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A Greedy 2 Approximation for the Active Time Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Open Cilk",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Stamp-it, a more Thread-efficient, Concurrent Memory Reclamation Scheme in the C++ Memory Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Communication in Systems of Home Based Mobile Agents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online algorithms",
+   "chairs": [
+    "Michael Bender {Michael A. Bender Dblpbxmichaelabender}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Algorithms for Right-Sizing Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Facility Location with Mobile Facilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Transactional Conflict Problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph and mesh computations",
+   "chairs": [
+    "Michael Bender {Michael A. Bender Dblpbxmichaelabender}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Theoretically Efficient Parallel Graph Algorithms Can Be Fast and Scalable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Distributed Complexity of Large-Scale Graph Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Laika: Efficient In-Place Scheduling for 3D Mesh Graph Computations",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdfxjgc": "35/962",
+  "Dblpbixgeej": "18/6449",
+  "Dblpiaxbffc": "80/1552",
+  "Dblpiexdgab": "84/3601",
+  "Dblpajxfbbd": "09/5113",
+  "Dblpddxibjj": "33/8199",
+  "Dblpdhxcigi": "37/2868",
+  "Dblpicxjihg": "82/9876",
+  "Dblpbxmichaelabender": "b/MichaelABender"
+ }
+}

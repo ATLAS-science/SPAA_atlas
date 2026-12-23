@@ -1,0 +1,58 @@
+# SPAA 2015
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2015/SPAA15-Program.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 44 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Myths and Misconceptions about Threads | Hans-Juergen Boehm {Hans-Juergen Boehm Dblpedxcddj}
+@keynote The Revolution in Graph Theoretic Optimization Problems | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+@session Sorting | Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}
+Sorting with Asymmetric Read and Write Costs | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Julian Shun {Julian Shun Dblpicxjihg}
+Practical Massively Parallel Sorting | Michael Axtmann {Michael Axtmann Dblpbfdxcadb}; Timo Bingmann {Timo Bingmann Dblpbcjxgfeg}; Peter Sanders {Peter Sanders Dblpsxpetersanders}; Christian Schulz {Christian Schulz Dblpbaxbdiiyd}
+A Top-Down Parallel Semisort | Yan Gu {Yan Gu Dblpgbxcacjyb}; Julian Shun {Julian Shun Dblpicxjihg}; Yihan Sun {Yihan Sun Dblpbeaxjfda}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}
+@session Caching | Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}
+Matrix Multiplication I/O-Complexity by Path Routing | Jacob Scott {Jacob Scott Dblpibxghag}; Olga Holtz {Olga Holtz Dblpdfxcfeh}; Oded Schwartz {Oded Schwartz Dblpbixgeej}
+Online Caching with Convex Costs: Extended Abstract | Ishai Menache {Ishai Menache Dblpgfxfcia}; Mohit Singh {Mohit Singh Dblpcbxgabi}
+@session Brief Announcements | Seth Gilbert {Seth Gilbert Dblpiexdgab}
+Brief Announcement: New Streaming Algorithms for Parameterized Maximal Matching & Beyond | Rajesh Hemant Chitnis {Rajesh Hemant Chitnis Dblpaaxjjcd}; Graham Cormode {Graham Cormode Dblpcxgrahamcormode}; Hossein Esfandiari {Hossein Esfandiari Dblpbegxhheg}; MohammadTaghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Morteza Monemizadeh {Morteza Monemizadeh Dblpbbxedcc}
+Brief Announcement: Local Computation Algorithms for Graphs of Non-Constant Degrees | Reut Levi {Reut Levi Dblpfgxihch}; Ronitt Rubinfeld {Ronitt Rubinfeld Dblprxronittrubinfeld}; Anak Yodpinyanee {Anak Yodpinyanee Dblpbfjxbihi}
+Brief Announcement: Efficient Approximation Algorithms for Computing k Disjoint Restricted Shortest Paths | Longkun Guo {Longkun Guo Dblpjfxjgih}; Kewen Liao {Kewen Liao Dblpaexichi}; Hong Shen {Hong Shen Dblphexdcehyb}; Peng Li {Peng Li Dblpidxgdfd}
+Brief Announcement: Fast and Better Distributed MapReduce Algorithms for k-Center Clustering | Sungjin Im {Sungjin Im Dblpbixhbbg}; Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}
+Brief Announcement: Fair Adaptive Parallelism for Concurrent Transactional Memory Applications | Amin Mohtasham {Amin Mohtasham Dblpgbxihdf}; João Pedro Barreto {João Pedro Barreto Dblpbxjoaopbarretoc}
+Brief Announcement: Managing Resource Limitation of Best-Effort HTM | Mohamed Mohamedin {Mohamed Mohamedin Dblpbcjxjdjg}; Roberto Palmieri {Roberto Palmieri Dblpajxhjfa}; Ahmed Hassan {Ahmed Hassan Dblphgxdjhyg}; Binoy Ravindran {Binoy Ravindran Dblpgbxcjif}
+Brief Announcement: On Scheduling Best-Effort HTM Transactions | Mohamed Mohamedin {Mohamed Mohamedin Dblpbcjxjdjg}; Roberto Palmieri {Roberto Palmieri Dblpajxhjfa}; Binoy Ravindran {Binoy Ravindran Dblpgbxcjif}
+Brief Announcement: Towards a Universal Approach for the Finite Departure Problem in Overlay Networks | Andreas Koutsopoulos {Andreas Koutsopoulos Dblpijxibdi}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Thim Strothmann {Thim Strothmann Dblpbehxddfi}
+Brief Announcement: MultiQueues: Simple Relaxed Concurrent Priority Queues | Hamza Rihani {Hamza Rihani Dblpbfexgfji}; Peter Sanders {Peter Sanders Dblpsxpetersanders}; Roman Dementiev {Roman Dementiev Dblpdxromandementiev}
+Brief Announcement: A Compiler-Runtime Application Binary Interface for Pipe-While Loops | Jim Sukha {Jim Sukha Dblpegxgeia}
+Brief Announcement: Hypergraph Partitioning for Parallel Sparse Matrix-Matrix Multiplication | Grey Ballard {Grey Ballard Dblpjfxdahf}; Alex Druinsky {Alex Druinsky Dblpagxbadie}; Nicholas Knight {Nicholas Knight Dblpdbxbajfg}; Oded Schwartz {Oded Schwartz Dblpbixgeej}
+@session Tools | Michael Spear {Michael F. Spear Dblpghxgdef}
+The Cilkprof Scalability Profiler | Tao B. Schardl {Tao B. Schardl Dblpddxibjj}; Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}; I-Ting Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}; William M. Leiserson {William M. Leiserson Dblpjfxibji}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+Race Detection in Two Dimensions | Dimitar Dimitrov {Dimitar Dimitrov Dblpeexegifyc}; Martin T. Vechev {Martin T. Vechev Dblpjdxcbij}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}
+Efficiently Detecting Races in Cilk Programs That Use Reducer Hyperobjects | I-Ting Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}; Tao B. Schardl {Tao B. Schardl Dblpddxibjj}
+ThreadScan: Automatic and Scalable Memory Reclamation | Dan Alistarh {Dan Alistarh Dblpdgxdcfb}; William M. Leiserson {William M. Leiserson Dblpjfxibji}; Alexander Matveev {Alexander Matveev Dblpbbjxgdab}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+@session Scheduling | Tao B. Schardl {Tao B. Schardl Dblpddxibjj}
+Speed Scaling in the Non-clairvoyant Model | Yossi Azar {Yossi Azar Dblpaxyazar}; Nikhil R. Devanur {Nikhil R. Devanur Dblpeixdejd}; Zhiyi Huang {Zhiyi Huang Dblpbdxgccfyc}; Debmalya Panigrahi {Debmalya Panigrahi Dblpibxgfeh}
+Cost-Oblivious Reallocation for Scheduling and Planning | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Martin Farach-Colton {Martin Farach-Colton Dblpfxmartinfarachcolton}; Sándor P. Fekete {Sándor P. Fekete Dblpfxsandorpfekete}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Seth Gilbert {Seth Gilbert Dblpiexdgab}
+Temporal Fairness of Round Robin: Competitive Analysis for Lk-norms of Flow Time | Sungjin Im {Sungjin Im Dblpbixhbbg}; Janardhan Kulkarni {Janardhan Kulkarni Dblpfexbjhi}; Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}
+Scheduling Non-Unit Jobs to Minimize Calibrations | Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Brendan Sheridan {Brendan Sheridan Dblpbebxafga}
+Scheduling in Bandwidth Constrained Tree Networks | Sungjin Im {Sungjin Im Dblpbixhbbg}; Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}
+@session Graph Algorithms | Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}
+Space and Time Efficient Parallel Graph Decomposition, Clustering, and Diameter Approximation | Matteo Ceccarello {Matteo Ceccarello Dblpbcexaabj}; Andrea Pietracaprina {Andrea Pietracaprina Dblpjfxdbhi}; Geppino Pucci {Geppino Pucci Dblppxgeppinopucci}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Improved Parallel Algorithms for Spanners and Hopsets | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Richard Peng {Richard Peng Dblpegxhjjh}; Adrian Vladu {Adrian Vladu Dblpeixjafg}; Shen Chen Xu {Shen Chen Xu Dblpicxjijb}
+Access to Data and Number of Iterations: Dual Primal Algorithms for Maximum Matching under Resource Constraints | Kook Jin Ahn {Kook Jin Ahn Dblpdfxejdj}; Sudipto Guha {Sudipto Guha Dblpgxsudiptoguha}
+Branch-Avoiding Graph Algorithms | Oded Green {Oded Green Dblpbbgxaiac}; Marat Dukhan {Marat Dukhan Dblpbcbxcech}; Richard W. Vuduc {Richard W. Vuduc Dblpvxrvuduc}
+@session Transactional Memory and Concurrent Data Structures | Jim Sukha {Jim Sukha Dblpegxgeia}
+Seer: Probabilistic Scheduling for Hardware Transactional Memory | Nuno Diegues {Nuno Diegues Dblpbbhxdgdi}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}; Stoyan Garbatov {Stoyan Garbatov Dblpgjxjiha}
+Conflict Reduction in Hardware Transactions Using Advisory Locks | Lingxiang Xiang {Lingxiang Xiang Dblpggxfcgg}; Michael L. Scott {Michael L. Scott Dblpsxmichaellscott}
+Transactional Acceleration of Concurrent Data Structures | Yujie Liu {Yujie Liu Dblpgaxhaagyd}; Tingzhe Zhou {Tingzhe Zhou Dblpbgdxhafe}; Michael F. Spear {Michael F. Spear Dblpghxgdef}
+Efficient Memory Management for Lock-Free Data Structures with Optimistic Access | Nachshon Cohen {Nachshon Cohen Dblphbxjijd}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+@session Networks, Routing and Communication | Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}
+Fault Tolerant BFS Structures: A Reinforcement-Backup Tradeoff | Merav Parter {Merav Parter Dblpbgxjdgf}; David Peleg {David Peleg Dblppxdavidpeleg}
+Distributed Backup Placement in Networks | Magnús M. Halldórsson {Magnús M. Halldórsson Dblphxmmhalldorsson}; Sven Köhler {Sven Köhler Dblpefxdcjyb}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}; Dror Rawitz {Dror Rawitz Dblpebxbfjh}
+Better Deterministic Online Packet Routing on Grids | Guy Even {Guy Even Dblpefxbhja}; Moti Medina {Moti Medina Dblpjgxhgbb}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}
+Minimizing the Total Weighted Completion Time of Coflows in Datacenter Networks | Zhen Qiu {Zhen Qiu Dblpbfxchh}; Cliff Stein {Clifford Stein Dblpsxcliffordstein}; Yuan Zhong {Yuan Zhong Dblpcaxiaaayb}
+Electing a Leader in Wireless Networks Quickly Despite Jamming | Marek Klonowski {Marek Klonowski Dblpbixbcdj}; Dominik Pajak {Dominik Pajak Dblpfixbagag}
+@session Parallel and Distributed Algorithms | Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}
+Communication-Efficient Computation on Distributed Noisy Datasets | Qin Zhang {Qin Zhang Dblpefxehyb}
+Parallel Computation of Persistent Homology using the Blowup Complex | Ryan Lewis {Ryan Lewis Dblpbgdxhafh}; Dmitriy Morozov {Dmitriy Morozov Dblpiaxffha}
+Self-Stabilizing Repeated Balls-into-Bins | Luca Becchetti {Luca Becchetti Dblpbxlucabecchetti}; Andrea Clementi {Andrea Clementi Dblpiexebdj}; Emanuele Natale {Emanuele Natale Dblpbcgxfccd}; Francesco Pasquale {Francesco Pasquale Dblphjxide}; Gustavo Posta {Gustavo Posta Dblpbfhxicdf}
+Randomized Local Network Computing | Laurent Feuilloley {Laurent Feuilloley Dblpbdfxgcbg}; Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}

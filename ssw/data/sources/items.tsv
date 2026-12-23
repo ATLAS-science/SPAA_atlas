@@ -1,0 +1,17 @@
+# One row per programme item of Student Spotlight. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Organizing committee	Naama Ben-David [organizer]#165/0765;Hanna Komlós [organizer]#315/4990	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	session	Programme		https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Distributed Computability with Automata Theory	Yannis Coutouly#344/5978	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Compress or Random: Bipartite Matching is in Catalytic Logspace, and more	Aryan Agarwala#395/6483	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Distributed MIS Algorithms for Rational Agents using Games	Nithin Salevemula#423/7947	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing	Xinjian Jiang#	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Synchronization in Anonymous Networks Under Arbitrary Dynamics	Anya Chaturvedi#264/9733	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Consensus Time in 3-Majority and 2-Choices Is Determined by the Maximum Initial Opinion Density	Niccolò D'Archivio#369/4722	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Safe Diameter-Free Consensus in Granular Synchrony	Hadar Matlaw#	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	TEE is not a Healer, TEE-Rex is	Sadegh Keshavarzi#380/6639	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	History-Independent Concurrent Hash Tables	Noa Schiller#281/8272	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Workload Informed Concurrent Priority Queue Design	Olivia Grimes#352/4509	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Flexible Lock-Free Locks	Yael Zak#	https://icalppodcspaa2026.cs.rhul.ac.uk/program/
+2026	talk	Machine Verification of Concurrent Fast Arrays	Evan Lucca#439/4471	https://icalppodcspaa2026.cs.rhul.ac.uk/program/

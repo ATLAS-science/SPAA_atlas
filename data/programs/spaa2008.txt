@@ -1,0 +1,77 @@
+# SPAA 2008
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2008/SPAA-Program.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 53 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Towards pervasive parallelism | Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+@keynote Where is your dog's belly button? | Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+@keynote Keynote talk | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+@keynote Keynote talk (second) | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}
+@keynote Cilk++ | Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+@keynote Parallel Computing at Microsoft | Burton Smith {Burton Smith Dblpgexeiaf}
+@session Special Track Multicore Systems | Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Utilizing shared data in chip multiprocessors with the nahalal architecture | Zvika Guz {Zvika Guz Dblpeixejgf}; Idit Keidar {Idit Keidar Dblpkxiditkeidar}; Avinoam Kolodny {Avinoam Kolodny Dblpkxavinoamkolodny}; Uri C. Weiser {Uri C. Weiser Dblpdfxbced}
+A consistency architecture for hierarchical shared caches | Edya Ladan-Mozes {Edya Ladan-Mozes Dblpiaxgffg}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+Combinable memory-block transactions | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Harsha Vardhan Simhadri {Harsha Vardhan Simhadri Dblpbdxhcbg}
+Parallelizing dynamic information flow tracking | Olatunji Ruwase {Olatunji Ruwase Dblphcxcidi}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Todd C. Mowry {Todd C. Mowry Dblpgfxebca}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}; Shimin Chen {Shimin Chen Dblpcxshiminchen}; Michael Kozuch {Michael Kozuch Dblpfjxfaaa}; Michael P. Ryan {Michael P. Ryan Dblpbbxfggi}
+@session Algorithms on Graphs | Emmanuelle Lebhar {Emmanuelle Lebhar Dblpbcxefhh}
+What can be approximated locally?: case study: dominating sets in planar graphs | Christoph Lenzen {Christoph Lenzen Dblpfjxgdadyb}; Yvonne Anne Oswald {Yvonne-Anne Pignolet Dblpjaxfdcd}; Roger Wattenhofer {Roger Wattenhofer Dblpwxrogerwattenhofer}
+Distributed packing in planar graphs | Andrzej Czygrinow {Andrzej Czygrinow Dblpgbxdejc}; Michal Hanckowiak {Michal Hanckowiak Dblpbgxdbbb}; Wojciech Wawrzyniak {Wojciech Wawrzyniak Dblpahxfeeb}
+Polylogarithmic network navigability using compact metrics with small stretch | Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}
+@session Broadcasting in Networks | Andrea Pietracaprina {Andrea Pietracaprina Dblpjfxdbhi}
+Online multicast with egalitarian cost sharing | Moses Charikar {Moses Charikar Dblpcxmosescharikar}; Howard J. Karloff {Howard J. Karloff Dblpeexfbig}; Claire Mathieu {Claire Mathieu Dblpkxclairekenyon}; Joseph Naor {Joseph Naor Dblpnxjosephnaor}; Michael E. Saks {Michael E. Saks Dblpsxmichaelesaks}
+Trade-offs between the size of advice and broadcasting time in trees | Emanuele G. Fusco {Emanuele G. Fusco Dblpgaxcdjf}; Andrzej Pelc {Andrzej Pelc Dblppxandrzejpelc}
+Cost sharing mechanisms for near-optimal traffic aggregation and network design | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Rohit Khandekar {Rohit Khandekar Dblphfxfhfi}
+On spreading recommendations via social gossip | Yaacov Fernandess {Yaacov Fernandess Dblphfxffbh}; Dahlia Malkhi {Dahlia Malkhi Dblpmxdahliamalkhi}
+@session Brief Announcements | Christof Fetzer {Christof Fetzer Dblpfxchristoffetzer}
+Against lock-based semantics for transactional memory | Victor Luchangco {Victor Luchangco Dblpdbxdbac}
+A transactional approach to lock scalability | Amitabha Roy {Amitabha Roy Dblprxamitabharoyaaac}; Keir Fraser {Keir Fraser Dblpegxeced}; Steven Hand {Steven Hand Dblpgjxgefh}
+RaceTM: detecting data races using transactional memory | Shantanu Gupta {Shantanu Gupta Dblpjhxbife}; Florin Sultan {Florin Sultan Dblpcexghig}; Srihari Cadambi {Srihari Cadambi Dblpjjxghbj}; Franjo Ivancic {Franjo Ivancic Dblpixfranjoivancic}; Martin Rötteler {Martin Rötteler Dblprxmartinrottler}
+A first insight into object-aware hardware transactional memory | Behram Khan {Behram Khan Dblpicxbcgd}; Matthew Horsnell {Matthew Horsnell Dblpgfxbdfc}; Ian Rogers {Ian Rogers Dblpadxdcjf}; Mikel Luján {Mikel Luján Dblpdcxdbac}; Andrew Dinn {Andrew Dinn Dblpfdxgjce}; Ian Watson {Ian Watson Dblpcfxdefe}
+Safe open-nested transactions through ownership | Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}; I-Ting Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}; Jim Sukha {Jim Sukha Dblpegxgeia}
+Leveraging non-blocking collective communication in high-performance applications | Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}; Peter Gottschling {Peter Gottschling Dblpfexbiaa}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
+Fractal communication in software data dependency graphs | Daniel Greenfield {Daniel Greenfield Dblpgjxddcj}; Simon W. Moore {Simon W. Moore Dblpmxsimonwmoore}
+@session Graph Algorithms | Danny Hendler {Danny Hendler Dblphbxbeid}
+Many random walks are faster than one | Noga Alon {Noga Alon Dblpaxnalon}; Chen Avin {Chen Avin Dblpaexfjbb}; Michal Koucký {Michal Koucký Dblpbexbdbhyb}; Gady Kozma {Gady Kozma Dblpjcxfiga}; Zvi Lotker {Zvi Lotker Dblphexdhae}; Mark R. Tuttle {Mark R. Tuttle Dblptxmarkrtuttle}
+Improved distributed approximate matching | Zvi Lotker {Zvi Lotker Dblphexdhae}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}; Seth Pettie {Seth Pettie Dblphhxiii}
+Graph partitioning into isolated, high conductance clusters: theory, computation and applications to preconditioning | Ioannis Koutis {Ioannis Koutis Dblpijxfjhh}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+Finding strongly connected components in parallel using o(log2n) reachability queries | Warren Schudy {Warren Schudy Dblpecxeabh}
+@session Special Track Transactional Memory | Panagiota Fatourou {Panagiota Fatourou Dblpeexgb}
+Automatic data partitioning in software transactional memories | Torvald Riegel {Torvald Riegel Dblpffxfibi}; Christof Fetzer {Christof Fetzer Dblpfxchristoffetzer}; Pascal Felber {Pascal Felber Dblpfxpascalfelber}
+RingSTM: scalable transactions with a single atomic instruction | Michael F. Spear {Michael F. Spear Dblpghxgdef}; Maged M. Michael {Maged M. Michael Dblpmxmmmichael}; Christoph von Praun {Christoph von Praun Dblpchxdiia}
+Adaptive transaction scheduling for transactional memory systems | Richard M. Yoo {Richard M. Yoo Dblpjcxeceb}; Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}
+@session Brief Announcements (second session) | Faith Ellen {Faith Ellen Dblpfxfefich}
+Operational analysis of processor speed scaling | Kai Shen {Kai Shen Dblpiaxbecc}; Alex Zhang {Alex Zhang Dblpigxefeb}; Terence Kelly {Terence Kelly Dblpgexfhgf}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+A temperature-aware virtual submesh allocation scheme for noc-based manycore chips | Xiongfei Liao {Xiongfei Liao Dblpbfxfadh}; Wu Jigang {Wu Jigang Dblpcbxbbdg}; Thambipillai Srikanthan {Thambipillai Srikanthan Dblpcdxbgje}
+Optimal speedup on a low-degree multi-core parallel architecture (LoPRAM) | Reza Dorrigiv {Reza Dorrigiv Dblpdxrezadorrigiv}; Alejandro López-Ortiz {Alejandro López-Ortiz Dblplxalopezortiz}; Alejandro Salinger {Alejandro Salinger Dblpcexjhj}
+Energy-optimal distributed algorithms for minimum spanning trees | Yongwook Choi {Yongwook Choi Dblpcxyongwookchoi}; Maleq Khan {Maleq Khan Dblpiexhadb}; V. S. Anil Kumar {V. S. Anil Kumar Dblpijxhjbc}; Gopal Pandurangan {Gopal Pandurangan Dblppxgopalpandurangan}
+Data replication in p2p environments | André Brinkmann {André Brinkmann Dblpiexcfae}; Sascha Effert {Sascha Effert Dblpfjxgjgh}
+Graphical congestion games with linear latencies | Vittorio Bilò {Vittorio Bilò Dblpbxvittoriobilo}; Angelo Fanelli {Angelo Fanelli Dblphaxeehe}; Michele Flammini {Michele Flammini Dblpfxmicheleflammini}; Luca Moscardelli {Luca Moscardelli Dblpcfxbfcd}
+@session Special Track Multicore Algorithms | Ravi Rajwar {Ravi Rajwar Dblpjixgiba}
+Fundamental parallel algorithms for private-cache chip multiprocessors | Lars Arge {Lars Arge Dblpaxlarge}; Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}; Michael J. Nelson {Michael J. Nelson Dblpdaxeiejyc}; Nodari Sitchinava {Nodari Sitchinava Dblpfbxjeh}
+Cache-efficient dynamic programming algorithms for multicores | Rezaul Alam Chowdhury {Rezaul Chowdhury Dblpafxddba}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Scheduling strategies for optimistic parallel execution of irregular programs | Milind Kulkarni {Milind Kulkarni Dblpehxbaad}; Patrick Carribault {Patrick Carribault Dblpaixbead}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}; Ganesh Ramanarayanan {Ganesh Ramanarayanan Dblpahxha}; Bruce Walter {Bruce Walter Dblpwxbrucewalter}; Kavita Bala {Kavita Bala Dblpbxkavitabala}; L. Paul Chew {L. Paul Chew Dblpgjxgbgi}
+@session Parallel and Distributed Scheduling | Susanne Albers {Susanne Albers Dblpaxsusannealbers}
+Fast distributed scheduling via primal-dual | Alessandro Panconesi {Alessandro Panconesi Dblpfdxgffi}; Mauro Sozio {Mauro Sozio Dblphcxdgji}
+A primal-dual resource augmentation analysis of a constant approximate algorithm for stable coalitions in a cluster | Nedialko B. Dimitrov {Nedialko B. Dimitrov Dblpcixgddf}; Indrajit Roy {Indrajit Roy Dblprxindrajitroy}
+Improved approximations for multiprocessor scheduling under uncertainty | Christopher Y. Crutchfield {Christopher Y. Crutchfield Dblpfixgebd}; Zoran Dzunic {Zoran Dzunic Dblpbixhade}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; David R. Karger {David R. Karger Dblpkxdavidrkarger}; Jacob Scott {Jacob Scott Dblpsxjacobscott}
+Competitive non-migratory scheduling for flow time and energy | Tak Wah Lam {Tak Wah Lam Dblplxtakwahlam}; Lap-Kei Lee {Lap-Kei Lee Dblpjfxdeca}; Isaac Kar-Keung To {Isaac Kar-Keung To Dblptxisaackkto}; Prudence W. H. Wong {Prudence W. H. Wong Dblpwxprudencewhwong}
+@session Special Track STM Design and Locks | Alexandra Fedorova {Alexandra Fedorova Dblphbxcfcb}
+Kicking the tires of software transactional memory: why the going gets tough | Richard M. Yoo {Richard M. Yoo Dblpjcxeceb}; Yang Ni {Yang Ni Dblphaxhhg}; Adam Welc {Adam Welc Dblpfexddbd}; Bratin Saha {Bratin Saha Dblpfcxgaee}; Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}
+Checkpoints and continuations instead of nested transactions | Eric Koskinen {Eric Koskinen Dblpdixfjac}; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+Irrevocable transactions and their applications | Adam Welc {Adam Welc Dblpfexddbd}; Bratin Saha {Bratin Saha Dblpfcxgaee}; Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}
+Partial snapshot objects | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Rachid Guerraoui {Rachid Guerraoui Dblpgxrachidguerraoui}; Eric Ruppert {Eric Ruppert Dblpfcxeggf}
+@session STM Analysis and Semantics | Pascal Felber {Pascal Felber Dblpfxpascalfelber}
+On obstruction-free transactions | Rachid Guerraoui {Rachid Guerraoui Dblpgxrachidguerraoui}; Michal Kapalka {Michal Kapalka Dblpgjxegfe}
+Practical weak-atomicity semantics for java stm | Vijay Menon {Vijay Menon Dblpcbxbbdiyc}; Steven Balensiefer {Steven Balensiefer Dblpjaxeejd}; Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}; Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Richard L. Hudson {Richard L. Hudson Dblpeaxghjh}; Bratin Saha {Bratin Saha Dblpfcxgaee}; Adam Welc {Adam Welc Dblpfexddbd}
+Commit phase in timestamp-based stm | Rui Zhang {Rui Zhang Dblpgaxcfdg}; Zoran Budimlic {Zoran Budimlic Dblpigxdeic}; William N. Scherer III {William N. Scherer III Dblpccxbbbc}
+@session Algorithms | Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}
+Dreadlocks: efficient deadlock detection | Eric Koskinen {Eric Koskinen Dblpdixfjac}; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+Communication in wireless networks with directional antennas | Ioannis Caragiannis {Ioannis Caragiannis Dblpcxioanniscaragiannis}; Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Evangelos Kranakis {Evangelos Kranakis Dblpkxevangeloskranakis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; Andreas Wiese {Andreas Wiese Dblpjcxhbf}
+Tight competitive ratios for parallel disk prefetching and caching | Wing-Kai Hon {Wing-Kai Hon Dblpfbxfde}; Rahul Shah {Rahul Shah Dblphfxdfaa}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+@session Posters | 
+@poster The adaptive transactional memory test platform: a tool for experimenting with transactional code for rock (poster) | Mark Moir {Mark Moir Dblpmxmarkmoir}; Kevin Moore {Kevin Moore Dblpbixghed}; Daniel Nussbaum {Daniel Nussbaum Dblpgexgeff}
+@poster Improving software concurrency with hardware-assisted memory snapshot | JaeWoong Chung {JaeWoong Chung Dblpiexfcif}; Jiwon Seo {Jiwon Seo Dblpchxccjyc}; Woongki Baek {Woongki Baek Dblpdhxgibb}; Chi Cao Minh {Chi Cao Minh Dblpcbxfgha}; Austen McDonald {Austen McDonald Dblpjaxgdaj}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+@poster Distributed voronoi diagram computation in wireless sensor networks | Waleed Alsalih {Waleed Alsalih Dblpjbxedid}; Kamrul Islam {Kamrul Islam Dblpbhxcefg}; Yurai Núñez Rodríguez {Yurai Núñez Rodríguez Dblpibxeicd}; Henry Xiao {Henry Xiao Dblpcgxbieh}
+@poster Directed transmission method, a fully asynchronous approach to solve sparse linear systems in parallel | Fei Wei {Fei Wei Dblpggxbggg}; Huazhong Yang {Huazhong Yang Dblpjexbbci}
+@poster Ased: availability, security, and debugging support usingtransactional memory | JaeWoong Chung {JaeWoong Chung Dblpiexfcif}; Woongki Baek {Woongki Baek Dblpdhxgibb}; Nathan Grasso Bronson {Nathan Grasso Bronson Dblpfdxdgci}; Jiwon Seo {Jiwon Seo Dblpchxccjyc}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}

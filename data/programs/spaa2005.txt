@@ -1,0 +1,60 @@
+# SPAA 2005
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2005/SPAA-Program.txt (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 41 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   Two of the sessions were joint with PODC; their papers printed in the PODC book are not listed here.
+@session Invited talks | 
+@invited Invited talk | Elias Koutsoupias {Elias Koutsoupias Dblpdfxeebb}
+@session Queuing and Scheduling | 
+Randomized queue management for DiffServ | Nir Andelman {Nir Andelman Dblpdbxghcb}
+Randomization does not reduce the average delay in parallel packet switches | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; David Hay {David Hay Dblpjhxcigh}
+Dynamic circular work-stealing deque | David Chase {David Chase Dblpfbxdeii}; Yossi Lev {Yossi Lev Dblpchxfdji}
+Lexicographic QoS scheduling for parallel I/O | Ajay Gulati {Ajay Gulati Dblpihxbgab}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}
+@session Joint session with PODC I | 
+Coloring unstructured radio networks | Thomas Moscibroda {Thomas Moscibroda Dblpmxthomasmoscibroda}; Roger Wattenhofer {Roger Wattenhofer Dblpwxrogerwattenhofer}
+Name independent routing for growth bounded networks | Ittai Abraham {Ittai Abraham Dblpdgxfhca}; Dahlia Malkhi {Dahlia Malkhi Dblpmxdahliamalkhi}
+@session Scheduling | 
+Windows scheduling of arbitrary length jobs on parallel machines | Amotz Bar-Noy {Amotz Bar-Noy Dblpbxamotzbarnoy}; Richard E. Ladner {Richard E. Ladner Dblplxreladner}; Tami Tamir {Tami Tamir Dblpadxgfgd}; Tammy VanDeGrift {Tammy VanDeGrift Dblpahxibc}
+Parallel scheduling of complex dags under uncertainty | Grzegorz Malewicz {Grzegorz Malewicz Dblpdbxbbif}
+On distributed smooth scheduling | Ami Litman {Ami Litman Dblpebxcjhb}; Shiri Moran-Schein {Shiri Moran-Schein Dblpihxeeaj}
+Scheduling malleable tasks with precedence constraints | Klaus Jansen {Klaus Jansen Dblpjxklausjansen}; Hu Zhang {Hu Zhang Dblpgjxfbgjye}
+@session Sensor Networks and Ad Hoc Networks | 
+Irrigating ad hoc networks in constant time | Devdatt P. Dubhashi {Devdatt P. Dubhashi Dblpdxdpdubhashi}; C. Johansson {C. Johansson Dblpdhxfadf}; Olle Häggström {Olle Häggström Dblphxollehaggstrom}; Alessandro Panconesi {Alessandro Panconesi Dblpfdxgffi}; Mauro Sozio {Mauro Sozio Dblphcxdgji}
+An adaptive power conservation scheme for heterogeneous wireless sensor networks with node redeployment | Ioannis Chatzigiannakis {Ioannis Chatzigiannakis Dblpcxioannischatzigiannakis}; Athanasios Kinalis {Athanasios Kinalis Dblphixedje}; Sotiris E. Nikoletseas {Sotiris E. Nikoletseas Dblpnxsotirisenikoletseas}
+Constant density spanners for wireless ad-hoc networks | Kishore Kothapalli {Kishore Kothapalli Dblpiexcgii}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Melih Onus {Melih Onus Dblpcdxghjd}; Andréa W. Richa {Andréa W. Richa Dblprxandreawricha}
+@session Peer-to-Peer Networks | 
+The expansion and mixing time of skip graphs with applications | James Aspnes {James Aspnes Dblpaxjamesaspnes}; Udi Wieder {Udi Wieder Dblpwxudiwieder}
+Decentralized algorithms using both local and random probes for P2P load balancing | Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}; Gurmeet Singh Manku {Gurmeet Singh Manku Dblpmxgsmanku}
+Fast construction of overlay networks | Dana Angluin {Dana Angluin Dblpbexcgh}; James Aspnes {James Aspnes Dblpaxjamesaspnes}; Jiang Chen {Jiang Chen Dblpdfxdgjh}; Yinghua Wu {Yinghua Wu Dblpfcxggei}; Yitong Yin {Yitong Yin Dblpdaxdci}
+Peer-to-peer networks based on random transformations of connected regular undirected graphs | Peter Mahlmann {Peter Mahlmann Dblpidxgedj}; Christian Schindelhauer {Christian Schindelhauer Dblpsxchristianschindelhauer}
+@session Parallel and Quantum Algorithms | 
+Processor efficient parallel matching | Piotr Sankowski {Piotr Sankowski Dblpiaxecic}
+Parallelizing time with polynomial circuits | Ryan Williams {Ryan Williams Dblpwxryanwilliams}
+Finding effective support-tree preconditioners | Bruce M. Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Ojas Parekh {Ojas Parekh Dblpbexcaia}; R. Ravi {R. Ravi Dblprxrraviyb}; Shan Leung Maverick Woo {Shan Leung Maverick Woo Dblpbbxibe}
+Is partial quantum search of a database any easier? | Lov K. Grover {Lov K. Grover Dblpgixbfeb}; Jaikumar Radhakrishnan {Jaikumar Radhakrishnan Dblpijxfehg}
+@session Game Theory | 
+A truthful mechanism for the non-utilitarian minimum radius spanning tree problem | Guido Proietti {Guido Proietti Dblppxgproietti}; Peter Widmayer {Peter Widmayer Dblpwxpeterwidmayer}
+Selfish routing with incomplete information | Martin Gairing {Martin Gairing Dblpacxdc}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}; Karsten Tiemann {Karsten Tiemann Dblpjdxejeh}
+@session Brief Announcements | 
+A segmented parallel-prefix VLSI circuit with small delays for small segments | Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}
+A forward planning situated protocol for data propagation in wireless sensor networks based on swarm intelligence techniques | Ioannis Chatzigiannakis {Ioannis Chatzigiannakis Dblpcxioannischatzigiannakis}; Sotiris E. Nikoletseas {Sotiris E. Nikoletseas Dblpnxsotirisenikoletseas}
+Autonomous virtual mobile nodes | Shlomi Dolev {Shlomi Dolev Dblpdxshlomidolev}; Seth Gilbert {Seth Gilbert Dblpiexdgab}; Elad Schiller {Elad Schiller Dblpsxeladmschiller}; Alexander A. Shvartsman {Alexander A. Shvartsman Dblpsxalexanderashvartsman}; Jennifer L. Welch {Jennifer L. Welch Dblpwxjenniferlwelch}
+A space lower bound for name-independent compact routing in trees | Kofi A. Laing {Kofi A. Laing Dblplxkofialaing}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}
+On competitive online read-many parallel disks scheduling | Rahul Shah {Rahul Shah Dblphfxdfaa}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+@session Algorithms and Data Structures | 
+Weighted distributed hash tables | Christian Schindelhauer {Christian Schindelhauer Dblpsxchristianschindelhauer}; Gunnar Schomaker {Gunnar Schomaker Dblpfixbhic}
+Concurrent cache-oblivious b-trees | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Seth Gilbert {Seth Gilbert Dblpiexdgab}; Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}
+Admission control to minimize rejections and online set cover with repetitions | Noga Alon {Noga Alon Dblpaxnalon}; Yossi Azar {Yossi Azar Dblpaxyazar}; Shai Gutner {Shai Gutner Dblpgxshaigutner}
+Efficient algorithms for verifying memory consistency | Chaiyasit Manovit {Chaiyasit Manovit Dblpgaxeggj}; Sudheendra Hangal {Sudheendra Hangal Dblpbdxcfdh}
+@session Joint session with PODC II | 
+Using elimination to implement scalable and lock-free FIFO queues | Mark Moir {Mark Moir Dblpmxmarkmoir}; Daniel Nussbaum {Daniel Nussbaum Dblpgexgeff}; Ori Shalev {Ori Shalev Dblpjixdihg}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Collaborate with strangers to find own preferences | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Yossi Azar {Yossi Azar Dblpaxyazar}; Zvi Lotker {Zvi Lotker Dblphexdhae}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}; Mark R. Tuttle {Mark R. Tuttle Dblptxmarkrtuttle}
+@session Miscellaneous | 
+Dynamic page migration with stochastic requests | Marcin Bienkowski {Marcin Bienkowski Dblpgdxgbff}
+Broadcasting on networks of workstations | Samir Khuller {Samir Khuller Dblpkxsamirkhuller}; Yoo Ah Kim {Yoo Ah Kim Dblpkxyooahkim}; Yung-Chun (Justin) Wan {Yung-Chun (Justin) Wan Dblpcgxeaab}
+Traffic engineering of management flows by link augmentations on confluent trees | Randeep Bhatia {Randeep Bhatia Dblpfdxffhf}; Nicole Immorlica {Nicole Immorlica Dblpedxdgdb}; Tracy Kimbrel {Tracy Kimbrel Dblpdixdacc}; Vahab S. Mirrokni {Vahab S. Mirrokni Dblpmxvahabsmirrokni}; Seffi Naor {Joseph Naor Dblpnxjosephnaor}; Baruch Schieber {Baruch Schieber Dblpsxbaruchschieber}
+Value-maximizing deadline scheduling and its application to animation rendering | Eric Anderson {Eric Anderson Dblpdixeeidyd}; Dirk Beyer {Dirk Beyer Dblpbxdirkbeyerc}; Kamalika Chaudhuri {Kamalika Chaudhuri Dblpfgxgedf}; Terence Kelly {Terence Kelly Dblpgexfhgf}; Norman Salazar {Norman Salazar Dblpjgxdjej}; Cipriano A. Santos {Cipriano A. Santos Dblpahxgfg}; Ram Swaminathan {Ram Swaminathan Dblphixdfeh}; Robert Endre Tarjan {Robert E. Tarjan Dblptxrobertendretarjan}; Janet L. Wiener {Janet L. Wiener Dblpwxjanetlwiener}; Yunhong Zhou {Yunhong Zhou Dblpifxefgh}
+@session Radio Networks | 
+Radio communication in random graphs: extended abstract | Robert Elsässer {Robert Elsässer Dblpexrobertelsasser}; Leszek Gasieniec {Leszek Gasieniec Dblpgxleszekgasieniec}
+Oblivious routing on geometric networks | Costas Busch {Costas Busch Dblpdixbcgi}; Malik Magdon-Ismail {Malik Magdon-Ismail Dblpfdxbjje}; Jing Xi {Jing Xi Dblpefxjcb}
+Adversarial contention resolution for simple channels | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Martin Farach-Colton {Martin Farach-Colton Dblpfxmartinfarachcolton}; Simai He {Simai He Dblpcdxcjdd}; Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}

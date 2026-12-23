@@ -1,0 +1,48 @@
+# SPAA 1992
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Adaptive Deadlock- and Livelock-Free Routing with all Minimal Paths in Torus Networks | Pablo E. Berman {Pablo E. Berman Dblpbjxegca}; Luis Gravano {Luis Gravano Dblpgxluisgravano}; Gustavo D. Pifarré {Gustavo D. Pifarré Dblpfaxbfdg}; Jorge L. C. Sanz {Jorge L. C. Sanz Dblpeexbgci}
+Designing Broadcasting Algorithms in the Postal Model for Message-Passing Systems | Amotz Bar-Noy {Amotz Bar-Noy Dblpbxamotzbarnoy}; Shlomo Kipnis {Shlomo Kipnis Dblpbexbchi}
+Simple Path Selection for Optimal Routing on Processor Arrays | Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; Satish Rao {Satish Rao Dblprxsrao}
+Matching the Bisection Bound for Routing and Sorting on the Mesh | Michael Kaufmann {Michael Kaufmann Dblpkxmichaelkaufmannb}; Sanguthevar Rajasekaran {Sanguthevar Rajasekaran Dblprxsanguthevarrajasekaran}; Jop F. Sibeyn {Jop F. Sibeyn Dblpsxjopfsibeyn}
+Efficient Optical Communication in Parallel Computers | Mihály Geréb-Graus {Mihály Geréb-Graus Dblpbfxbhfb}; Thanasis Tsantilas {Thanasis Tsantilas Dblpiexjfe}
+Optimal Sorting on Mesh-Connected Processor Arrays | Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}
+Layered Cross Product - A Technique to Construct Interconnection Networks | Shimon Even {Shimon Even Dblpexshimoneven}; Ami Litman {Ami Litman Dblpebxcjhb}
+A Lower Bound for Sorting Networks Based on the Shuffle Permutation | C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}; Torsten Suel {Torsten Suel Dblpsxtorstensuel}
+Universality of Iterated Networks | Robert F. Chamberlain {Robert F. Chamberlain Dblpehxbbgf}; Charles M. Fiduccia {Charles M. Fiduccia Dblpbaxficj}
+Fast Parallel Discrete Approximation Algorithms for the Radon Transform | Martin L. Brady {Martin L. Brady Dblpbexggcb}; Whanki Yong {Whanki Yong Dblpifxccgi}
+Parallel Algorithms for Gray-Scale Image Component Labeling on a Mesh-Connected Computer | Susanne E. Hambrusch {Susanne E. Hambrusch Dblphxsusanneshambrusch}; Xin He {Xin He Dblpgjxbhji}; Russ Miller {Russ Miller Dblpmxrussmiller}
+Optimal Routing of Parentheses on the Hypercube | Ernst W. Mayr {Ernst W. Mayr Dblpmxewmayr}; Ralph Werchner {Ralph Werchner Dblpifxgdaf}
+Branch-and-Bound and Backtrack Search on Mesh-Connected Arrays of Processors | Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}; Giuseppe Persiano {Giuseppe Persiano Dblppxgiuseppepersiano}
+Maintaining Dynamic Ordered Sets on Processor Networks | Abhiram G. Ranade {Abhiram G. Ranade Dblprxabhiramgranade}
+Optimal Dynamic Scheduling of Task Tree on Constant-Dimensional Architectures | Xiangdong Yu {Xiangdong Yu Dblpejxedbh}; Dipak Ghosal {Dipak Ghosal Dblpffxeech}
+Supporting the Hypercube Programming Model on Mesh Architectures: A Fast Sorter for iWarp Tori | Thomas Stricker {Thomas Stricker Dblphcxcifj}
+Implementations of Randomized Sorting on Large Parallel Machines | William L. Hightower {William L. Hightower Dblpfcxcgae}; Jan F. Prins {Jan F. Prins Dblppxjanprins}; John H. Reif {John H. Reif Dblprxjohnhreif}
+On the Parallel Implementation of Goldberg's Maximum Flow Algorithm | Richard J. Anderson {Richard J. Anderson Dblpjdxgagh}; João C. Setubal {João C. Setubal Dblpgbxhcdc}
+Polynomial Root-Finding: Analysis and Computational Investigation of a Parallel Algorithm | B. Narendran {B. Narendran Dblphaxffci}; Prasoon Tiwari {Prasoon Tiwari Dblpgbxfehg}
+Designing Synchronous Algorithms for Asynchronous Processors | Ramesh Subramonian {Ramesh Subramonian Dblpjgxdchd}
+Primitives for Asynchronous List Compression | Richard J. Anderson {Richard J. Anderson Dblpjdxgagh}
+Subset Barrier Synchronization on a Private-Memory Parallel System | Anja Feldmann {Anja Feldmann Dblpfxanjafeldmann}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}; David R. O'Hallaron {David R. O'Hallaron Dblpcjxbgga}; Thomas Stricker {Thomas Stricker Dblphcxcifj}
+Low Contention Load Balancing on Large-Scale Multiprocessors | Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}; Beng-Hong Lim {Beng-Hong Lim Dblpgixdbjb}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+Fault-Tolerant Circuit-Switching Networks | Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}; Geng Lin {Geng Lin Dblpaaxfcjj}
+Competitive Fault-Tolerance in Area-Universal Networks | Sivan Toledo {Sivan Toledo Dblpddxgejb}
+Robust Bounded-Degree Networks with Small Diameters | Hisao Tamaki {Hisao Tamaki Dblpcjxefie}
+Dense Edge-Disjoint Embedding of Binary Trees in the Mesh | Alan Gibbons {Alan Gibbons Dblpaixdfeg}; Mike Paterson {Mike Paterson Dblppxmikepaterson}
+Embedding Leveled Hypercube Algorithms into Hypercubes (Extended Abstract) | David Bruce Wilson {David Bruce Wilson Dblpwxdavidbrucewilson}
+The Network Architecture of the Connection Machine CM-5 (Extended Abstract) | Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Zahi S. Abuhamdeh {Zahi S. Abuhamdeh Dblpafxbgfh}; David C. Douglas {David C. Douglas Dblpfexbgge}; Carl R. Feynman {Carl R. Feynman Dblpgjxbbff}; Mahesh N. Ganmukhi {Mahesh N. Ganmukhi Dblpghxcadc}; Jeffrey V. Hill {Jeffrey V. Hill Dblpjaxgdfg}; W. Daniel Hillis {W. Daniel Hillis Dblpbjxci}; Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}; Margaret A. St. Pierre {Margaret A. St. Pierre Dblpahxfaei}; David S. Wells {David S. Wells Dblpaaxhjb}; Monica C. Wong {Monica C. Wong Dblpdaxchb}; Shaw-Wen Yang {Shaw-Wen Yang Dblpbbxeede}; Robert Zak {Robert Zak Dblpfgxdcfc}
+Design and Performance of Multipath MIN Architectures | Frederic T. Chong {Frederic T. Chong Dblpcxftchong}; Thomas F. Knight Jr. {Thomas F. Knight Jr. Dblpffxbbhj}
+Hardware Combining and Scalability | Susan R. Dickey {Susan R. Dickey Dblpejxbji}; Richard Kenner {Richard Kenner Dblpcbxfjdh}
+Specifying Non-Blocking Shared Memories (Extended Abstract) | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Michael Merritt {Michael Merritt Dblphjxeecb}
+Splash 2 | Jeffrey M. Arnold {Jeffrey M. Arnold Dblpfbxbec}; Duncan A. Buell {Duncan A. Buell Dblpbxduncanabuell}; Elaine G. Davis {Elaine G. Davis Dblpijxcfge}
+Approximate Algorithms Scheduling Parallelizable Tasks | John Turek {John Turek Dblphixbihf}; Joel L. Wolf {Joel L. Wolf Dblpdcxddid}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Analysis of Free Schedule in Periodic Graphs | Wolfgang Backes {Wolfgang Backes Dblpccxbbgg}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}; Lothar Thiele {Lothar Thiele Dblptxlotharthiele}
+Space and Time Efficient Implementations of Parallel Nested Dissection | Deganit Armon {Deganit Armon Dblpfgxeii}; John H. Reif {John H. Reif Dblprxjohnhreif}
+Efficient Parallel Algorithms for Computing all Pair Shortest Paths in Directed Graphs | Yijie Han {Yijie Han Dblpacxb}; Victor Y. Pan {Victor Y. Pan Dblpjdxcjaa}; John H. Reif {John H. Reif Dblprxjohnhreif}
+A Parallel Algorithm for Computing Minimum Spanning Trees | Donald B. Johnson {Donald B. Johnson Dblpiaxbhbj}; Panagiotis Takis Metaxas {Panagiotis Takis Metaxas Dblpmxptmetaxas}
+Fast Connected Components Algorithms for the EREW PRAM | David R. Karger {David R. Karger Dblpkxdavidrkarger}; Noam Nisan {Noam Nisan Dblpnxnoamnisan}; Michal Parnas {Michal Parnas Dblpgdxebdg}
+Connected Components and the Interval Graph | Edward F. Grove {Edward F. Grove Dblpfjxfjei}
+An Efficient Expected Time Parallel Algorithm for Voronoi Construction | Baba C. Vemuri {Baba C. Vemuri Dblpjdxbieh}; R. Varadarajan {R. Varadarajan Dblpfbxhd}; Niranjan Mayya {Niranjan Mayya Dblpagxdbae}
+Supereffective Slow-Down of Parallel Computations | Victor Y. Pan {Victor Y. Pan Dblpjdxcjaa}; Franco P. Preparata {Franco P. Preparata Dblppxfppreparata}
+O(n log log n)-Work Parallel Algorithms for Straight-Line Grid Embeddings of Planar Graphs | Martin Fürer {Martin Fürer Dblpabxfbhg}; Xin He {Xin He Dblpgjxbhjiyf}; Ming-Yang Kao {Ming-Yang Kao Dblpkxmingyangkao}; Balaji Raghavachari {Balaji Raghavachari Dblprxbraghavachari}
+Separator Based Parallel Divide and Conquer in Computational Geometry | Alan M. Frieze {Alan M. Frieze Dblpfxalanmfrieze}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Shang-Hua Teng {Shang-Hua Teng Dblptxshanghuateng}
+A Contraction Procedure for Planar Directed Graphs | Stephen Guattery {Stephen Guattery Dblpcgxciji}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}

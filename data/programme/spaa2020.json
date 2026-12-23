@@ -1,0 +1,452 @@
+{
+ "year": 2020,
+ "source": "https://spaa.acm.org/2020/virtual_program2020.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Research and Teaching with OpenCilk (tutorial)",
+     "authors": [
+      "Dorothy Curtis {Dorothy Curtis Dblpcxdcurtis}",
+      "I-Ting Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}",
+      "Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}",
+      "Tao B. Schardl {Tao B. Schardl Dblpddxibjj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Implementing Parallel Tree Structure in Shared-Memory (tutorial)",
+     "authors": [
+      "Yihan Sun {Yihan Sun Dblpbeaxjfda}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Faster Deterministic All Pairs Shortest Paths in Congest Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Parallel Algorithms in the Binary-Forking Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Planar Subgraph Isomorphism and Vertex Connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sublinear Algorithms in T-interval Dynamic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Unified Sparsification Approach for Matching Problems in Graphs of Bounded Neighborhood Independence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bandwidth Optimized Parallel Algorithms for Sparse Matrix-Matrix Multiplication using Propagation Blocking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized Incremental Convex Hull is Highly Parallel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Hardness of Massively Parallel Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ParlayLib - A Toolkit for Parallel Algorithms on Shared-Memory Multicore Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication-Optimal Tilings for Projective Nested Loops with Arbitrary Bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Discrete and Continuous Study of the Max-Chain-Formation Problem: Slow Down to Speed up",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Closing the Gap Between Cache-oblivious and Cache-adaptive Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to Manage High-Bandwidth Memory Automatically",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-Efficient Parallel-Partition Algorithms using Exclusive-Read-and-Write Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Green Paging and Parallel Paging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multicore Paging Algorithms Cannot Be Competitive",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced Partitioning of Several Cache-Oblivious Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Append Memory Model: Why BlockDAGs Excel Blockchains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Byzantine Agreement for Permissioned Distributed Ledgers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feasibility of Cross-Chain Payment with Success Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Closer Look at Quantum Distributed Consensus",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memory Tagging: Minimalist Synchronization for Scalable Concurrent Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Functional Faults",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking in Order to Recover - Detectable Recovery of Lock-Free Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Benchmarking Recoverable Mutex Locks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Giving Future(s) to Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Concurrent Range Queries in B+-trees using RCU-HTM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Contention Resolution with Message Deadlines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Recoverable Consensus Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "pTrans: A Scalable Algorithm for Reservation Guarantees in Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Hardness of Red-Blue Pebble Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Almost Universal Anonymous Rendezvous in the Plane",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Linear Ski Rental",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spectral Lower Bounds on the I/O Complexity of Computation Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Connected Components on a PRAM in Log Diameter Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph Sparsification for Derandomizing Massively Parallel Computation with Low Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication vs Synchronisation in Parallel String Comparison",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Massively Parallel Algorithm for Minimum Weight Vertex Cover",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication-Efficient Weighted Reservoir Sampling from Fully Distributed Data Streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Work Span Tradeoff for Single Source Reachability and Approximate Shortest Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Distributed Algorithms for the K-Nearest Neighbors Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A LOCAL Constant Approximation Factor Algorithm for Minimum Dominating Set of Certain Planar Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provable Neuromorphic Advantages for Computing Shortest Paths",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deterministic Leader Election in Anonymous Radio Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time- and Space-Optimal Discrete Clock Synchronization in the Beeping Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Local Medium Access",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant-Length Labelling Schemes for Faster Deterministic Radio Broadcast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Partitioning and Avoidable Contention",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Queueing Network-Based Distributed Laplacian Solver",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sparse Tensor Transpositions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication Lower Bounds of Convolutions in CNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Limits of Parallelizing Convolutional Neural Networks on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Computational Model for Tensor Core Units",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Commitment and Slack for Online Load Maximization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicate Detection to Solve Combinatorial Optimization Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Resource Allocation for Elastic and Inelastic Jobs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling Flows on a Switch to Optimize Response Times",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Online Multi-Commodity Facility Location Problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 10",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unconditional Lower Bounds for Adaptive Massively Parallel Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Work-Efficient Batch-Incremental Minimum Spanning Trees with Applications to the Sliding-Window Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple Local Computation Algorithms for the General Lovász Local Lemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Lockfree Persistent Homology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconstructing Binary Trees in Parallel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Fast Can You Update Your MST?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Session 11",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximation Algorithms for Scheduling with Class Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Priority Scheduling for Interactive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Load Balancing on Constrained Client-Server Topologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Stabilizing Task Allocation In Spite of Noise",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxdcurtis": "c/DCurtis",
+  "Dblpicxbaac": "82/1002",
+  "Dblplxceleiserson": "l/CELeiserson",
+  "Dblpddxibjj": "33/8199",
+  "Dblpbeaxjfda": "140/9530"
+ }
+}

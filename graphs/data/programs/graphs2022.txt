@@ -1,0 +1,12 @@
+# Large-Scale Graph Processing 2022 (1st Large-Scale Graph Processing), held with SPAA 2022
+# source: https://paralg.github.io/largescalegraphs (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj} [organizer]
+@session Programme | 
+@talk Parallel Algorithm Design for Classic Graph Problems | Yan Gu {Yan Gu Dblpgbxcacjyb}
+@talk Scaling up Hierarchical Agglomerative Clustering to Trillion-Edge Graphs | Jakub Łącki {Jakub Łącki Dblpgdxjfbd}
+@talk Recent Advances in Parallel Graph Partitioning | Lars Gottesbüren {Lars Gottesbüren Dblpcedxgiie}
+@talk So You Want to Make a Dynamic Graph Data Structure | Brian Wheatman {Brian Wheatman Dblpbijxejji}
+@talk GraphIt - A High-Performance DSL for Graph Analytics | Julian Shun {Julian Shun Dblpicxjihg}

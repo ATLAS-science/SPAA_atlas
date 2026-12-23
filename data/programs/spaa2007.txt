@@ -1,0 +1,64 @@
+# SPAA 2007
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2007/SPAA-program.txt (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 46 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Network Theory | 
+Universal augmentation schemes for network navigability: overcoming the sqrt(n)-barrier | Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}; Adrian Kosowski {Adrian Kosowski Dblpkxadriankosowski}; Emmanuelle Lebhar {Emmanuelle Lebhar Dblpbcxefhh}; Zvi Lotker {Zvi Lotker Dblphexdhae}
+On triangulation of simple networks | Robert Krauthgamer {Robert Krauthgamer Dblpkxrobertkrauthgamer}
+Strong-diameter decompositions of minor free graphs | Ittai Abraham {Ittai Abraham Dblpdgxfhca}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}; Dahlia Malkhi {Dahlia Malkhi Dblpmxdahliamalkhi}; Udi Wieder {Udi Wieder Dblpwxudiwieder}
+@session Scheduling | 
+Approximation algorithms for multiprocessor scheduling under uncertainty | Guolong Lin {Guolong Lin Dblpagxecjf}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}
+Scheduling DAGs on asynchronous processors | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Cynthia A. Phillips {Cynthia A. Phillips Dblpbixbiah}
+Speed scaling on parallel processors | Susanne Albers {Susanne Albers Dblpaxsusannealbers}; Fabian Müller {Fabian Müller Dblphbxfahb}; Swen Schmelzer {Swen Schmelzer Dblphhxgfei}
+@session Brief Announcements I: Parallel and Multicore Systems | 
+Feasibility study of MPI implementation on the heterogeneous multi-core cell BETM architecture | Arun Kumar {Arun Kumar Dblpdaxedaiye}; Naresh Jayam {Naresh Jayam Dblpebxbfdj}; Ashok Srinivasan {Ashok Srinivasan Dblpjfxiaj}; Ganapathy Senthilkumar {Ganapathy Senthilkumar Dblpbixffej}; Pallav K. Baruah {Pallav K. Baruah Dblpibxfdff}; Shakti Kapoor {Shakti Kapoor Dblpjcxcfjg}; Murali Krishna {Murali Krishna Dblpifxbbic}; Raghunath Sharma {Raghunath Sharma Dblpdbxbggf}
+Evaluating synchronization techniques for light-weight multithreaded/multicore architectures | Srinivas Sridharan {Srinivas Sridharan Dblpbdxejghyc}; Arun Rodrigues {Arun Rodrigues Dblpicxbdaa}; Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+Towards soft optimization techniques for parallel cognitive applications | Woongki Baek {Woongki Baek Dblpdhxgibb}; JaeWoong Chung {JaeWoong Chung Dblpiexfcif}; Chi Cao Minh {Chi Cao Minh Dblpcbxfgha}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}; Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+@session Cache-Oblivious/Cache-Aware Algorithms | 
+Optimal sparse matrix dense vector multiplication in the I/O-model | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Gerth Stølting Brodal {Gerth Stølting Brodal Dblpbxgerthstoltingbrodal}; Rolf Fagerberg {Rolf Fagerberg Dblpfxrolffagerberg}; Riko Jacob {Riko Jacob Dblpchxcfdj}; Elias Vicari {Elias Vicari Dblpijxccgd}
+The cache-oblivious gaussian elimination paradigm: theoretical framework, parallelization and experimental evaluation | Rezaul Alam Chowdhury {Rezaul Chowdhury Dblpafxddba}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Cache-oblivious streaming B-trees | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Martin Farach-Colton {Martin Farach-Colton Dblpfxmartinfarachcolton}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Yonatan R. Fogel {Yonatan R. Fogel Dblpgjxdjgi}; Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}; Jelani Nelson {Jelani Nelson Dblpgixdcjg}
+An experimental comparison of cache-oblivious and cache-conscious programs | Kamen Yotov {Kamen Yotov Dblpgbxdbhb}; Thomas Roeder {Thomas Roeder Dblpehxchge}; Keshav Pingali {Keshav Pingali Dblphbxfhdf}; John A. Gunnels {John A. Gunnels Dblpdbxbdaf}; Fred G. Gustavson {Fred G. Gustavson Dblpcjxgggh}
+@session Multicore Architectures and Algorithms | 
+Scheduling threads for constructive cache sharing on CMPs | Shimin Chen {Shimin Chen Dblpcxshiminchen}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Michael Kozuch {Michael Kozuch Dblpfjxfaaa}; Vasileios Liaskovitis {Vasileios Liaskovitis Dblpejxfjji}; Anastassia Ailamaki {Anastassia Ailamaki Dblpaxanastassiaailamaki}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; Limor Fix {Limor Fix Dblpcfxbibc}; Nikos Hardavellas {Nikos Hardavellas Dblphxnikolaoshardavellas}; Todd C. Mowry {Todd C. Mowry Dblpgfxebca}; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj}
+Supermatrix out-of-order scheduling of matrix operations for SMP and multi-core architectures | Ernie Chan {Ernie Chan Dblpiexbdhi}; Enrique S. Quintana-Ortí {Enrique S. Quintana-Ortí Dblpchxhig}; Gregorio Quintana-Ortí {Gregorio Quintana-Ortí Dblpedxdbeb}; Robert A. van de Geijn {Robert A. van de Geijn Dblpgxrobertavandegeijn}
+Proximity-aware directory-based coherence for multi-core processor architectures | Jeffery A. Brown {Jeffery A. Brown Dblpbbxbdi}; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+A parallel dynamic programming algorithm on a multi-core architecture | Guangming Tan {Guangming Tan Dblpiaxcchc}; Ninghui Sun {Ninghui Sun Dblpcdxgdce}; Guang R. Gao {Guang R. Gao Dblpgxguangrgao}
+@session Distributed Network Algorithms | 
+Tight bounds for distributed selection | Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}; Thomas Locher {Thomas Locher Dblpffxeceh}; Roger Wattenhofer {Roger Wattenhofer Dblpwxrogerwattenhofer}
+Local MST computation with short advice | Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}; Amos Korman {Amos Korman Dblpeixeiii}; Emmanuelle Lebhar {Emmanuelle Lebhar Dblpbcxefhh}
+Distributed approximation of capacitated dominating sets | Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}; Thomas Moscibroda {Thomas Moscibroda Dblpmxthomasmoscibroda}
+@session Packing, Coloring and Load Balancing | 
+Packing to angles and sectors | Piotr Berman {Piotr Berman Dblpdgxdhha}; Jieun K. Jeong {Jieun K. Jeong Dblpdhxfidf}; Shiva Prasad Kasiviswanathan {Shiva Prasad Kasiviswanathan Dblpghxbdaa}; Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}
+Conflict-free coloring for rectangle ranges using O(n.382) colors | Deepak Ajwani {Deepak Ajwani Dblpcexchbc}; Khaled M. Elbassioni {Khaled M. Elbassioni Dblpicxegef}; Sathish Govindarajan {Sathish Govindarajan Dblpcfxbdaa}; Saurabh Ray {Saurabh Ray Dblpgbxjcb}
+Balanced allocations with heterogenous bins | Udi Wieder {Udi Wieder Dblpwxudiwieder}
+@session Brief Announcements II: Diverse Algorithms | 
+Weakening the online adversary just enough to get optimal conflict-free colorings for intervals | Amotz Bar-Noy {Amotz Bar-Noy Dblpbxamotzbarnoy}; Panagiotis Cheilaris {Panagiotis Cheilaris Dblpfgxebdc}; Svetlana Olonetsky {Svetlana Olonetsky Dblpdbxgbbf}; Shakhar Smorodinsky {Shakhar Smorodinsky Dblpgfxebdh}
+On the truthfulness and the approximation for scheduling selfish tasks | Eric Angel {Eric Angel Dblpcjxdfj}; Evripidis Bampis {Evripidis Bampis Dblpahxddaa}; Fanny Pascual {Fanny Pascual Dblpgbxejfd}; Alex-Ariel Tchetgnia {Alex-Ariel Tchetgnia Dblpajxije}
+Optimal bit-reversal using vector permutations | Anton Lokhmotov {Anton Lokhmotov Dblpeaxbaii}; Alan Mycroft {Alan Mycroft Dblpmxalanmycroft}
+@session Concurrent Programming | 
+The notion of a timed register and its application to indulgent synchronization | Michel Raynal {Michel Raynal Dblprxmichelraynal}; Gadi Taubenfeld {Gadi Taubenfeld Dblpgdxdhfg}
+Nonblocking transactions without indirection using alert-on-update | Michael F. Spear {Michael F. Spear Dblpghxgdef}; Arrvindh Shriraman {Arrvindh Shriraman Dblphdxegjc}; Luke Dalessandro {Luke Dalessandro Dblpdfxcjce}; Sandhya Dwarkadas {Sandhya Dwarkadas Dblpgcxbecb}; Michael L. Scott {Michael L. Scott Dblpsxmichaellscott}
+Time-based transactional memory with scalable time bases | Torvald Riegel {Torvald Riegel Dblpffxfibi}; Christof Fetzer {Christof Fetzer Dblpfxchristoffetzer}; Pascal Felber {Pascal Felber Dblpfxpascalfelber}
+Deadlock-free scheduling of X10 computations with bounded resources | Shivali Agarwal {Shivali Agarwal Dblpedxfbii}; Rajkishore Barik {Rajkishore Barik Dblpicxdcie}; Dan Bonachea {Dan Bonachea Dblpaixfafd}; Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; R. K. Shyamasundar {R. K. Shyamasundar Dblpsxrkshyamasundar}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+@session Algorithms for Wireless Networks | 
+Online frequency allocation in cellular networks | Joseph Wun-Tat Chan {Joseph Wun-Tat Chan Dblpcxwuntatchan}; Francis Y. L. Chin {Francis Y. L. Chin Dblpcxfrancisylchin}; Deshi Ye {Deshi Ye Dblpgixcfjb}; Yong Zhang {Yong Zhang Dblpggxegbfyb}
+Energy efficient randomised communication in unknown AdHoc networks | Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Colin Cooper {Colin Cooper Dblpebxbcg}; Zengjian Hu {Zengjian Hu Dblphxzengjianhu}
+Local strategies for maintaining a chain of relay stations between an explorer and a base station | Miroslaw Dynia {Miroslaw Dynia Dblpeixggje}; Jaroslaw Kutylowski {Jaroslaw Kutylowski Dblpfaxgcaf}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Jonas Schrieb {Jonas Schrieb Dblpdjxfeij}
+@session Latency and Makespan | 
+Maximizing total upload in latency-sensitive P2P applications | John R. Douceur {John R. Douceur Dblpihxbcdb}; Jay R. Lorch {Jay R. Lorch Dblpcfxdcci}; Thomas Moscibroda {Thomas Moscibroda Dblpmxthomasmoscibroda}
+Bi-objective scheduling algorithms for optimizing makespan and reliability on heterogeneous systems | Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}; Emmanuel Jeannot {Emmanuel Jeannot Dblpegxfhbh}; Erik Saule {Erik Saule Dblpiexfiej}; Zhiao Shi {Zhiao Shi Dblpbaxfaci}
+Scheduling to minimize gaps and power consumption | Erik D. Demaine {Erik D. Demaine Dblpdxerikddemaine}; Mohammad Ghodsi {Mohammad Ghodsi Dblpgxmohammadghodsi}; Mohammad Taghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Amin S. Sayedi-Roshkhar {Amin S. Sayedi-Roshkhar Dblpggxbffg}; Morteza Zadimoghaddam {Morteza Zadimoghaddam Dblpafxdedb}
+@session Brief Announcements III: Parallel Computing | 
+Cilk provides the "best overall productivity" for high performance computing: (and won the HPC challenge award to prove it) | Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}
+PRAM-on-chip: first commitment to silicon | Xingzhi Wen {Xingzhi Wen Dblpbaxbfje}; Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Transactional memory and the birthday paradox | Craig B. Zilles {Craig B. Zilles Dblpzxcraigbzilles}; Ravi Rajwar {Ravi Rajwar Dblpjixgiba}
+@session Online Algorithms and Games | 
+Rate vs. buffer size: greedy information gathering on the line | Adi Rosén {Adi Rosén Dblprxadirosen}; Gabriel Scalosub {Gabriel Scalosub Dblpbaxidd}
+Online collaborative filtering with nearly optimal dynamic regret | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Thomas P. Hayes {Thomas P. Hayes Dblpgcxccde}
+Truthful unsplittable flow for large capacity networks | Yossi Azar {Yossi Azar Dblpaxyazar}; Iftah Gamzu {Iftah Gamzu Dblpdjxcjcc}; Shai Gutner {Shai Gutner Dblpgxshaigutner}
+On the convergence of multicast games in directed networks | Angelo Fanelli {Angelo Fanelli Dblphaxeehe}; Michele Flammini {Michele Flammini Dblpfxmicheleflammini}; Luca Moscardelli {Luca Moscardelli Dblpcfxbfcd}
+@session Algorithms and Architectures | 
+Sparse parallel Delaunay mesh refinement | Benoît Hudson {Benoît Hudson Dblphxbhudson}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Todd Phillips {Todd Phillips Dblpeixcdfc}
+Using SIMD registers and instructions to enable instruction-level parallelism in sorting algorithms | Timothy Furtak {Timothy Furtak Dblpdexgbgd}; José Nelson Amaral {José Nelson Amaral Dblpaxjosenelsonamaral}; Robert Niewiadomski {Robert Niewiadomski Dblpgaxchca}
+A tight bound on online buffer management for two-port shared-memory switches | Koji M. Kobayashi {Koji M. Kobayashi Dblpbfdxiaee}; Shuichi Miyazaki {Shuichi Miyazaki Dblpmxshuichimiyazaki}; Yasuo Okabe {Yasuo Okabe Dblpgixeacc}

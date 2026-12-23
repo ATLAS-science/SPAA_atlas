@@ -1,0 +1,65 @@
+# SPAA 2006
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2006/SPAA06-Program-final.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 48 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Invited talks | 
+@invited Why Intel is designing multi-core processors | Geoff Lowney {Geoff Lowney Dblpffxejfc}
+@invited Chip-level integration: the new frontier for microprocessor architecture | Jaime H. Moreno {Jaime H. Moreno Dblpebxdbgh}
+@session Games and Learning | 
+Tell me who I am: an interactive recommendation system | Noga Alon {Noga Alon Dblpaxnalon}; Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Yossi Azar {Yossi Azar Dblpaxyazar}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}
+Publish and perish: definition and analysis of an n-person publication impact game | Zvi Lotker {Zvi Lotker Dblphexdhae}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}; Mark R. Tuttle {Mark R. Tuttle Dblptxmarkrtuttle}
+The price of optimum in Stackelberg games on arbitrary single commodity networks and latency functions | Alexis C. Kaporis {Alexis C. Kaporis Dblpaixbbjc}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+Network design with weighted players | Ho-Lin Chen {Ho-Lin Chen Dblpidxghah}; Tim Roughgarden {Tim Roughgarden Dblprxtimroughgarden}
+@session Compilers, Supercomputing and Quantum Computing | 
+Towards automatic parallelization of tree reductions in dynamic programming | Kiminori Matsuzaki {Kiminori Matsuzaki Dblpfdxbcgb}; Zhenjiang Hu {Zhenjiang Hu Dblpcexfbjjyc}; Masato Takeichi {Masato Takeichi Dblpfhxfjcg}
+A general approach for partitioning N-dimensional parallel nested loops with conditionals | Arun Kejariwal {Arun Kejariwal Dblpahxbbcb}; Alexandru Nicolau {Alexandru Nicolau Dblpnxalexandrunicolau}; Hideki Saito {Hideki Saito Dblpicxefgf}; Xinmin Tian {Xinmin Tian Dblphjxfheb}; Milind Girkar {Milind Girkar Dblpaaxcdad}; Utpal Banerjee {Utpal Banerjee Dblphixehcd}; Constantine D. Polychronopoulos {Constantine D. Polychronopoulos Dblpgcxcgce}
+Astronomical real-time streaming signal processing on a Blue Gene/L supercomputer | John W. Romein {John W. Romein Dblpcixceid}; P. Chris Broekema {P. Chris Broekema Dblpbhxfgbd}; Ellen van Meijeren {Ellen van Meijeren Dblpdaxedej}; Kjeld van der Schaaf {Kjeld van der Schaaf Dblpbfxbabj}; Walther H. Zwart {Walther H. Zwart Dblpadxcdhf}
+Exponential separation of quantum and classical online space complexity | François Le Gall {François Le Gall Dblpbaxfhea}
+@session Scheduling | 
+Smooth scheduling under variable rates or the analog-digital confinement game | Ami Litman {Ami Litman Dblpebxcjhb}; Shiri Moran-Schein {Shiri Moran-Schein Dblpihxeeaj}
+On the price of heterogeneity in parallel systems | Brighten Godfrey {Brighten Godfrey Dblpgxbrightengodfrey}; Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}
+Reconfigurable resource scheduling | C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}; Yu Sun {Yu Sun Dblpgcxdgijybc}; Mitul Tiwari {Mitul Tiwari Dblpbhxcbce}; Harrick M. Vin {Harrick M. Vin Dblpvxharrickmvin}
+Minimizing the stretch when scheduling flows of biological requests | Arnaud Legrand {Arnaud Legrand Dblpgixgjdh}; Alan Su {Alan Su Dblpdgxfjaiyb}; Frédéric Vivien {Frédéric Vivien Dblpbexdihc}
+@session Parallel Programming Models: Need, Study and Position Papers | 
+An empirical study to compare two parallel programming models | Lorin Hochstein {Lorin Hochstein Dblphfxbbih}; Victor R. Basili {Victor R. Basili Dblpbxvrbasili}
+The FG programming environment: good and good for you | Elena Riccio Davidson {Elena Riccio Davidson Dblpjcxced}
+Introducing the hydra parallel programming system | Franklin E. Powers Jr. {Franklin E. Powers Jr. Dblpadxfibi}; Gita Alaghband {Gita Alaghband Dblpaxgitaalaghband}
+An envolutionary path towards virtual shared memory with random access | Jonathan Leighton Brown {Jonathan Leighton Brown Dblpfdxbbei}; Sue Goudy {Sue Goudy Dblphdxdedf}; Mike Heroux {Mike Heroux Dblpcbxbace}; Shan Shan Huang {Shan Shan Huang Dblpeaxdafg}; Zhaofang Wen {Zhaofang Wen Dblpgbxedaa}
+@session Communication Networks | 
+Efficient parallel algorithms for dead sensor diagnosis and multiple access channels | Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}; Daniel S. Hirschberg {Daniel S. Hirschberg Dblphxdanielshirschberg}
+Conflict-free coloring for intervals: from offline to online | Amotz Bar-Noy {Amotz Bar-Noy Dblpbxamotzbarnoy}; Panagiotis Cheilaris {Panagiotis Cheilaris Dblpfgxebdc}; Shakhar Smorodinsky {Shakhar Smorodinsky Dblpgfxebdh}
+Packet-mode emulation of output-queued switches | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; David Hay {David Hay Dblpjhxcigh}; Isaac Keslassy {Isaac Keslassy Dblpgixcchg}
+On the communication complexity of randomized broadcasting in random-like graphs | Robert Elsässer {Robert Elsässer Dblpexrobertelsasser}
+@session Processing and Scheduling | 
+Modeling instruction placement on a spatial architecture | Martha Mercaldi {Martha Mercaldi Dblpmxmarthamercaldi}; Steven Swanson {Steven Swanson Dblpjhxdiig}; Andrew Petersen {Andrew Petersen Dblpchxeiciyb}; Andrew Putnam {Andrew Putnam Dblpifxficc}; Andrew Schwerin {Andrew Schwerin Dblpfcxbee}; Mark Oskin {Mark Oskin Dblpoxmarkoskin}; Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}
+Translating between itanium and sparc memory consistency models | Lisa Higham {Lisa Higham Dblphxlisahigham}; LillAnne Jackson {LillAnne Jackson Dblpbcxe}
+Strip packing with precedence constraints and strip packing with release times | John Augustine {John Augustine Dblpgjxcbfi}; Sudarshan Banerjee {Sudarshan Banerjee Dblpfixfjbd}; Sandy Irani {Sandy Irani Dblpixsandyirani}
+Power-aware scheduling for makespan and flow | David P. Bunde {David P. Bunde Dblpdaxcfjb}
+@session Graphs and Networks | 
+Tight bounds for the Min-Max boundary decomposition cost of weighted graphs | David Steurer {David Steurer Dblpfjxcfe}
+On space-stretch trade-offs: lower bounds | Ittai Abraham {Ittai Abraham Dblpdgxfhca}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}; Dahlia Malkhi {Dahlia Malkhi Dblpmxdahliamalkhi}
+On space-stretch trade-offs: upper bounds | Ittai Abraham {Ittai Abraham Dblpdgxfhca}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}; Dahlia Malkhi {Dahlia Malkhi Dblpmxdahliamalkhi}
+Towards small world emergence | Philippe Duchon {Philippe Duchon Dblpfbxeajf}; Nicolas Hanusse {Nicolas Hanusse Dblpggxfjde}; Emmanuelle Lebhar {Emmanuelle Lebhar Dblpbcxefhh}; Nicolas Schabanel {Nicolas Schabanel Dblpebxdcei}
+@session Routing and Scientific Applications | 
+Compact routing with additive stretch using distance labelings | Arthur Brady {Arthur Brady Dblphexfeai}; Lenore Cowen {Lenore Cowen Dblpcxlenorecowen}
+Semi-oblivious routing | Mohammad Taghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Robert D. Kleinberg {Robert D. Kleinberg Dblpkxrdkleinberg}; Tom Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+An implementation report for parallel triangular decompositions | Marc Moreno Maza {Marc Moreno Maza Dblpmxmarcmorenomaza}; Yuzhen Xie {Yuzhen Xie Dblpfaxdcjh}
+The cache-oblivious gaussian elimination paradigm: theoretical framework and experimental evaluation | Rezaul Alam Chowdhury {Rezaul Chowdhury Dblpafxddba}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+@session Distributed Computing | 
+A distributed O(1)-approximation algorithm for the uniform facility location problem | Joachim Gehweiler {Joachim Gehweiler Dblpihxfjff}; Christiane Lammersen {Christiane Lammersen Dblpicxdafa}; Christian Sohler {Christian Sohler Dblpehxceic}
+Playing push vs pull: models and algorithms for disseminating dynamic data in networks | R. C. Chakinala {R. C. Chakinala Dblpebxebjg}; Abishek Kumarasubramanian {Abishek Kumarasubramanian Dblpgexbbb}; Kofi A. Laing {Kofi A. Laing Dblplxkofialaing}; R. Manokaran {R. Manokaran Dblpfbxbaac}; C. Pandu Rangan {C. Pandu Rangan Dblprxcpandurangan}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}
+A performance analysis of local synchronization | Julia Lipman {Julia Lipman Dblpgdxbfbg}; Quentin F. Stout {Quentin F. Stout Dblpsxquentinfstout}
+Symmetric network computation | David Pritchard {David Pritchard Dblpcfxjhfh}; Santosh S. Vempala {Santosh S. Vempala Dblpvxsantoshvempala}
+@session Caches, Registers and Load Balancing | 
+The cache complexity of multithreaded cache oblivious algorithms | Matteo Frigo {Matteo Frigo Dblpebxgafc}; Volker Strumpen {Volker Strumpen Dblpadxejjj}
+Fault-tolerant semifast implementations of atomic read/write registers | Chryssis Georgiou {Chryssis Georgiou Dblpgxchryssisgeorgiou}; Nicolas C. Nicolaou {Nicolas C. Nicolaou Dblpjbxbdbc}; Alexander A. Shvartsman {Alexander A. Shvartsman Dblpsxalexanderashvartsman}
+Fair online load balancing | Niv Buchbinder {Niv Buchbinder Dblpeixebcd}; Joseph Naor {Joseph Naor Dblpnxjosephnaor}
+Deterministic load balancing and dictionaries in the parallel disk model | Mette Berger {Mette Berger Dblpgdxecjg}; Esben Rune Hansen {Esben Rune Hansen Dblpgcxcbdh}; Rasmus Pagh {Rasmus Pagh Dblppxrasmuspagh}; Mihai Patrascu {Mihai Patrascu Dblpaaxbgbd}; Milan Ruzic {Milan Ruzic Dblpfexddcj}; Peter Tiedemann {Peter Tiedemann Dblpbfxdeji}
+@session Peer-to-Peer Networks | 
+Distributed random digraph transformations for peer-to-peer networks | Peter Mahlmann {Peter Mahlmann Dblpidxgedj}; Christian Schindelhauer {Christian Schindelhauer Dblpsxchristianschindelhauer}
+Towards a scalable and robust DHT | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+@session Multicores, Multiprocessor Systems and Grids | 
+Energy implications of multiprocessor synchronization | Tali Moreshet {Tali Moreshet Dblpfcxeeai}; R. Iris Bahar {R. Iris Bahar Dblpgixdici}; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+Parallel depth first vs. work stealing schedulers on CMP architectures | Vasileios Liaskovitis {Vasileios Liaskovitis Dblpejxfjji}; Shimin Chen {Shimin Chen Dblpcxshiminchen}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Anastassia Ailamaki {Anastassia Ailamaki Dblpaxanastassiaailamaki}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; Limor Fix {Limor Fix Dblpcfxbibc}; Nikos Hardavellas {Nikos Hardavellas Dblphxnikolaoshardavellas}; Michael Kozuch {Michael Kozuch Dblpfjxfaaa}; Todd C. Mowry {Todd C. Mowry Dblpgfxebca}; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj}
+Minimizing peak energy on mesh-connected systems | Quentin F. Stout {Quentin F. Stout Dblpsxquentinfstout}
+Promoting cooperation in selfish grids | Krzysztof Rzadca {Krzysztof Rzadca Dblpbbxbbih}; Denis Trystram {Denis Trystram Dblpbfxgjjh}

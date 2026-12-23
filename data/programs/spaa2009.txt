@@ -1,0 +1,67 @@
+# SPAA 2009
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.jhu.edu/~spaa/2009/SPAA09-schedule.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 48 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Memory models: a case for rethinking parallel languages and hardware | Sarita V. Adve {Sarita V. Adve Dblpjhxebib}
+@keynote Emerging challenges and opportunities in parallel computing: the cretaceous redux? | Bruce Hendrickson {Bruce Hendrickson Dblphxbrucehendrickson}
+@session Industrial Applications of Algorithms (invited session) | Marcos Aguilera {Marcos K. Aguilera Dblpbaxffd}
+@invited The life and times of a zookeeper | Flavio Paiva Junqueira {Flavio Paiva Junqueira Dblpchxceae}; Benjamin C. Reed {Benjamin C. Reed Dblpfcxhdjj}
+@invited Cassandra: a structured storage system on a P2P network | Avinash Lakshman {Avinash Lakshman Dblpfgxfce}; Prashant Malik {Prashant Malik Dblpafxhcbe}
+@invited Pregel: a system for large-scale graph processing | Grzegorz Malewicz {Grzegorz Malewicz Dblpdbxbbif}; Matthew H. Austern {Matthew H. Austern Dblpgaxgeea}; Aart J. C. Bik {Aart J. C. Bik Dblphgxffci}; James C. Dehnert {James C. Dehnert Dblpicxigg}; Ilan Horn {Ilan Horn Dblpfhxhcaj}; Naty Leiser {Naty Leiser Dblpcgxhcbc}; Grzegorz Czajkowski {Grzegorz Czajkowski Dblpibxfgdf}
+@session Multiprocessor Scheduling | Cynthia Phillips {Cynthia A. Phillips Dblpbixbiah}
+Speed scaling of processes with arbitrary speedup curves on a multiprocessor | Ho-Leung Chan {Ho-Leung Chan Dblpabxeaff}; Jeff Edmonds {Jeff Edmonds Dblpexjeffedmonds}; Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs}
+The bell is ringing in speed-scaled multiprocessor scheduling | Gero Greiner {Gero Greiner Dblpfbxhcbe}; Tim Nonner {Tim Nonner Dblpjgxbfgi}; Alexander Souza {Alexander Souza Dblpjcxdgjf}
+Mapping filtering streaming applications with communication costs | Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}; Anne Benoit {Anne Benoit Dblpdixeefc}; Fanny Dufossé {Fanny Dufossé Dblpdfxhcbf}; Yves Robert {Yves Robert Dblprxyvesrobert}
+Scheduling to minimize staleness and stretch in real-time data warehouses | MohammadHossein Bateni {MohammadHossein Bateni Dblpccxehdj}; Lukasz Golab {Lukasz Golab Dblpecxdcjg}; Mohammad Taghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Howard J. Karloff {Howard J. Karloff Dblpeexfbig}
+@session Brief Announcements I | Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs}
+Brief announcement: parameterized maximum and average degree approximation in topic-based publish-subscribe overlay network design | Melih Onus {Melih Onus Dblpcdxghjd}; Andréa W. Richa {Andréa W. Richa Dblprxandreawricha}
+Brief announcement: selfishness in transactional memory | Raphael Eidenbenz {Raphael Eidenbenz Dblpbaxccig}; Roger Wattenhofer {Roger Wattenhofer Dblpwxrogerwattenhofer}
+At-most-once semantics in asynchronous shared memory | Sotiris Kentros {Sotiris Kentros Dblpahxeccd}; Aggelos Kiayias {Aggelos Kiayias Dblpehxdgic}; Nicolas C. Nicolaou {Nicolas C. Nicolaou Dblpjbxbdbc}; Alexander A. Shvartsman {Alexander A. Shvartsman Dblpsxalexanderashvartsman}
+@session Transactional Memory I | Victor Luchangco {Victor Luchangco Dblpdbxdbac}
+Towards transactional memory semantics for C++ | Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}; Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}; Robert Geva {Robert Geva Dblpdcxbdfd}; Yang Ni {Yang Ni Dblphaxhhg}; Adam Welc {Adam Welc Dblpfexddbd}
+On avoiding spare aborts in transactional memory | Idit Keidar {Idit Keidar Dblpkxiditkeidar}; Dmitri Perelman {Dmitri Perelman Dblphcxhcbi}
+Inherent limitations on disjoint-access parallel implementations of transactional memory | Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Eshcar Hillel {Eshcar Hillel Dblpcexeja}; Alessia Milani {Alessia Milani Dblpicxdgfe}
+@session Concurrency Mechanisms | Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}
+Reducers and other Cilk++ hyperobjects | Matteo Frigo {Matteo Frigo Dblpebxgafc}; Pablo Halpern {Pablo Halpern Dblpiexhcbf}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Stephen Lewin-Berlin {Stephen Lewin-Berlin Dblpjaxhcbf}
+Beyond nested parallelism: tight bounds on work-stealing overheads for parallel futures | Daniel Spoonhower {Daniel Spoonhower Dblpfbxeihh}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Robert Harper {Robert Harper Dblphxrobertharper}
+Scalable reader-writer locks | Yossi Lev {Yossi Lev Dblpchxfdji}; Victor Luchangco {Victor Luchangco Dblpdbxdbac}; Marek Olszewski {Marek Olszewski Dblpiexfbej}
+The weakest failure detector for wait-free dining under eventual weak exclusion | Srikanth Sastry {Srikanth Sastry Dblpdjxbafa}; Scott M. Pike {Scott M. Pike Dblpaixejdi}; Jennifer L. Welch {Jennifer L. Welch Dblpwxjenniferlwelch}
+@session Brief Announcements: Performance of Parallel Algorithms | Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}
+Brief announcement: low depth cache-oblivious sorting | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Harsha Vardhan Simhadri {Harsha Vardhan Simhadri Dblpbdxhcbg}
+Brief announcement: a lower bound for depth-restricted work stealing | Jim Sukha {Jim Sukha Dblpegxgeia}
+Brief announcement: TeraByte TokuSampleSort sorts 1TB in 197s | Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}
+@session Graph Labeling/Coloring | Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs}
+Weak graph colorings: distributed algorithms and applications | Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}
+On randomized representations of graphs using short labels | Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}; Amos Korman {Amos Korman Dblpeixeiii}
+Routing without ordering | Bernadette Charron-Bost {Bernadette Charron-Bost Dblpfaxcfji}; Antoine Gaillard {Antoine Gaillard Dblpgaxdcaf}; Jennifer L. Welch {Jennifer L. Welch Dblpwxjenniferlwelch}; Josef Widder {Josef Widder Dblpbfxdddj}
+On the complexity of the regenerator placement problem in optical networks | Michele Flammini {Michele Flammini Dblpfxmicheleflammini}; Alberto Marchetti-Spaccamela {Alberto Marchetti-Spaccamela Dblpmxalbertomarchettispaccamela}; Gianpiero Monaco {Gianpiero Monaco Dblpcixeagj}; Luca Moscardelli {Luca Moscardelli Dblpcfxbfcd}; Shmuel Zaks {Shmuel Zaks Dblpfaxfjdc}
+@session Brief Announcements: Algorithms Meets Hardware | Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}
+Brief announcement: performance potential of an easy-to-program PRAM-on-chip prototype versus state-of-the-art processor | George C. Caragea {George C. Caragea Dblpecxhcbh}; A. Beliz Saybasili {A. Beliz Saybasili Dblpcdxhcbf}; Xingzhi Wen {Xingzhi Wen Dblpbaxbfje}; Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Brief announcement: the impact of classical electronics constraints on a solid-state logical qubit memory | James E. Levy {James E. Levy Dblpadxhcbg}; Anand Ganti {Anand Ganti Dblpfcxfji}; Cynthia A. Phillips {Cynthia A. Phillips Dblpbixbiah}; Benjamin R. Hamlet {Benjamin R. Hamlet Dblpfcxhcbh}; Andrew J. Landahl {Andrew J. Landahl Dblphcxhcbe}; Thomas M. Gurrieri {Thomas M. Gurrieri Dblpjcxhcbg}; Robert D. Carr {Robert D. Carr Dblpfcxgagh}; Malcolm S. Carroll {Malcolm S. Carroll Dblpijxhcbg}
+@session Network Organization and Design | Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+Finding similar users in social networks: extended abstract | Aviv Nisgav {Aviv Nisgav Dblpaaxecie}; Boaz Patt-Shamir {Boaz Patt-Shamir Dblpccxcifi}
+A randomized, o(log w)-depth 2 smoothing network | Marios Mavronicolas {Marios Mavronicolas Dblpmxmmavronicolas}; Thomas Sauerwald {Thomas Sauerwald Dblpadxfgii}
+Field-split parallel architecture for high performance multi-match packet classification using FPGAs | Weirong Jiang {Weirong Jiang Dblpigxgfdd}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+Distributed algorithms for QoS load balancing | Heiner Ackermann {Heiner Ackermann Dblpeaxbcbe}; Simon Fischer {Simon Fischer Dblpfxsimonfischer}; Martin Hoefer {Martin Hoefer Dblphxmartinhoefer}; Marcel Schöngens {Marcel Schöngens Dblpbjxhcbg}
+@session Transactional Memory II | Tatiana Shpeisman {Tatiana Shpeisman Dblpibxgfcb}
+NZTM: nonblocking zero-indirection transactional memory | Fuad Tabba {Fuad Tabba Dblpgcxhcbg}; Mark Moir {Mark Moir Dblpmxmarkmoir}; James R. Goodman {James R. Goodman Dblpgxjamesrgoodman}; Andrew W. Hay {Andrew W. Hay Dblpccxhcbe}; Cong Wang {Cong Wang Dblpbixchhb}
+Optimizing transactions for captured memory | Aleksandar Dragojevic {Aleksandar Dragojevic Dblpjexhagb}; Yang Ni {Yang Ni Dblphaxhhg}; Ali-Reza Adl-Tabatabai {Ali-Reza Adl-Tabatabai Dblpaxaradltabatabai}
+A lightweight in-place implementation for software thread-level speculation | Cosmin E. Oancea {Cosmin E. Oancea Dblpgjxcajc}; Alan Mycroft {Alan Mycroft Dblpmxalanmycroft}; Tim Harris {Tim Harris Dblpgbxdide}
+@session High-Performance Parallel Computation | Vitus Leung {Vitus J. Leung Dblphhxgfje}
+Parallel sparse matrix-vector and matrix-transpose-vector multiplication using compressed sparse blocks | Aydin Buluç {Aydin Buluç Dblpiaxbffc}; Jeremy T. Fineman {Jeremy T. Fineman Dblpdhxcigi}; Matteo Frigo {Matteo Frigo Dblpebxgafc}; John R. Gilbert {John R. Gilbert Dblpgxjohnrgilbert}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+Communication-optimal parallel and sequential Cholesky decomposition: extended abstract | Grey Ballard {Grey Ballard Dblpjfxdahf}; James Demmel {James Demmel Dblpdxjdemmel}; Olga Holtz {Olga Holtz Dblpdfxcfeh}; Oded Schwartz {Oded Schwartz Dblpbixgeej}
+Dynamic external hashing: the limit of buffering | Zhewei Wei {Zhewei Wei Dblpjexecga}; Ke Yi {Ke Yi Dblpedxbcbjyb}; Qin Zhang {Qin Zhang Dblpefxehyb}
+@session Local Distributed Computation | Victor Luchangco {Victor Luchangco Dblpdbxdbac}
+An optimal local approximation algorithm for max-min linear programs | Patrik Floréen {Patrik Floréen Dblphdxgjhd}; Joel Kaasinen {Joel Kaasinen Dblpcixffge}; Petteri Kaski {Petteri Kaski Dblpebxgjii}; Jukka Suomela {Jukka Suomela Dblpiaxbhhc}
+Gradient clock synchronization in dynamic networks | Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}; Thomas Locher {Thomas Locher Dblpffxeceh}; Rotem Oshman {Rotem Oshman Dblpacxcaaf}
+@session Fault Tolerance and Reliability | Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}
+Remote storage with byzantine servers | Marcos Kawazoe Aguilera {Marcos K. Aguilera Dblpbaxffd}; Ram Swaminathan {Ram Swaminathan Dblphixdfeh}
+Locally scalable randomized consensus for synchronous crash failures | Bogdan S. Chlebus {Bogdan S. Chlebus Dblpahxfcab}; Dariusz R. Kowalski {Dariusz R. Kowalski Dblpedxgbaj}
+A DoS-resilient information system for dynamic data management | Matthias Baumgart {Matthias Baumgart Dblpgfxejcjyb}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Stefan Schmid {Stefan Schmid Dblpfixdcijyb}
+Classifying peer-to-peer network coding schemes | Christian Ortolf {Christian Ortolf Dblpadxhcbj}; Christian Schindelhauer {Christian Schindelhauer Dblpsxchristianschindelhauer}; Arne Vater {Arne Vater Dblpdaxhcbh}
+@session Scheduling and Resource Management | Vitus Leung {Vitus J. Leung Dblphhxgfje}
+Buffer management for colored packets with deadlines | Yossi Azar {Yossi Azar Dblpaxyazar}; Uriel Feige {Uriel Feige Dblpfxurielfeige}; Iftah Gamzu {Iftah Gamzu Dblpdjxcjcc}; Thomas Moscibroda {Thomas Moscibroda Dblpmxthomasmoscibroda}; Prasad Raghavendra {Prasad Raghavendra Dblpgjxdheg}
+Competitive buffer management for multi-queue switches in qos networks using packet buffering algorithms | Koji M. Kobayashi {Koji M. Kobayashi Dblpbfdxiaee}; Shuichi Miyazaki {Shuichi Miyazaki Dblpmxshuichimiyazaki}; Yasuo Okabe {Yasuo Okabe Dblpgixeacc}
+Approximation algorithms for time-constrained scheduling on line networks | Harald Räcke {Harald Räcke Dblpajxbjbb}; Adi Rosén {Adi Rosén Dblprxadirosen}
+Power-aware online file allocation in mobile ad hoc networks: [extended abstract] | Jan Mehler {Jan Mehler Dblphdxhcbh}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}

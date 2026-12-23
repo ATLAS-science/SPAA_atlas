@@ -1,0 +1,19 @@
+# Student Spotlight 2026 (1st Student Spotlight), held with SPAA 2026
+# source: https://icalppodcspaa2026.cs.rhul.ac.uk/program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Naama Ben-David {Naama Ben-David Dblpbgfxahgf} [organizer]; Hanna Komlós {Hanna Komlós Dblpdbfxejja} [organizer]
+@session Programme | 
+@talk Distributed Computability with Automata Theory | Yannis Coutouly {Yannis Coutouly Dblpdeexfjhi}
+@talk Compress or Random: Bipartite Matching is in Catalytic Logspace, and more | Aryan Agarwala {Aryan Agarwala Dblpdjfxgeid}
+@talk Distributed MIS Algorithms for Rational Agents using Games | Nithin Salevemula {Nithin Salevemula Dblpecdxhjeh}
+@talk Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing | Xinjian Jiang
+@talk Synchronization in Anonymous Networks Under Arbitrary Dynamics | Anya Chaturvedi {Anya Chaturvedi Dblpcgexjhdd}
+@talk Consensus Time in 3-Majority and 2-Choices Is Determined by the Maximum Initial Opinion Density | Niccolò D'Archivio {Niccolò D'Archivio Dblpdgjxehcc}
+@talk Safe Diameter-Free Consensus in Granular Synchrony | Hadar Matlaw
+@talk TEE is not a Healer, TEE-Rex is | Sadegh Keshavarzi {Sadegh Keshavarzi Dblpdiaxggdj}
+@talk History-Independent Concurrent Hash Tables | Noa Schiller {Noa Schiller Dblpcibxichc}
+@talk Workload Informed Concurrent Priority Queue Design | Olivia Grimes {Olivia Grimes Dblpdfcxefaj}
+@talk Flexible Lock-Free Locks | Yael Zak
+@talk Machine Verification of Concurrent Fast Arrays | Evan Lucca {Evan Lucca Dblpedjxeehb}

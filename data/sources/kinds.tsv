@@ -1,0 +1,44 @@
+# Records that are not research papers of SPAA. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# keynote, invited, panel: talks printed in the proceedings; poster: the posters of 2008; skip: a correction to a paper of the year before, not shown.
+# key, kind, year, pages, title
+conf/spaa/Varghese98	invited	1998	1-2	Algorithmic Problems in Internet Research (Abstract).
+conf/spaa/Culler98	invited	1998	3	High Performance Clusters (Abstract): State of the Art and Challenges Ahead.
+conf/spaa/Manber98	invited	1998	4	How to Find It: Research Issues in Distributed Search (Abstract).
+conf/spaa/Garcia-MolinaLWZ98	invited	1998	77	Distributed and Parallel Computing Issues in Data Warehousing (Abstract).
+conf/spaa/Demmel99	invited	1999	43	Making Sparse Matrix Computations Scalable (Invited Talk Abstract).
+conf/spaa/Lowney06	invited	2006	113	Why Intel is designing multi-core processors.
+conf/spaa/Moreno06	invited	2006	328	Chip-level integration: the new frontier for microprocessor architecture.
+conf/spaa/MoirMN08	poster	2008	362	The adaptive transactional memory test platform: a tool for experimenting with transactional code for rock (poster).
+conf/spaa/ChungSBMMKO08	poster	2008	363	Improving software concurrency with hardware-assisted memory snapshot.
+conf/spaa/AlsalihIRX08	poster	2008	364	Distributed voronoi diagram computation in wireless sensor networks.
+conf/spaa/WeiY08	poster	2008	365	Directed transmission method, a fully asynchronous approach to solve sparse linear systems in parallel.
+conf/spaa/ChungBBSKO08	poster	2008	366	Ased: availability, security, and debugging support usingtransactional memory.
+conf/spaa/Adve09	keynote	2009	45	Memory models: a case for rethinking parallel languages and hardware.
+conf/spaa/JunqueiraR09	invited	2009	46	The life and times of a zookeeper.
+conf/spaa/LakshmanM09	invited	2009	47	Cassandra: a structured storage system on a P2P network.
+conf/spaa/MalewiczABDHLC09	invited	2009	48	Pregel: a system for large-scale graph processing.
+conf/spaa/Hendrickson09	keynote	2009	130	Emerging challenges and opportunities in parallel computing: the cretaceous redux?
+conf/spaa/Ailamaki10	keynote	2010	40	Database systems in the multicore era.
+conf/spaa/Fox10	keynote	2010	144	Algorithms and application for grids and clouds.
+conf/spaa/SastryPW09a	skip	2010	365	Corrigendum: weakest failure detector for wait-free dining under eventual weak exclusion.
+conf/spaa/Rajwar12	keynote	2012	37	In search of parallel dimensions.
+conf/spaa/Lea12	keynote	2012	150	Abstraction failures in concurrent programming.
+conf/spaa/Kuhn14	keynote	2014	1	A distributed perspective on graph connectivity and cuts.
+conf/spaa/Maggs14	keynote	2014	246	A universal approach to data center network design.
+conf/spaa/Boehm15	keynote	2015	55	Myths and Misconceptions about Threads.
+conf/spaa/Miller15	keynote	2015	181	The Revolution in Graph Theoretic Optimization Problems.
+conf/spaa/Jordan16	keynote	2016	47	On Computational Thinking, Inferential Thinking and Data Science.
+conf/spaa/Shavit16	keynote	2016	211	A Multicore Path to Connectomics-on-Demand.
+conf/spaa/Indyk17	keynote	2017	1	Beyond P vs. NP: Quadratic-Time Hardness for Big Data Problems.
+conf/spaa/Blelloch17	keynote	2017	141	Some Sequential Algorithms are Almost Always Parallel.
+conf/spaa/Leiserson18	keynote	2018	53	The Resurgence of Software Performance Engineering.
+conf/spaa/Bader18	keynote	2018	193	Massive-scale Streaming Analytics: Models, Parallelism, & Real-world Applications.
+conf/spaa/Even19	keynote	2019	47	Asymptotically Optimal Filters.
+conf/spaa/BlellochDMVY21	panel	2021	1-7	SPAA'21 Panel Paper: Architecture-Friendly Algorithms versus Algorithm-Friendly Architectures.
+conf/spaa/Kepner22	keynote	2022	61	Keynote Talk: Large Scale Parallel Sparse Matrix Streaming Graph/Network Analysis.
+conf/spaa/Thompson22	keynote	2022	231	Keynote Talk: Algorithm Improvement: How Fast Has It Been and How Much Farther Can It Go?
+conf/spaa/Blelloch23	keynote	2023	63	Are Parallel Algorithms Ready for Prime Time?
+conf/spaa/KuszmaulL23	keynote	2023	285-286	The Connection Machine CM-5, Moore's Law, and the Future of Computational Performance.
+conf/spaa/Sanders26	keynote	2026	180-181	Keynote Talk: Parallel Algorithm Engineering Reconsidered.
+conf/spaa/Gibbons26	invited	2026	473	Keynote Talk: Lessons Learned from Four Decades of Parallel Computing.
+conf/spaa/Tarjan26	keynote	2026	560	Keynote Talk: Highly Asynchronous Concurrency in Data Structures.

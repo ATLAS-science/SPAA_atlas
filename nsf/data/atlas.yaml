@@ -1,0 +1,23 @@
+# Settings of the Principles of Parallel Computation atlas. It has no repository of its own: it lives in the folder nsf/ of the SPAA atlas,
+# and its page is docs/nsf/ (build: ATLAS_SUB=nsf).
+id: nsf
+short: "Principles of Parallel Computation"
+name: "NSF Workshop on Research Directions in the Principles of Parallel Computation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SPAA_atlas
+site: https://atlas-science.github.io/SPAA_atlas/nsf/
+intro: >-
+  Every circle is a person who took part in Principles of Parallel Computation, the NSF Workshop on Research Directions in the Principles of Parallel Computation:
+  a workshop of the US National Science Foundation (NSF) on one question: what should research on parallel computing do next?.
+  It met in Pittsburgh in 2012, on the day after SPAA.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (http://www.cs.cmu.edu/~guyb/spaa/2012/workshop.html).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,297 @@
+{
+ "year": 2012,
+ "source": "https://spaa.acm.org/2012/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "In search of parallel dimensions",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Abstraction failures in concurrent programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Time vs. space trade-offs for rendezvous in trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Allowing each node to communicate only once in a distributed system: shared whiteboard models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal and competitive runtime bounds for continuous, local gathering of mobile robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online multi-robot exploration of grid graphs with rectangular obstacles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delegation and nesting in best-effort hardware transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design, verification and applications of a new read-write lock algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A lock-free B+tree",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: the problem based benchmark suite",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: subgraph isomorphism on a multithreaded shared memory architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: efficient cache oblivious algorithms for randomized divide-and-conquer on the multicore model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: strong scaling of matrix multiplication algorithms and memory-independent communication lower bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: on the complexity of the minimum latency scheduling problem on the euclidean plane",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel and I/O efficient set covering algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A scalable framework for heterogeneous GPU-based clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster and simpler width-independent parallel algorithms for positive semidefinite programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deterministic multi-channel information exchange",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-performance RMA-based broadcast on the intel SCC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The impact of the power law exponent on the behavior of a dynamic epidemic type process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discovery through gossip",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SALSA: scalable and low synchronization NUMA-aware algorithm for producer-consumer pools",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A non-blocking internal binary search tree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for restricted-use objects: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: towards a communication optimal fast multipole method and its implications at exascale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: application-sensitive QoS scheduling in storage servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: a GPU accelerated iterated local search TSP solver",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: speedups for parallel graph triconnectivity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Communication-optimal parallel algorithm for strassen's matrix multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel probabilistic tree embeddings, k-median, and buy-at-bulk network design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A parallel buffer tree",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A(3/2+ε) approximation algorithm for scheduling moldable and non-moldable parallel tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-conscious scheduling of streaming applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-clairvoyant weighted flow time scheduling with rejection penalty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal scheduling mechanisms for deadline-sensitive jobs in large computing clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hedonic clustering games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enforcing efficient equilibria in network design games via subsidies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memory-mapping support for reducer hyperobjects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the cost of composing shared-memory algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Greedy sequential maximal independent set and matching are parallel on average",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient computation of distance sketches in distributed networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling in wireless networks with rayleigh-fading interference",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

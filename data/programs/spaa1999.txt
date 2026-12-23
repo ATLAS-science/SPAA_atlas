@@ -1,0 +1,30 @@
+# SPAA 1999
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Time-Constrained Scheduling of Weighted Packets on Trees and Meshes | Micah Adler {Micah Adler Dblpaxmicahadler}; Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}; Rajmohan Rajaraman {Rajmohan Rajaraman Dblprxrrajaraman}; Adi Rosén {Adi Rosén Dblprxadirosen}
+Scheduling Optimization for Resource-Intensive Web Requests on Server Clusters | Huican Zhu {Huican Zhu Dblpehxbegh}; Ben Smith {Ben Smith Dblpbaxegae}; Tao Yang {Tao Yang Dblpghxbbcayj}
+Efficient Approximation Algorithms for Scheduling Malleable Tasks | Grégory Mounié {Grégory Mounié Dblpmxgregorymounie}; Christophe Rapine {Christophe Rapine Dblpegxhhg}; Denis Trystram {Denis Trystram Dblpbfxgjjh}
+Simple Competitive Request Scheduling Strategies | Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Marco Riedel {Marco Riedel Dblpejxbfif}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}
+@invited Making Sparse Matrix Computations Scalable (Invited Talk Abstract) | James Demmel {James Demmel Dblpdxjdemmel}
+Post-Mortem Black-Box Correctness Tests for Basic Parallel Data Structures | Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; John L. Bruno {John L. Bruno Dblpbxjohnlbruno}; Steven Phillips {Steven Phillips Dblpcixbehe}
+Some Compact Layouts of the Butterfly | Yefim Dinitz {Yefim Dinitz Dblpcixbbjh}; Shimon Even {Shimon Even Dblpexshimoneven}; Roni Kupershtok {Roni Kupershtok Dblpdaxeifj}; Maria Zapolotsky {Maria Zapolotsky Dblpaxmartishchevz}
+Sorting and Counting Networks of Small Depth and Arbitrary Width | Costas Busch {Costas Busch Dblpdixbcgi}; Maurice Herlihy {Maurice Herlihy Dblphxmauriceherlihy}
+Communication-Processor Tradeoffs in Limited Resources PRAM | Adnan Agbaria {Adnan Agbaria Dblpdixgaab}; Yosi Ben-Asher {Yosi Ben-Asher Dblpbxybenasher}; Ilan Newman {Ilan Newman Dblpnxilannewman}
+Scheduling Threads for Low Space Requirement and Good Locality | Girija J. Narlikar {Girija J. Narlikar Dblpnxgirijajnarlikar}
+A Closer Look at Coscheduling Approaches for a Network of Workstations | Shailabh Nagar {Shailabh Nagar Dblpaexdehi}; Ajit Banerjee {Ajit Banerjee Dblpghxcjga}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}; Chita R. Das {Chita R. Das Dblpdxchitardas}
+Experience with an Adaptive Globally-Synchronizing Clock Algorithm | Cheng Liao {Cheng Liao Dblpadxgejh}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Douglas W. Clark {Douglas W. Clark Dblpcxdouglaswclark}
+BOS is Boss: A Case for Bulk-Synchronous Object Systems | Mark W. Goudreau {Mark W. Goudreau Dblpdgxejeh}; Kevin J. Lang {Kevin J. Lang Dblpghxejii}; Girija J. Narlikar {Girija J. Narlikar Dblpnxgirijajnarlikar}; Satish Rao {Satish Rao Dblprxsrao}
+A Comparison of Scalable Superscalar Processors | Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}; Dana S. Henry {Dana S. Henry Dblpigxfbeb}; Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}
+A System-Level Specification Framework for I/O Architectures | Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; Anne Condon {Anne Condon Dblpcxannecondon}; Manoj Plakal {Manoj Plakal Dblpfbxejcf}; Daniel J. Sorin {Daniel J. Sorin Dblpchxcage}
+On the Scheduling of Variable Latency Functional Units | Silvia M. Müller {Silvia M. Müller Dblpebxggic}
+Optimal Replacements in Caches with Two Miss Costs | Jaeheon Jeong {Jaeheon Jeong Dblpgjxggf}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+Data Management in Networks: Experimental Evaluation of a Provably Good Strategy | Christof Krick {Christof Krick Dblpfgxecdd}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Harald Räcke {Harald Räcke Dblpajxbjbb}; Berthold Vöcking {Berthold Vöcking Dblpvxbertholdvocking}; Matthias Westermann {Matthias Westermann Dblpwxmatthiaswestermann}
+Randomized and Adversarial Load Balancing | Petra Berenbrink {Petra Berenbrink Dblpbxpetraberenbrink}; Tom Friedetzky {Tom Friedetzky Dblpfxtomfriedetzky}; Angelika Steger {Angelika Steger Dblpsxangelikasteger}
+All-to-All Routing and Coloring in Weighted Trees of Rings | Bruno Beauquier {Bruno Beauquier Dblpdexeac}; Stephane Perennes {Stephane Perennes Dblppxstephaneperennes}; David Tóth {David Tóth Dblphdxcgji}
+Tradeoffs Between Parallelism and Fill in Nested Dissection | Claudson F. Bornstein {Claudson F. Bornstein Dblpjdxgfje}; Bruce M. Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+Selecting Tile Shape for Minimal Execution Time | Karin Högstedt {Karin Högstedt Dblpbhxgbhc}; Larry Carter {Larry Carter Dblpcxlarrycarter}; Jeanne Ferrante {Jeanne Ferrante Dblpfxjeanneferrante}
+Efficient Parallel Solutions of Linear Algebraic Circuits | Yosi Ben-Asher {Yosi Ben-Asher Dblpbxybenasher}; Gadi Haber {Gadi Haber Dblpcixcjj}
+Recursive Array Layouts and Fast Parallel Matrix Multiplication | Siddhartha Chatterjee {Siddhartha Chatterjee Dblpcxsiddharthachatterjee}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}; Praveen K. Patnala {Praveen K. Patnala Dblpdfxehbj}; Mithuna Thottethodi {Mithuna Thottethodi Dblpgixbbdi}
+A Simple and Efficient Parallel Disk Mergesort | Rakesh D. Barve {Rakesh D. Barve Dblpfhxgcei}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+Multidimensional, Multiprocessor, Out-of-Core FFTs | Lauren M. Baptist {Lauren M. Baptist Dblpjexcbgi}; Thomas H. Cormen {Thomas H. Cormen Dblpcxthcormen}
+Fundamental Control Algorithms in Mobile Networks | Kostas P. Hatzis {Kostas P. Hatzis Dblpdfxihg}; George P. Pentaris {George P. Pentaris Dblpijxedfj}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}; Vasilis T. Tampakas {Vasilis T. Tampakas Dblpajxiaf}; Richard B. Tan {Richard B. Tan Dblpchxeda}

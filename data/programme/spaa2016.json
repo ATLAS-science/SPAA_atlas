@@ -1,0 +1,357 @@
+{
+ "year": 2016,
+ "source": "https://easychair.org/smart-program/SPAA2016/",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "On Computational Thinking, Inferential Thinking and Data Science",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "A Multicore Path to Connectomics-on-Demand",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Shuffles and Circuits: (On Lower Bounds for Modern Parallel Computation)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Algorithms for Summing Floating-Point Numbers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized Approximate Nearest Neighbor Search with Limited Adaptivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Encoding Short Ranges in TCAM Without Expansion: Efficient Algorithm and Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling Parallel Computation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extending the Nested Parallel Model to the Nested Dataflow Model with Provably Efficient Schedulers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Practical Solution to the Cactus Stack Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latency-Hiding Work Stealing: Scheduling Interacting Parallel Computations with Work Stealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably Good and Practically Efficient Parallel Race Detection for Fork-Join Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Dynamic Determinacy Race Detection for Task Parallelism with Futures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional Memory and Beyond",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "RUBIC: Online Parallelism Tuning for Co-located Transactional Memory Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending TM Primitives using Low Level Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigating the Performance of Hardware Transactions on a Multi-Socket Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Transactional Data Structure Libraries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cache-Adaptive Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Algorithms for Asymmetric Read-Write Costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Preserving Happens-before in Persistent Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Approximating the I/O Complexity of One-Shot Red-Blue Pebbling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "General Profit Scheduling and the Power of Migration on Heterogeneous Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Power of Migration in Online Machine Minimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fair Online Scheduling for Selfish Jobs on Heterogeneous Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling Parallelizable Jobs Online to Minimize the Maximum Flow Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A QPTAS for Non-preemptive Speed-scaling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling and Resource Allocation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust and Probabilistic Failure-Aware Placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Flexible Resource Allocation for Clouds and All-Optical Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clairvoyant Dynamic Bin Packing for Job Scheduling with Minimum Server Usage Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Improved Approximation Algorithms for Scheduling Co-Flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelism in Randomized Incremental Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Energy Optimization of Memory Intensive Parallel Workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms III",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Just Join for Parallel Ordered Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Equivalence Class Sorting: Algorithms, Lower Bounds, and Distribution-Based Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Approaches to the String Matching Problem on the GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: MIC++: Accelerating Maximal Information Coefficient Calculation with GPUs and FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Robots, Amoebots, and Cobras (Oh my!)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Universal Shape Formation for Programmable Matter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotically Optimal Gathering on a Grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Bounds for Coalescing-Branching Random Walks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Concurrent Data Structures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lock-free Transactions without Rollbacks for Linked Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent Search Data Structures Can Be Blocking and Practically Wait-Free",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Robust Memory Reclamation for Concurrent Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Benchmarking Concurrent Priority Queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Fast Concurrent Cuckoo Kick-Out Eviction Schemes for High-Density Tables",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Family Holiday Gathering Problem or Fair and Periodic Scheduling of Independent Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Election vs. Selection: How Much Advice is Needed to Find the Largest Node in a Graph?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Distributed Algorithms for Fault-Tolerant Tree Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Applications of Uniform Sampling: Densest Subgraph and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Relaxed Byzantine Vector Consensus",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Cost of Unknown Diameter in Dynamic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Churn- and DoS-resistant Overlay Networks Based on Network Reconfiguration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Distributed Algorithms for Connectivity and MST in Large Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A Tight Distributed Algorithm for All Pairs Shortest Paths and Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Graph Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel Shortest Paths Using Radius Stepping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Metric Tree Embedding based on an Algebraic View on Moore-Bellman-Ford",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Packet Scheduling for CIOQ and Buffered Crossbar Switches",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

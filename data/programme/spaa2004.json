@@ -1,0 +1,281 @@
+{
+ "year": 2004,
+ "source": "https://spaa.acm.org/2004/program-2004.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Routing I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On delivery times in packet networks under adversarial traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive channel queue routing on k-ary n-cubes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compact name-independent routing with minimum stretch",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Peer-to-Peer Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Object location in realistic networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple efficient load balancing algorithms for peer-to-peer systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consistent and compact data management in distributed storage systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometric generalizations of the power of two choices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caching I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fighting against two adversaries: page migration in dynamic networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online hierarchical cooperative caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New results on web caching with request reordering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Packet-mode policies for input-queued switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelism versus memory allocation in pipelined router forwarding engines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for graph embeddings and combinatorial preconditioners",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Balanced graph partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bi-criteria algorithm for scheduling jobs on cluster platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-the-fly maintenance of series-parallel relationships in fork-join multithreaded programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An NC algorithm for finding a maximal acyclic set in a graph",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling against an adversarial network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On achieving optimized capacity utilization in application overlay networks with multiple competing sessions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pagoda: a dynamic overlay network for routing, data management, and multicasting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithmic Game Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sharing the cost of multicast transmissions in wireless networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Selfish load balancing and atomic congestion games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to route and tax selfish unsplittable traffic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Shared Memory and Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A scalable lock-free stack algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DCAS is not a silver bullet for nonblocking algorithm design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient orchestration of sub-word parallelism in media processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caching II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effectively sharing a cache among threads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-oblivious shortest paths in graphs using buffer heap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online algorithms for prefetching and caching on parallel disks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SPAA Revue",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved combination of online algorithms for acceptance and rejection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time complexity of practical parallel steiner point insertion algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The inherent queuing delay of parallel packet switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient search in unstructured peer-to-peer networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The potential in energy efficiency of a speculative chip-multiprocessor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online algorithms for network design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expansion properties of (secure) wireless networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The effect of faults on network expansion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Computation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic analysis of the arrow distributed protocol",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal early stopping uniform consensus in synchronous systems with process omission failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Writing-all deterministically and optimally using a non-trivial number of asynchronous processors",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

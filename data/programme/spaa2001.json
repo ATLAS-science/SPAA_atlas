@@ -1,0 +1,354 @@
+{
+ "year": 2001,
+ "source": "https://www.cs.jhu.edu/~spaa/2001/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Routing I",
+   "chairs": [
+    "Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compact routing schemes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Routing without flow control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast, minimal and oblivious routing algorithms on the mesh with bounded queues",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing II",
+   "chairs": [
+    "Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "One-to-Many routing on the mesh",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple on-line algorithms for the maximum disjoint paths problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitve buffer management for shared-memory switches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SPAA Revue I",
+   "chairs": [
+    "Guy Blelloch {Guy E. Blelloch Dblpbxgeblelloch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "D-CAT: A distributed channel allocation strategy based on a threshold scheme for cellular mobile networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A note on cycle covering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pursuit and evasion on a ring: An infinite hierarchy for parallel real--time systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling tasks with small communication delays for clusters of processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Library support for orthogonal processor groups",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The push tree problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel controlled conspiracy number search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks",
+   "chairs": [
+    "Christos Kaklamanis {Christos Kaklamanis Dblpkxchristoskaklamanis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tradeoffs between knowledge and time of communication in geometric radio networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Attack propagation in networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic resource discovery in distributed networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latency effects on reachability in large-scale peer-to-peer networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture and Programming Models",
+   "chairs": [
+    "Nancy Amato {Nancy M. Amato Dblpaxnmamato}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards a first vertical prototyping of an extremely fine-grained parallel programming approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A cost effective architecture for vectorizable numerical and multimedia applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatable verification of sequential consistency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Management and Program Control",
+   "chairs": [
+    "Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Room synchronizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A simple, fast and scalable non-blocking concurrent FIFO queue for shared memory multiprocessor systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational power of pipelined memory hierarchies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal semi-oblique tiling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SPAA Revue II",
+   "chairs": [
+    "Nancy Amato {Nancy M. Amato Dblpaxnmamato}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On tiling space-time mapped loop nests",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A parallel block algorithm for exact triangularization of rectangular matrices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eventually consistent failure detectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding strongly connected components in parallel in particle transport sweeps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A work-optimal CGM algorithm for the LIS problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling weakly consistent memories with locks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The power of duality for prefetching and sorting with parallel disks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Discrete Algorithms",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding large independent sets of hypergraphs in parallel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Columnsort lives! an efficient out-of-core sorting program",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient parallel exponentiation in GF(2n) using normal basis representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Guy Blelloch {Guy E. Blelloch Dblpbxgeblelloch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stability and non-stability of the FIFO protocol",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-contention depth-first scheduling of parallel computations with write-once synchronization variables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling on hierarchical clusters using malleable tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling best-effort and real-time pipelined applications on time-shared clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Management",
+   "chairs": [
+    "Phil Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal prefetching and caching for parallel I/O systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ordering disks for double erasure codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for data management in networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A data tracking scheme for general networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Algorithms",
+   "chairs": [
+    "Michel Cosnard {Michel Cosnard Dblpcxmichelcosnard}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New spectral bounds on k-partitioning of graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient quantum algorithms for some instances of the non-Abelian hidden subgroup problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards practical deteministic write-all algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating simple functions on the union of data streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault Tolerance",
+   "chairs": [
+    "Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomized k-set agreement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Periodic, random-fault-tolerant correction networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphexdaaf": "74/3005",
+  "Dblphxfmaufderheide": "h/FMaufderHeide",
+  "Dblpbxgeblelloch": "b/GEBlelloch",
+  "Dblpkxchristoskaklamanis": "k/ChristosKaklamanis",
+  "Dblpaxnmamato": "a/NMAmato",
+  "Dblpajxfbbd": "09/5113",
+  "Dblpgxphillipbgibbons": "g/PhillipBGibbons",
+  "Dblpcxmichelcosnard": "c/MichelCosnard"
+ }
+}

@@ -1,0 +1,42 @@
+# SPAA 1996
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Towards Efficiency and Portability: Programming with the BSP Model | Mark W. Goudreau {Mark W. Goudreau Dblpdgxejeh}; Kevin J. Lang {Kevin J. Lang Dblpghxejii}; Satish Rao {Satish Rao Dblprxsrao}; Torsten Suel {Torsten Suel Dblpsxtorstensuel}; Thanasis Tsantilas {Thanasis Tsantilas Dblpiexjfe}
+A Quantitative Comparison of Parallel Computation Models | Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}
+BSP vs LogP | Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}; Kieran T. Herley {Kieran T. Herley Dblphdxbeb}; Andrea Pietracaprina {Andrea Pietracaprina Dblpjfxdbhi}; Geppino Pucci {Geppino Pucci Dblppxgeppinopucci}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+A Steady State Analysis of Diffracting Trees (Extended Abstract) | Nir Shavit {Nir Shavit Dblpsxnirshavit}; Eli Upfal {Eli Upfal Dblpuxeliupfal}; Asaph Zemach {Asaph Zemach Dblpjdxbffb}
+Asynchronous Shared Memory Search Structures | Micah Adler {Micah Adler Dblpaxmicahadler}
+Improved Methods for Hiding Latency in High Bandwidth Networks (Extended Abstract) | Matthew Andrews {Matthew Andrews Dblpaxmatthewandrews}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Panagiotis Takis Metaxas {Panagiotis Takis Metaxas Dblpmxptmetaxas}; Lisa Zhang {Lisa Zhang Dblpzxlisazhangyb}
+Optimal Latency-Throughput Tradeoffs for Data Parallel Pipelines | Jaspal Subhlok {Jaspal Subhlok Dblpgfxbhij}; Gary Vondran {Gary Vondran Dblphjxddjf}
+First and Second Order Diffusive Methods for Rapid, Coarse, Distributed Load Balancing (Extended Abstract) | Bhaskar Ghosh {Bhaskar Ghosh Dblpcjxdeed}; S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}; Martin H. Schultz {Martin H. Schultz Dblpjdxdahc}
+On Multiprocessor System Scheduling | Xiaotie Deng {Xiaotie Deng Dblpdxxiaotiedeng}; Patrick W. Dymond {Patrick W. Dymond Dblpigxhabh}
+An Analysis of Gang Scheduling for Multiprogrammed Parallel Computing Environments | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Fang Wang {Fang Wang Dblpdfxfgcf}; Marios C. Papaefthymiou {Marios C. Papaefthymiou Dblphdxbjh}
+Flexible Usage of Parity Storage Space in Disk Arrays | Eric J. Schwabe {Eric J. Schwabe Dblpbaxdecg}; Ian M. Sutherland {Ian M. Sutherland Dblpicxfejf}
+Simple Randomized Mergesort on Parallel Disks | Rakesh D. Barve {Rakesh D. Barve Dblpfhxgcei}; Edward F. Grove {Edward F. Grove Dblpfjxfjei}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+Anticipatory Instruction Scheduling | Vivek Sarkar {Vivek Sarkar Dblpsxviveksarkar}; Barbara Simons {Barbara Simons Dblpsxbarbarabsimons}
+On the Benefit of Supporting Virtual Channels in Wormhole Routers | Richard Cole {Richard Cole Dblpjgxffbg}; Bruce M. Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}
+Universal Continuous Routing Strategies | Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Berthold Vöcking {Berthold Vöcking Dblpvxbertholdvocking}
+On the Communication Throughput of Buffered Multistage Interconnection Networks | Ralf Rehrmann {Ralf Rehrmann Dblpegxebf}; Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}; Reinhard Lüling {Reinhard Lüling Dblpfhxdjed}; Ralf Diekmann {Ralf Diekmann Dblpgbxfhih}
+Constant Time per Edge is Optimal on Rooted Tree Networks | Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}
+A Tight Layout of the Butterfly Network | Aythan Avior {Aythan Avior Dblpgjxejbd}; Tiziana Calamoneri {Tiziana Calamoneri Dblpjgxjda}; Shimon Even {Shimon Even Dblpexshimoneven}; Ami Litman {Ami Litman Dblpebxcjhb}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+On the Slowdown of Efficient Simulations of Multibutterflies on Butterflies and Butterfly-Derived Networks | Kevin J. Rappoport {Kevin J. Rappoport Dblpgfxbfjg}
+Local Memory Requirement of Universal Routing Schemes | Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}; Cyril Gavoille {Cyril Gavoille Dblpgxcyrilgavoille}
+A Dynamic Load Balancing Framework for Unstructured Adaptive Computations on Distributed-Memory Multiprocessors | Andrew Sohn {Andrew Sohn Dblpajxfdaa}; Rupak Biswas {Rupak Biswas Dblpbhxcfie}; Horst D. Simon {Horst D. Simon Dblpjaxfaf}
+A Library of Basic PRAM Algorithms and its Implementation in FORK | Christoph W. Keßler {Christoph W. Keßler Dblpkxchristophwkessler}; Jesper Larsson Träff {Jesper Larsson Träff Dblptxjltraff}
+µDatabase: Parallelism in a Memory-Mapped Environment | Peter A. Buhr {Peter A. Buhr Dblpbxpeterabuhr}; Anil K. Goel {Anil K. Goel Dblpfjxfeii}; Naomi Nishimura {Naomi Nishimura Dblpnxnaominishimura}; Prabhakar Ragde {Prabhakar Ragde Dblpbcxdejh}
+From AAPC Algorithms to High Performance Permutation Routing and Sorting | Thomas Stricker {Thomas Stricker Dblphcxcifj}; Jonathan C. Hardwick {Jonathan C. Hardwick Dblpaixgdef}
+Parallel Neighborhood Modeling | David A. Hutchinson {David A. Hutchinson Dblphxdavidahutchinson}; L. Küttner {L. Küttner Dblpggxgcch}; Mark Lanthier {Mark Lanthier Dblpcixgfc}; Anil Maheshwari {Anil Maheshwari Dblpmxanilmaheshwari}; Doron Nussbaum {Doron Nussbaum Dblpnxdoronnussbaum}; David Roytenberg {David Roytenberg Dblpbixbahe}; Jörg-Rüdiger Sack {Jörg-Rüdiger Sack Dblpsxjrsack}
+Components of Congestion Control | Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}; Al Davis {Al Davis Dblpdxaldavis}; Robin Hodgson {Robin Hodgson Dblpghxfjbe}; Vadim E. Kotov {Vadim E. Kotov Dblpiexgfed}; Ian N. Robinson {Ian N. Robinson Dblpgjxfeii}; Tomas Rokicki {Tomas Rokicki Dblpicxcaeg}
+Parallel Algorithms for Personalized Communication and Sorting with an Experimental Study (Extended Abstract) | David R. Helman {David R. Helman Dblpcaxbhcd}; David A. Bader {David A. Bader Dblpebxdaaf}; Joseph F. JáJá {Joseph F. JáJá Dblpjxjosephjaja}
+Deterministic Sorting and Randomized Median Finding on the BSP Model | Alexandros V. Gerbessiotis {Alexandros V. Gerbessiotis Dblpcfxbhgj}; Constantinos J. Siniolakis {Constantinos J. Siniolakis Dblpghxcccj}
+Fully Dynamic Search Trees for an Extension of the BSP Model | Armin Bäumker {Armin Bäumker Dblpghxhaef}; Wolfgang Dittrich {Wolfgang Dittrich Dblpiaxbii}
+Finding Minimum Spanning Forests in Logarithmic Time and Linear Work Using Random Sampling | Richard Cole {Richard Cole Dblpjgxffbg}; Philip N. Klein {Philip N. Klein Dblpkxphilipnklein}; Robert Endre Tarjan {Robert E. Tarjan Dblptxrobertendretarjan}
+Parallel Multidimensional Search Using Approximation Algorithms: With Applications to Linear-Programming and Related Problems | Sandeep Sen {Sandeep Sen Dblpsxsandeepsen}
+Parallel Balanced Allocations | Volker Stemann {Volker Stemann Dblpfjxfbbb}
+Efficient Execution of Nondeterministic Parallel Programs on Asynchronous Systems | Yonatan Aumann {Yonatan Aumann Dblpdgxgbbf}; Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Lisa Zhang {Lisa Zhang Dblpzxlisazhangyb}
+Scope Consistency: A Bridge Between Release Consistency and Entry Consistency | Liviu Iftode {Liviu Iftode Dblpcfxfebb}; Jaswinder Pal Singh {Jaswinder Pal Singh Dblpsxjaswinderpalsingh}; Kai Li {Kai Li Dblplxkailib}
+Verification of FLASH Cache Coherence Protocol by Aggregation of Distributed Transactions | Seungjoon Park {Seungjoon Park Dblpgixdjea}; David L. Dill {David L. Dill Dblpdxdavidldill}
+An Analysis of Dag-Consistent Distributed Shared-Memory Algorithms | Robert D. Blumofe {Robert D. Blumofe Dblpbdxdfch}; Matteo Frigo {Matteo Frigo Dblpebxgafc}; Christopher F. Joerg {Christopher F. Joerg Dblpjdxecbb}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; Keith H. Randall {Keith H. Randall Dblpiaxcdjd}
+On Trading Task Reallocation for Thread Management in Partitionable Multiprocessors | Lixin Gao {Lixin Gao Dblpgjxdeiayb}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}
+Load-Sharing in Heterogeneous Systems via Weighted Factoring | Susan Flynn Hummel {Susan Flynn Hummel Dblpbcbxdjcf}; Jeanette P. Schmidt {Jeanette P. Schmidt Dblpedxggjf}; R. N. Uma {R. N. Uma Dblpagxcecj}; Joel Wein {Joel Wein Dblpwxjoelwein}
+Resource Scheduling for Parallel Database and Scientific Applications | Soumen Chakrabarti {Soumen Chakrabarti Dblpcxschakrabarti}; S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}

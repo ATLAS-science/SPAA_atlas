@@ -1,0 +1,270 @@
+{
+ "year": 2002,
+ "source": "https://www.cs.jhu.edu/~spaa/2002/program-2002.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote address (Entropia)",
+     "authors": [
+      "Andrew A. Chien {Andrew A. Chien Dblpcxaachien}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Worst-case traffic for oblivious routing functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality-preserving randomized oblivious routing on torus networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Õ(congestion + dilation) hot-potato routing on leveled networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed caching independent of the network size",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed object location in a dynamic network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compact, adaptive placement schemes for non-uniform requirements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed streams algorithms for sliding windows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High performance dynamic lock-free hash tables and list-based sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalability and resource usage of an OLAP benchmark on clusters of PCs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two techniques for reconciling algorithm parallelism with memory constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A general compiler framework for speculative multithreading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal organizations for pipelined hierarchical memories",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling reductions on realistic machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two processor scheduling with real release times and deadlines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extra processors versus future information in optimal deadline scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SPAA Revue",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The lazy adversary conjecture fails",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AT2L2 appr. equal N2/2 for fast fourier transform in multilayer VLSI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rapid prototyping methodology for multi-DSP TI C6X platforms applied to an Mpeg-2 coding application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy estimation of nested loop programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential consistency as lazy linearizability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying sequential consistency using vector clocks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploiting flexibly assignable work to improve load balance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Work dealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal tiling for the RNA base pairing problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Universal stability of undirected graphs in the adversarial queueing model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New stability results for adversarial queuing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Capture of an intruder by mobile agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking immediate predecessors in distributed computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gossiping to reach consensus",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Energy, congestion and dilation in radio networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel scheduling problems in next generation wireless networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A lightweight idempotent messaging protocol for faulty networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nearest common ancestors: a survey and a new distributed algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms for fault-tolerant routing in circuit switched networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel dynamic programming for solving the string editing problem on a CGM/BSP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heuristics for semi-external depth first search on directed graphs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxaachien": "c/AAChien"
+ }
+}

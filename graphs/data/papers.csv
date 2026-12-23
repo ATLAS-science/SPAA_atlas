@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,graphs2022.txt
+1,2022,talk,Organizing committee,Laxman Dhulipala (organizer),Organizers,,graphs2022.txt
+1,2022,session,Programme,,,,graphs2022.txt
+1,2022,talk,Parallel Algorithm Design for Classic Graph Problems,Yan Gu,Programme,,graphs2022.txt
+1,2022,talk,Scaling up Hierarchical Agglomerative Clustering to Trillion-Edge Graphs,Jakub Łącki,Programme,,graphs2022.txt
+1,2022,talk,Recent Advances in Parallel Graph Partitioning,Lars Gottesbüren,Programme,,graphs2022.txt
+1,2022,talk,So You Want to Make a Dynamic Graph Data Structure,Brian Wheatman,Programme,,graphs2022.txt
+1,2022,talk,GraphIt - A High-Performance DSL for Graph Analytics,Julian Shun,Programme,,graphs2022.txt

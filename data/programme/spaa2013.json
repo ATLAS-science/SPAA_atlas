@@ -1,0 +1,305 @@
+{
+ "year": 2013,
+ "source": "https://www.cs.jhu.edu/~spaa/2013/SPAA-Program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Distributed computing theory for wireless and mobile systems (Athena Lecture, joint with PODC)",
+     "authors": [
+      "Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Programming models for extreme-scale computing",
+     "authors": [
+      "Marc Snir {Marc Snir Dblpeaxdaeh}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Randomization in shared memory algorithms",
+     "authors": [
+      "Philipp Woelfel {Philipp Woelfel Dblpwxphilippwoelfel}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [
+    "Philipp Woelfel {Philipp Woelfel Dblpwxphilippwoelfel}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast greedy algorithms in mapreduce and streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reduced hardware transactions: a new approach to hybrid transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recursive design of hardware priority queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Drop the anchor: lightweight memory management for non-blocking data structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable statistics counters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [
+    "Magnus M. Halldorsson {Magnús M. Halldórsson Dblphxmmhalldorsson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Storage and search in dynamic peer-to-peer networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Broadcasting in logarithmic time for ad hoc network nodes on a line using mimo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expected sum and maximum of displacement of random sensors for coverage of a domain: extended abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On dynamics in selfish network creation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements",
+   "chairs": [
+    "Charles Leiserson {Charles E. Leiserson Dblplxceleiserson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief announcement: truly parallel burrows-wheeler compression and decompression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: locality in wireless scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: universally truthful secondary spectrum auctions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: online batch scheduling for flow objectives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: set it and forget it - approximating the set once strip cover problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: between all and nothing - versatile aborts in hardware transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: towards a fully-articulated pessimistic distributed transactional memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief announcement: a game-theoretic model motivated by the darpa network challenge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [
+    "Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "IRIS: a robust information system against insider dos-attacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SybilCast: broadcast on the open airwaves (extended abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-the-fly pipeline parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing contention through priority updates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HEX: scaling honeycombs is easier than scaling clock trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [
+    "Marc Snir {Marc Snir Dblpeaxdaeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coalescing-branching random walks on graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel rotor walks on finite graphs and applications in discrete load balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel graph decompositions using random shifts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A constant factor approximation algorithm for the storage allocation problem: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [
+    "Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Work-efficient matrix inversion in polylogarithmic time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication optimal parallel multiplication of sparse random matrices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication efficient gaussian elimination with partial pivoting using a shape morphing data layout",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal patrolling of fragmented boundaries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [
+    "Robert Elsässer {Robert Elsässer Dblpexrobertelsasser}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Profitable scheduling on multiple speed-scalable processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonclairvoyant sleep management and flow-time scheduling on multiple processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reallocation problems in scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient scheduling to minimize calibrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-monetary fair scheduling: a cooperative game theory approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [
+    "Michael Bender {Michael A. Bender Dblpbxmichaelabender}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cloud scheduling with setup cost",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient online scheduling for deadline-sensitive jobs: extended abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality-aware task management for unstructured parallelism: a quantitative limit study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balls-into-bins with nearly optimal load distribution",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblplxnancyalynch": "l/NancyALynch",
+  "Dblpeaxdaeh": "40/3047",
+  "Dblpwxphilippwoelfel": "w/PhilippWoelfel",
+  "Dblphxmmhalldorsson": "h/MMHalldorsson",
+  "Dblplxceleiserson": "l/CELeiserson",
+  "Dblpaxhagitattiya": "a/HagitAttiya",
+  "Dblpsxchristianscheideler": "s/ChristianScheideler",
+  "Dblpexrobertelsasser": "e/RobertElsasser",
+  "Dblpbxmichaelabender": "b/MichaelABender"
+ }
+}

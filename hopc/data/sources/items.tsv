@@ -1,0 +1,60 @@
+# One row per programme item of HOPC. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://ucrparlay.github.io/hopc23/program/
+2023	talk	Organizing committee	Laxman Dhulipala [organizer]#147/3439;Yihan Sun [organizer]#140/9530	https://ucrparlay.github.io/hopc23/program/
+2023	session	Programme		https://ucrparlay.github.io/hopc23/program/
+2023	poster	Parallel Strong Connectivity Based on Faster Reachability	Letong Wang#241/5236;Xiaojun Dong#250/4045-1;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Provably Fast and Space-Efficient Parallel Biconnectivity	Xiaojun Dong#250/4045-1;Letong Wang#241/5236;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Efficient Construction of Directed Hopsets and Parallel Single-source Shortest Paths	Nairen Cao#176/9518;Jeremy Fineman#37/2868;Katina Russell#232/9081	https://ucrparlay.github.io/hopc23/program/
+2023	poster	Empirical Challenge for NC Theory	Ananth Hari#266/3278;Uzi Vishkin#v/UziVishkin	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Faster Parallel Exact Density Peaks Clustering	Yihao Huang#255/5085-4;Shangdi Yu#236/4340;Julian Shun#82/9876	https://ucrparlay.github.io/hopc23/program/
+2023	paper	CommonGraph: Graph Analytics on Evolving Data	Mahbod Afarin#304/0271;Chao Gao#86/5355;Shafiur Rahman#200/3137;Nael Abu-Ghazaleh#86/2654;Rajiv Gupta#g/RajivGupta	https://ucrparlay.github.io/hopc23/program/
+2023	poster	Streaming Sparse Graphs Using Efficient Dynamic Sets	Brian Wheatman#189/4998;Randal Burns#b/RandalCBurns	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Theoretically and Practically Efficient Parallel Nucleus Decomposition	Jessica Shi#211/8126;Laxman Dhulipala#147/3439;Julian Shun#82/9876	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Fast Parallel Algorithms for Euclidean Minimum Spanning Tree and Hierarchical Spatial Clustering	Yiqiu Wang#206/7487;Shangdi Yu#236/4340;Yan Gu#61/2029-1;Julian Shun#82/9876	https://ucrparlay.github.io/hopc23/program/
+2023	poster	Static Prediction of Parallel Computation Graphs	Stefan K Muller#162/0450	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Smarter Atomic Smart Pointers: Safe and Efficient Concurrent Memory Management	Daniel Anderson#200/7858;Guy Blelloch#b/GEBlelloch;Yuanhao Wei#198/9526	https://ucrparlay.github.io/hopc23/program/
+2023	poster	Taming Misaligned Graph Traversals in Concurrent Graph Processing	Xizhe Yin#167/5787;Zhijia Zhao#40/6732;Rajiv Gupta#g/RajivGupta	https://ucrparlay.github.io/hopc23/program/
+2023	paper	PIM-tree: A Skew-resistant Index for Processing-in-Memory	Hongbo Kang#66/10178;Yiwei Zhao#207/2203-1;Guy E. Blelloch#b/GEBlelloch;Laxman Dhulipala#147/3439;Yan Gu#61/2029-1;Charles McGuffey#173/0272;Phillip B. Gibbons#g/PhillipBGibbons	https://ucrparlay.github.io/hopc23/program/
+2023	poster	BLOCKSET (Block-Aligned Serialized Trees): Reducing Inference Latency for Tree-Ensemble Deployment	Meghana Madhyastha#210/3471;Randal Burns#b/RandalCBurns	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Accelerating Sparse Data Orchestration via Dynamic Reflexive Tiling	Toluwanimi O. Odemuyiwa#342/8314;Hadi Asghari-Moghaddam#162/9764;Michael Pellauer#22/3969;Kartik Hegde#218/5618;Po-An Tsai#160/0552;Neal C. Crago#00/5672;Aamer Jaleel#99/6904;John D. Owens#97/1367;Edgar Solomonik#59/8965;Joel S. Emer#73/2231;Christopher W. Fletcher#25/8166	https://ucrparlay.github.io/hopc23/program/
+2023	paper	Parallel Nearest Neighbors in Low Dimensions with Batch Updates	Magdalen Dobson#266/5590;Guy Blelloch#b/GEBlelloch	https://ucrparlay.github.io/hopc23/program/
+2024	session	Organizers		https://ucrparlay.github.io/hopc24/program/
+2024	talk	Organizing committee	Laxman Dhulipala [organizer]#147/3439;Yihan Sun [organizer]#140/9530	https://ucrparlay.github.io/hopc24/program/
+2024	session	Programme		https://ucrparlay.github.io/hopc24/program/
+2024	paper	Lock-Free Locks Revisited	Naama Ben-David#165/0765;Guy Blelloch#b/GEBlelloch;Yuanhao Wei#198/9526	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Efficient Parallel Output-Sensitive Edit Distance	Xiangyun Ding#244/2356;Xiaojun Dong#250/4045-1;Yan Gu#61/2029-1;Youzhe Liu#350/5425;Yihan Sun#140/9530	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Modern Software Libraries for Graph Partitioning	Lars Gottesbüren#243/6884;Nikolai Maas#284/8160;Peter Sanders#s/PeterSanders;Daniel Seemaier#225/5422	https://ucrparlay.github.io/hopc24/program/
+2024	paper	TeraHAC: Hierarchical Agglomerative Clustering of Trillion-Edge Graphs	Laxman Dhulipala#147/3439;Jakub Łącki#63/9513;Jason Lee#91/3466;Vahab Mirrokni#m/VahabSMirrokni	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Parallel Integer Sort: Theory and Practice	Xiaojun Dong#250/4045-1;Laxman Dhulipala#147/3439;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Fast and Space-Efficient Parallel Algorithms for Influence Maximization	Letong Wang#241/5236;Xiangyun Ding#244/2356;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Jiffy: A Lock-free Skip List with Batch Updates and Snapshots	Tadeusz Kobus#29/10763;Maciej Kokociński#126/0513;Paweł T. Wojciechowski#w/PawelTWojciechowski	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Concurrent Immediate Reference Counting	Jaehwang Jung#189/5674;Jeonghyeon Kim#306/4544;Matthew J. Parkinson#19/5443;Jeehoon Kang#130/9065	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Meta-configuration Tracking: A Universal, Sound, and Complete Forward Reasoning Technique for Machine-Verified Proofs of Linearizability	Prasad Jayanti#j/PrasadJayanti;Siddhartha Jayanti#183/9457;Ugur Yavuz#85/7290;Lizzie Hernandez#339/6475	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Scalable SAT Solving on Demand	Dominik Schreiber#178/3095-1;Peter Sanders#s/PeterSanders	https://ucrparlay.github.io/hopc24/program/
+2024	paper	Concurrent Size	Gal Sela#66/325-1;Erez Petrank#29/3287	https://ucrparlay.github.io/hopc24/program/
+2024	poster	The FIDS Theorems: Tensions between Multinode and Multicore Performance in Transactional Systems	Naama Ben-David#165/0765;Gal Sela#66/325-1;Adriana Szekeres#69/9867	https://ucrparlay.github.io/hopc24/program/
+2024	poster	Concurrent Disjoint Set Union	Siddhartha Jayanti#183/9457;Robert Tarjan#t/RobertEndreTarjan	https://ucrparlay.github.io/hopc24/program/
+2024	poster	BP-tree: Overcoming the Point-Range Operation Tradeoff for In-Memory B-trees	Helen Xu#60/8527-1;Amanda Li#358/2034;Brian Wheatman#189/4998;Manoj Marneni#358/1774;Prashant Pandey#64/6001-1	https://ucrparlay.github.io/hopc24/program/
+2024	poster	Parallel Derandomization for Coloring	Sam Coy#299/1917;Artur Czumaj#c/ArturCzumaj;Peter Davies#369/4421;Gopinath Mishra#172/4993	https://ucrparlay.github.io/hopc24/program/
+2024	poster	Last-use Opacity: A Strong Safety Property for Transactional Memory with Prerelease Support	Konrad Siek#94/5680;Paweł T. Wojciechowski#w/PawelTWojciechowski	https://ucrparlay.github.io/hopc24/program/
+2024	poster	TeAAL: A Declarative Framework for Modeling Sparse Tensor Accelerators	Nandeeka Nayak#298/8576;Toluwanimi Odemuyiwa#342/8314;Shubham Ugare#227/3014;Christopher W. Fletcher#25/8166;Michael Pellauer#22/3969;Joel S. Emer#73/2231	https://ucrparlay.github.io/hopc24/program/
+2024	poster	Fast, Parallel, and Cache-friendly Suffix Array Construction	Jamshed Khan#309/0843;Tobias Rubel#278/4132;Erin Molloy#138/6797;Laxman Dhulipala#147/3439;Robert Patro#66/8401	https://ucrparlay.github.io/hopc24/program/
+2025	session	Organizers		https://sites.gatech.edu/hopc25/accepted-papers/
+2025	talk	Organizing committee	Yan Gu [organizer]#61/2029-1;Helen Xu [organizer]#60/8527-1	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	session	Programme		https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Lock-Free Augmented Trees	Panagiota Fatourou#44/61;Eric Ruppert#52/4665	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	A Family of Post-Exascale Networks	Laura Monroe#14/882;Kartik Lakhotia#178/0081;Kelly Isham#320/2593;Fabrizio Petrini#81/5123	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Parallel kd-tree with Batch Updates	Ziyang Men#342/6299;Zheqi Shen#305/1162;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Parallel k-Core Decomposition: Theory and Practice	Youzhe Liu#350/5425;Xiaojun Dong#250/4045-1;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Towards Scalable and Practical Batch-Dynamic Connectivity	Quinten De Man#393/0904;Laxman Dhulipala#147/3439;Adam Karczmarz#164/5852;Jakub Łącki#63/9513;Julian Shun#82/9876;Zhongqi Wang#273/7809-1	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Cases When Communicating More is Faster	Souvadra Hati#392/8148;Richard Vuduc#v/RVuduc	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Parallel Contraction Hierarchies Can Be Efficient and Scalable	Zijin Wan#321/0709;Xiaojun Dong#250/4045-1;Letong Wang#241/5236;Enzuo Zhu#373/4653;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Dynamic Mesh Processing on the GPU	Ahmed Mahmoud#133/0429;Serban Porumbescu#47/1532;John Owens#97/1367	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	paper	Parallel Cluster-BFS and Applications to Shortest Paths	Letong Wang#241/5236;Guy Blelloch#b/GEBlelloch;Yan Gu#61/2029-1;Yihan Sun#140/9530	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	poster	H4H: Hybrid Convolution-Transformer Architecture Search for NPU-CIM Heterogeneous Systems for AR/VR Applications	Yiwei Zhao#207/2203-1;Jinhui Chen#31/6367-2;Sai Qian Zhang#164/7945;Syed Shakib Sarwar#148/5104;Kleber Hugo Stangherlin#81/10236;Jorge Tomas Gomez#164/8807-1;Jae-Sun Seo#60/2321;Barbara De Salvo#119/8340;Chiao Liu#215/3356;Phillip B. Gibbons#g/PhillipBGibbons;Ziyun Li#164/4195-1	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	poster	Buffered Persistence in B+ Trees	Mingzhe Du#216/5435;Michael Scott#s/MichaelLScott	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	poster	On Interplanetary and Relativistic Distributed Computing	Siddhartha Jayanti#183/9457	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	poster	MemSnap: A Fast Adaptive Snapshot Algorithm for RMWable Shared-Memory	Prasad Jayanti#j/PrasadJayanti;Siddhartha Jayanti#183/9457;Sucharita Jayanti#259/4878	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	poster	GPU External Algorithm for Biconnected Components	Abhijit Sahu#425/7920;Andaluri S P V M Aditya#414/6865;Gadhamsetty Ramakrishna#119/4835	https://sites.gatech.edu/hopc25/accepted-papers/
+2025	poster	Distributed kNN Graph Construction for Sparse & Dense Datasets on Heterogeneous Machines	William Ruys#274/1950;Ali Ghafouri#201/6771;Chao Chen#66/3019-8;George Biros#67/5816	https://sites.gatech.edu/hopc25/accepted-papers/

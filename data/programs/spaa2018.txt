@@ -1,0 +1,67 @@
+# SPAA 2018
+# source: https://dblp.org/db/conf/spaa/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://spaa.acm.org/2018/SPAA-Program.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 49 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote The Resurgence of Software Performance Engineering | Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+@keynote Massive-scale Streaming Analytics: Models, Parallelism, & Real-world Applications | David A. Bader {David A. Bader Dblpebxdaaf}
+@session Graphs | Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}
+Parallel Minimum Cuts in Near-linear Work and Low Depth | Barbara Geissmann {Barbara Geissmann Dblpbcjxbfbi}; Lukas Gianinazzi {Lukas Gianinazzi Dblpbjjxgbbi}
+Wireless Expanders | Shirel Attali {Shirel Attali Dblpcbfxfeca}; Merav Parter {Merav Parter Dblpbgxjdgf}; David Peleg {David Peleg Dblppxdavidpeleg}; Shay Solomon {Shay Solomon Dblpsxshaysolomon}
+Trees for Vertex Cuts, Hypergraph Cuts and Minimum Hypergraph Bisection | Harald Räcke {Harald Räcke Dblpajxbjbb}; Roy Schwartz {Roy Schwartz Dblpbjxdhgyc}; Richard Stotz {Richard Stotz Dblpbhgxbbbg}
+Dynamic Representations of Sparse Distributed Networks: A Locality-Sensitive Approach | Haim Kaplan {Haim Kaplan Dblpeixdjfa}; Shay Solomon {Shay Solomon Dblpsxshaysolomon}
+Greedy and Local Ratio Algorithms in the MapReduce Model | Nicholas J. A. Harvey {Nicholas J. A. Harvey Dblpjdxebeb}; Christopher Liaw {Christopher Liaw Dblpbhhxiigc}; Paul Liu {Paul Liu Dblphfxiafeyb}
+@session Matrix and matrix-based algorithms | Oded Schwartz {Oded Schwartz Dblpbixgeej}
+A 3D Parallel Algorithm for QR Decomposition | Grey Ballard {Grey Ballard Dblpjfxdahf}; James Demmel {James Demmel Dblpdxjdemmel}; Laura Grigori {Laura Grigori Dblpiexhhi}; Mathias Jacquelin {Mathias Jacquelin Dblpbhxhhif}; Nicholas Knight {Nicholas Knight Dblpdbxbajfg}
+Constant-Depth and Subcubic-Size Threshold Circuits for Matrix Multiplication | Ojas Parekh {Ojas Parekh Dblpbexcaia}; Cynthia A. Phillips {Cynthia A. Phillips Dblpbixbiah}; Conrad D. James {Conrad D. James Dblpbbjxcgie}; James B. Aimone {James B. Aimone Dblpbdxgcig}
+Integrated Model, Batch, and Domain Parallelism in Training Neural Networks | Amir Gholami {Amir Gholami Dblpbfaxgdad}; Ariful Azad {Ariful Azad Dblphjxiedg}; Peter H. Jin {Peter H. Jin Dblpbhdxejje}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}; Aydin Buluç {Aydin Buluç Dblpiaxbffc}
+@session Brief announcements I | Oded Schwartz {Oded Schwartz Dblpbixgeej}
+Brief Announcement: On Approximating PageRank Locally with Sublinear Query Complexity | Marco Bressan {Marco Bressan Dblpbxmarcobressanc}; Enoch Peserico {Enoch Peserico Dblpaexfice}; Luca Pretto {Luca Pretto Dblpbixjhc}
+Brief Announcement: Coloring-based Task Mapping for Dragonfly Systems | Ink Chinavinijkul {Ink Chinavinijkul Dblpccdxacca}; Jacob Newcomb {Jacob Newcomb Dblpccdxabga}; Lingzhi Xi {Lingzhi Xi Dblpccdxabig}; David P. Bunde {David P. Bunde Dblpdaxcfjb}
+Brief Announcement: Parallel Transitive Closure Within 3D Crosspoint Memory | Alvaro Velasquez {Alvaro Velasquez Dblpbfbxgchf}; Sumit Kumar Jha {Sumit Kumar Jha Dblpafxfaegyb}
+@session Concurrent data structures | Aydın Buluç {Aydin Buluç Dblpiaxbffc}
+BQ: A Lock-Free Queue with Batching | Gal Milman {Gal Sela Dblpggxdcfyb}; Alex Kogan {Alex Kogan Dblpbaxgjia}; Yossi Lev {Yossi Lev Dblpchxfdji}; Victor Luchangco {Victor Luchangco Dblpdbxdbac}; Erez Petrank {Erez Petrank Dblpcjxdcih}
+An Efficient Wait-free Resizable Hash Table | Panagiota Fatourou {Panagiota Fatourou Dblpeexgb}; Nikolaos D. Kallimanis {Nikolaos D. Kallimanis Dblpfhxcdjc}; Thomas Ropars {Thomas Ropars Dblpfexgcjc}
+Lock-free Contention Adapting Search Trees | Kjell Winblad {Kjell Winblad Dblpbeaxicci}; Konstantinos Sagonas {Konstantinos Sagonas Dblpsxkonstantinosfsagonas}; Bengt Jonsson {Bengt Jonsson Dblpjxbengtjonsson}
+Distributionally Linearizable Data Structures | Dan Alistarh {Dan Alistarh Dblpdgxdcfb}; Trevor Brown {Trevor Brown Dblpfgxbafigyb}; Justin Kopinsky {Justin Kopinsky Dblpbegxaeia}; Jerry Zheng Li {Jerry Zheng Li Dblpbgcxiidi}; Giorgi Nadiradze {Giorgi Nadiradze Dblpbhdxefjg}
+@session Distributed algorithms | Seth Gilbert {Seth Gilbert Dblpiexdgab}
+Distributed Domination on Graph Classes of Bounded Expansion | Saeed Akhoondian Amiri {Saeed Akhoondian Amiri Dblpbdjxajhi}; Patrice Ossona de Mendez {Patrice Ossona de Mendez Dblpfixcccb}; Roman Rabinovich {Roman Rabinovich Dblpgjxheea}; Sebastian Siebertz {Sebastian Siebertz Dblpeexbbfde}
+Possibilities and Impossibilities for Distributed Subgraph Detection | Orr Fischer {Orr Fischer Dblpbhcxajaa}; Tzlil Gonen {Tzlil Gonen Dblpcaaxiaih}; Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}; Rotem Oshman {Rotem Oshman Dblpacxcaaf}
+Towards a Complexity Theory for the Congested Clique | Janne H. Korhonen {Janne H. Korhonen Dblpbbfxedhj}; Jukka Suomela {Jukka Suomela Dblpiaxbhhc}
+Breaking the $ilde$Omega($sqrt{n})$ Barrier: Fast Consensus under a Late Adversary | Peter Robinson {Peter Robinson Dblpagxfccayc}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Alexander Setzer {Alexander Setzer Dblpbbhxdiid}
+Intense Competition can Drive Selfish Explorers to Optimize Coverage | Simon Collet {Simon Collet Dblpbidxgbhd}; Amos Korman {Amos Korman Dblpeixeiii}
+@session Caching | Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Red-Blue Pebble Game: Complexity of Computing the Trade-Off between Cache Size and Memory Transfers | Erik D. Demaine {Erik D. Demaine Dblpdxerikddemaine}; Quanquan C. Liu {Quanquan C. Liu Dblpcadxciaa}
+Online Generalized Caching with Varying Weights and Costs | Guy Even {Guy Even Dblpefxbhja}; Moti Medina {Moti Medina Dblpjgxhgbb}; Dror Rawitz {Dror Rawitz Dblpebxbfjh}
+Cache-Adaptive Exploration: Experimental Results and Scan-Hiding for Adaptivity | Andrea Lincoln {Andrea Lincoln Dblpfjxjadc}; Quanquan C. Liu {Quanquan C. Liu Dblpcadxciaa}; Jayson Lynch {Jayson Lynch Dblpaaxbaffd}; Helen Xu {Helen Xu Dblpgaxifchyb}
+@session Brief announcements II | Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Brief Announcement: Distributed Symmetry-Breaking with Improved Vertex-Averaged Complexity | Leonid Barenboim {Leonid Barenboim Dblpfjxgidj}; Yaniv Tzur {Yaniv Tzur Dblpccaxebjj}
+Brief Announcement: Hardware Transactional Persistent Memory | Ellis Giles {Ellis Giles Dblpbcjxcifa}; Kshitij A. Doshi {Kshitij A. Doshi Dblpjixdehi}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}
+Brief Announcement: Competitive Routing in Hybrid Communication Networks | Daniel Jung {Daniel Jung Dblpjixdabayb}; Christina Kolb {Christina Kolb Dblpbfaxaafa}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Jannik Sundermeier {Jannik Castenow Dblpcacxbifj}
+@session Non-volatile memories | Tao B. Schardl {Tao B. Schardl Dblpddxibjj}
+Parallel Write-Efficient Algorithms and Data Structures for Computational Geometry | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Julian Shun {Julian Shun Dblpicxjihg}; Yihan Sun {Yihan Sun Dblpbeaxjfda}
+The Parallel Persistent Memory Model | Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Phillip B. Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}; Yan Gu {Yan Gu Dblpgbxcacjyb}; Charles McGuffey {Charles McGuffey Dblpbhdxachc}; Julian Shun {Julian Shun Dblpicxjihg}
+The Inherent Cost of Remembering Consistently | Nachshon Cohen {Nachshon Cohen Dblphbxjijd}; Rachid Guerraoui {Rachid Guerraoui Dblpgxrachidguerraoui}; Igor Zablotchi {Igor Zablotchi Dblpbdgxbajh}
+Romulus: Efficient Algorithms for Persistent Transactional Memory | Andreia Correia {Andreia Correia Dblpbhfxggai}; Pascal Felber {Pascal Felber Dblpfxpascalfelber}; Pedro Ramalhete {Pedro Ramalhete Dblpbhfxggaj}
+@session Scheduling and load balancing | Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}
+A Unified Rounding Algorithm For Unrelated Machines Scheduling Problems | Nikhil R. Devanur {Nikhil R. Devanur Dblpeixdejd}; Janardhan Kulkarni {Janardhan Kulkarni Dblpfexbjhi}
+Online Non-preemptive Scheduling on Unrelated Machines with Rejections | Giorgio Lucarelli {Giorgio Lucarelli Dblpeexgcjj}; Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}; Kim Thang Nguyen {Kim Thang Nguyen Dblpaixfdab}; Abhinav Srivastav {Abhinav Srivastav Dblpbeexhdbe}; Denis Trystram {Denis Trystram Dblpbfxgjjh}
+The Price of Bounded Preemption | Noga Alon {Noga Alon Dblpaxnalon}; Yossi Azar {Yossi Azar Dblpaxyazar}; Mark Berlin {Mark Berlin Dblpccdxabjc}
+Accurate Traffic Splitting on Commodity Switches | Ori Rottenstreich {Ori Rottenstreich Dblpeixcajc}; Yossi Kanizo {Yossi Kanizo Dblpbcxhijb}; Haim Kaplan {Haim Kaplan Dblpeixdjfa}; Jennifer Rexford {Jennifer Rexford Dblprxjenniferrexford}
+@session Parallel data structures | Julian Shun {Julian Shun Dblpicxjihg}
+Parallel Working-Set Search Structures | Kunal Agrawal {Kunal Agrawal Dblpdfxjgc}; Seth Gilbert {Seth Gilbert Dblpiexdgab}; Wei Quan Lim {Wei Quan Lim Dblpbggxbeeg}
+Improved Worst-Case Deterministic Parallel Dynamic Minimum Spanning Forest | Tsvi Kopelowitz {Tsvi Kopelowitz Dblpiexdjcc}; Ely Porat {Ely Porat Dblpacxidg}; Yair Rosenmutter {Yair Rosenmutter Dblpccaxeaia}
+@session Brief announcements III | Julian Shun {Julian Shun Dblpicxjihg}
+Brief Announcement: Approximation Algorithms for Preemptive Resource Allocation | Kanthi K. Sarpatwar {Kanthi K. Sarpatwar Dblpbdxjghd}; Baruch Schieber {Baruch Schieber Dblpsxbaruchschieber}; Hadas Shachnai {Hadas Shachnai Dblpdcxijh}
+Brief Announcement: A Greedy 2 Approximation for the Active Time Problem | Saurabh Kumar {Saurabh Kumar Dblpijxbbcje}; Samir Khuller {Samir Khuller Dblpkxsamirkhuller}
+Brief Announcement: Open Cilk | Tao B. Schardl {Tao B. Schardl Dblpddxibjj}; I-Ting Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+Brief Announcement: Stamp-it, a more Thread-efficient, Concurrent Memory Reclamation Scheme in the C++ Memory Model | Manuel Pöter {Manuel Pöter Dblpbfexgddj}; Jesper Larsson Träff {Jesper Larsson Träff Dblptxjltraff}
+Brief Announcement: Communication in Systems of Home Based Mobile Agents | Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Johannes Schaefer {Johannes Schaefer Dblpcacxcega}
+@session Online algorithms | Michael Bender {Michael A. Bender Dblpbxmichaelabender}
+Optimal Algorithms for Right-Sizing Data Centers | Susanne Albers {Susanne Albers Dblpaxsusannealbers}; Jens Quedenfeld {Jens Quedenfeld Dblpbgcxaccg}
+Online Facility Location with Mobile Facilities | Björn Feldkord {Björn Feldkord Dblpbjaxfhef}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+The Transactional Conflict Problem | Dan Alistarh {Dan Alistarh Dblpdgxdcfb}; Syed Kamran Haider {Syed Kamran Haider Dblpbfgxaefb}; Raphael Kübler {Raphael Kübler Dblpcbixfeig}; Giorgi Nadiradze {Giorgi Nadiradze Dblpbhdxefjg}
+@session Graph and mesh computations | Michael Bender {Michael A. Bender Dblpbxmichaelabender}
+Theoretically Efficient Parallel Graph Algorithms Can Be Fast and Scalable | Laxman Dhulipala {Laxman Dhulipala Dblpbehxdedj}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Julian Shun {Julian Shun Dblpicxjihg}
+On the Distributed Complexity of Large-Scale Graph Computations | Gopal Pandurangan {Gopal Pandurangan Dblppxgopalpandurangan}; Peter Robinson {Peter Robinson Dblpagxfccayc}; Michele Scquizzato {Michele Scquizzato Dblpgdxiifa}
+Laika: Efficient In-Place Scheduling for 3D Mesh Graph Computations | Predrag Gruevski {Predrag Gruevski Dblpccdxacdi}; William Hasenplaugh {William Hasenplaugh Dblpgixdfic}; David Lugato {David Lugato Dblpfexgecf}; James Thomas {James Thomas Dblpdexibfgyd}

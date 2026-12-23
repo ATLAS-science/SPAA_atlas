@@ -1,0 +1,11 @@
+# One row per programme item of Parallel and Concurrent Data Structures. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://sites.gatech.edu/spaa24datastr/
+2024	talk	Organizing committee	Helen Xu [organizer]#60/8527-1;Laxman Dhulipala [organizer]#147/3439	https://sites.gatech.edu/spaa24datastr/
+2024	session	Programme		https://sites.gatech.edu/spaa24datastr/
+2024	talk	Mining Perfect Hash Functions	Peter Sanders#s/PeterSanders	https://sites.gatech.edu/spaa24datastr/
+2024	talk	Batch-Dynamic Algorithms in the Parallel and Concurrent Models	Quanquan Liu#203/2800	https://sites.gatech.edu/spaa24datastr/
+2024	talk	Recent Improvements to Packed Memory Arrays	Brian Wheatman#189/4998	https://sites.gatech.edu/spaa24datastr/
+2024	talk	How to Design Parallel Data Structures?	Yan Gu#61/2029-1	https://sites.gatech.edu/spaa24datastr/
+2024	talk	Concurrent Data Structures in Persistent Memory	Naama Ben-David#165/0765	https://sites.gatech.edu/spaa24datastr/
+2024	talk	External-Memory Dictionaries	Rob Johnson#47/6172-1	https://sites.gatech.edu/spaa24datastr/

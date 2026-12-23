@@ -1,0 +1,317 @@
+{
+ "year": 2015,
+ "source": "https://www.cs.jhu.edu/~spaa/2015/SPAA15-Program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Myths and Misconceptions about Threads",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "The Revolution in Graph Theoretic Optimization Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sorting",
+   "chairs": [
+    "Bradley C. Kuszmaul {Bradley C. Kuszmaul Dblphhxbdbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sorting with Asymmetric Read and Write Costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Massively Parallel Sorting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Top-Down Parallel Semisort",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caching",
+   "chairs": [
+    "Jeremy Fineman {Jeremy T. Fineman Dblpdhxcigi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Matrix Multiplication I/O-Complexity by Path Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Caching with Convex Costs: Extended Abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Brief Announcements",
+   "chairs": [
+    "Seth Gilbert {Seth Gilbert Dblpiexdgab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: New Streaming Algorithms for Parameterized Maximal Matching & Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Local Computation Algorithms for Graphs of Non-Constant Degrees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Efficient Approximation Algorithms for Computing k Disjoint Restricted Shortest Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Fast and Better Distributed MapReduce Algorithms for k-Center Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Fair Adaptive Parallelism for Concurrent Transactional Memory Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Managing Resource Limitation of Best-Effort HTM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: On Scheduling Best-Effort HTM Transactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Towards a Universal Approach for the Finite Departure Problem in Overlay Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: MultiQueues: Simple Relaxed Concurrent Priority Queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: A Compiler-Runtime Application Binary Interface for Pipe-While Loops",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brief Announcement: Hypergraph Partitioning for Parallel Sparse Matrix-Matrix Multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tools",
+   "chairs": [
+    "Michael Spear {Michael F. Spear Dblpghxgdef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Cilkprof Scalability Profiler",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Race Detection in Two Dimensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently Detecting Races in Cilk Programs That Use Reducer Hyperobjects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ThreadScan: Automatic and Scalable Memory Reclamation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Tao B. Schardl {Tao B. Schardl Dblpddxibjj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Speed Scaling in the Non-clairvoyant Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cost-Oblivious Reallocation for Scheduling and Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal Fairness of Round Robin: Competitive Analysis for Lk-norms of Flow Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling Non-Unit Jobs to Minimize Calibrations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling in Bandwidth Constrained Tree Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms",
+   "chairs": [
+    "Pierre Fraigniaud {Pierre Fraigniaud Dblphexdaaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Space and Time Efficient Parallel Graph Decomposition, Clustering, and Diameter Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Parallel Algorithms for Spanners and Hopsets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Access to Data and Number of Iterations: Dual Primal Algorithms for Maximum Matching under Resource Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Branch-Avoiding Graph Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Transactional Memory and Concurrent Data Structures",
+   "chairs": [
+    "Jim Sukha {Jim Sukha Dblpegxgeia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Seer: Probabilistic Scheduling for Hardware Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conflict Reduction in Hardware Transactions Using Advisory Locks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transactional Acceleration of Concurrent Data Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Memory Management for Lock-Free Data Structures with Optimistic Access",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks, Routing and Communication",
+   "chairs": [
+    "Angelina Lee {I-Ting Angelina Lee Dblpicxbaac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fault Tolerant BFS Structures: A Reinforcement-Backup Tradeoff",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Backup Placement in Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Deterministic Online Packet Routing on Grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing the Total Weighted Completion Time of Coflows in Datacenter Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Electing a Leader in Wireless Networks Quickly Despite Jamming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel and Distributed Algorithms",
+   "chairs": [
+    "Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Communication-Efficient Computation on Distributed Noisy Datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Computation of Persistent Homology using the Blowup Complex",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Stabilizing Repeated Balls-into-Bins",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized Local Network Computing",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphhxbdbc": "77/1312",
+  "Dblpdhxcigi": "37/2868",
+  "Dblpiexdgab": "84/3601",
+  "Dblpghxgdef": "67/6345",
+  "Dblpddxibjj": "33/8199",
+  "Dblphexdaaf": "74/3005",
+  "Dblpegxgeia": "46/6480",
+  "Dblpicxbaac": "82/1002",
+  "Dblpcixfgdi": "28/5638"
+ }
+}
